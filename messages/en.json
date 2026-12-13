@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "title": "NexaCore Solutions | Enterprise Software & Digital Transformation",
+    "description": "Architecting, building, and operating custom enterprise software, Cloud infrastructure, applied AI, and tailored ERP/CRM platforms with 99.99% reliability.",
+    "keywords": "enterprise software, custom software development, cloud devops, applied ai, erp crm"
+  },
+  "brand": {
+    "name": "NexaCore",
+    "tagline": "Enterprise Software Architecture",
+    "email": "contact@nexacore.vn",
+    "phone": "+84 (028) 7300 8899",
+    "address": "Level 18, TechHub Tower, District 1, Ho Chi Minh City",
+    "copyright": "© {year} NexaCore Solutions. All rights reserved."
+  },
+  "nav": {
+    "solutions": "Solutions",
+    "architecture": "Engineering",
+    "caseStudies": "Case Studies",
+    "engagement": "Engagement",
+    "faq": "FAQ",
+    "contactCta": "Book a Consultation",
+    "languageLabel": "Language",
+    "themeLabel": "Theme",
+    "switchToLight": "Switch to light mode",
+    "switchToDark": "Switch to dark mode"
+  },
+  "hero": {
+    "badge": "Next-Gen Enterprise Engineering • ISO 27001 Ready",
+    "titleLead": "Architecting software platforms",
+    "titleHighlight": "built for enterprise scale",
+    "subtitle": "NexaCore partners with ambitious organizations to design custom business software, modernize Cloud infrastructure, deploy production-grade AI, and unify ERP/CRM operations on a secure data core.",
+    "primaryCta": "Get a Free Architecture Review",
+    "secondaryCta": "Explore Solutions",
+    "trustNote": "Production launch in 6–12 weeks • 99.99% SLA Commitment",
+    "metrics": {
+      "uptime": {
+        "value": "99.99%",
+        "label": "Production SLA Uptime"
+      },
+      "projects": {
+        "value": "140+",
+        "label": "Enterprise Systems Shipped"
+      },
+      "speed": {
+        "value": "3.4x",
+        "label": "Faster Time-to-Market"
+      }
+    },
+    "preview": {
+      "windowTitle": "nexacore-control-plane — production",
+      "status": "All systems operational",
+      "tabs": {
+        "erp": "Core ERP & Data",
+        "cloud": "Cloud & Kubernetes",
+        "ai": "AI Agent & RAG"
+      },
+      "panelData": {
+        "erp": {
+          "heading": "Real-time multi-branch operations synchronization",
+          "latency": "API Latency: 18ms",
+          "throughput": "12,400 req/sec",
+          "items": [
+            { "name": "Order & Inventory Engine", "status": "Active", "metric": "99.99%" },
+            { "name": "Financial Ledger Sync", "status": "Synced", "metric": "0ms drift" },
+            { "name": "Omnichannel CRM Pipeline", "status": "Streaming", "metric": "42K events/m" }
+          ]
+        },
+        "cloud": {
+          "heading": "Multi-region autoscaling & zero-downtime CI/CD",
+          "latency": "Deploy Time: 42s",
+          "throughput": "Multi-AZ Active",
+          "items": [
+            { "name": "EKS Cluster (AP-Southeast)", "status": "Healthy", "metric": "24 nodes" },
+            { "name": "Zero-Trust WAF & Vault", "status": "Protected", "metric": "0 alerts" },
+            { "name": "Observability Telemetry", "status": "Tracing", "metric": "100% span" }
+          ]
+        },
+        "ai": {
+          "heading": "Private enterprise knowledge & intelligent document pipelines",
+          "latency": "Inference: 210ms",
+          "throughput": "98.4% Accuracy",
+          "items": [
+            { "name": "Enterprise Vector RAG", "status": "Indexed", "metric": "2.8M docs" },
+            { "name": "Invoice & Contract OCR", "status": "Running", "metric": "1.2s / file" },
+            { "name": "Anomaly Forecast Model", "status": "Calibrated", "metric": "R² 0.96" }
+          ]
+        }
+      }
+    }
+  },
+  "trustedBy": {
+    "eyebrow": "TRUSTED BY ENGINEERING AND OPERATIONS LEADERS",
+    "logos": [
+      "VietFin Group",
+      "LogiChain Asia",
+      "MedCore Systems",
+      "Aether Retail",
+      "OmniBank Digital",
+      "VinaManufacture"
+    ]
+  },
+  "solutions": {
+    "eyebrow": "CORE SOLUTIONS",
+    "title": "Tailored software systems engineered for complex business logic",
+    "subtitle": "Move beyond rigid off-the-shelf tools. We build modular, extensible platforms where you retain complete ownership of your source code and roadmap.",
+    "items": {
+      "custom": {
+        "tag": "01 / CUSTOM ENGINEERING",
+        "title": "Custom Enterprise Software",
+        "description": "Mission-critical core business platforms, B2B/B2C portals, and cross-platform applications engineered with clean Microservices or Modular Monolith architectures.",
+        "highlights": [
+          "End-to-end Type-safe stack (Next.js, Node/Go, PostgreSQL)",
+          "Seamless API integration with existing legacy systems",
+          "100% source code ownership & comprehensive documentation"
+        ],
+        "cta": "View Architecture"
+      },
+      "cloud": {
+        "tag": "02 / CLOUD & DEVOPS",
+        "title": "Cloud Modernization & DevSecOps",
+        "description": "Zero-friction migrations to AWS, GCP, or Azure powered by Kubernetes, Terraform IaC, and automated CI/CD pipelines that reduce cloud spend by up to 35%.",
+        "highlights": [
+          "Reproducible Infrastructure as Code (Terraform / Pulumi)",
+          "Unified 24/7 Logs, Metrics & Distributed Tracing",
+          "FinOps governance & predictive auto-scaling"
+        ],
+        "cta": "Audit Infrastructure"
+      },
+      "ai": {
+        "tag": "03 / APPLIED AI & DATA",
+        "title": "Applied AI & Data Intelligence",
+        "description": "Turn fragmented data into measurable advantage with modern Data Lakehouses, private enterprise RAG search, and workflow-automating AI Copilots.",
+        "highlights": [
+          "Private VPC LLM/RAG deployments — data stays inside your perimeter",
+          "Automated document processing, OCR & invoice reconciliation",
+          "Real-time executive BI & anomaly forecasting dashboards"
+        ],
+        "cta": "Explore AI Demos"
+      },
+      "erp": {
+        "tag": "04 / UNIFIED ERP & CRM",
+        "title": "Unified ERP, CRM & Operations Suite",
+        "description": "Consolidate sales, inventory, accounting, and HR onto a single source of truth built around your exact approval workflows and compliance rules.",
+        "highlights": [
+          "Multi-tier RBAC permissions & immutable audit trails",
+          "Automated approval routing, stock alerts & AR/AP tracking",
+          "Native connectors for e-invoicing, banking & marketplaces"
+        ],
+        "cta": "Plan ERP Roadmap"
+      }
+    }
+  },
+  "architecture": {
+    "eyebrow": "ENGINEERING STANDARDS",
+    "title": "Built for high throughput, strict security, and long-term maintainability",
+    "subtitle": "Every release follows automated testing gates, defense-in-depth security controls, and clean architecture ready to scale alongside revenue growth.",
+    "pillars": {
+      "security": {
+        "title": "Zero-Trust Security & Compliance",
+        "description": "End-to-end AES-256/TLS 1.3 encryption, Vault secret management, and automated SAST/DAST vulnerability scanning on every pull request."
+      },
+      "reliability": {
+        "title": "High-Availability Architecture",
+        "description": "Multi-AZ active deployments, automated failover orchestration, and continuous Point-in-Time Recovery backups."
+      },
+      "delivery": {
+        "title": "Transparent Weekly Delivery",
+        "description": "Live staging demos every two weeks with real-time visibility into sprint velocity, Jira/Linear boards, and CI health."
+      },
+      "ownership": {
+        "title": "Full Knowledge Transfer",
+        "description": "Zero vendor lock-in. We train your internal engineers and hand over complete OpenAPI specs, ADRs, and operational runbooks."
+      }
+    },
+    "stackLabel": "Core technologies we master"
+  },
+  "caseStudies": {
+    "eyebrow": "MEASURABLE OUTCOMES",
+    "title": "Production systems delivering real business impact every day",
+    "subtitle": "We measure success by processing speed, infrastructure savings, and revenue unlocked for our clients.",
+    "items": [
+      {
+        "industry": "Finance & Fintech",
+        "client": "VietFin Digital Lending",
+        "title": "Real-time automated credit underwriting engine",
+        "summary": "Re-architected a legacy monolith into an event-driven Kubernetes platform integrated with automated AI document scoring.",
+        "metrics": [
+          { "value": "92%", "label": "Faster loan approval cycle" },
+          { "value": "150K+", "label": "Daily transactions at peak" }
+        ]
+      },
+      {
+        "industry": "Supply Chain & Logistics",
+        "client": "LogiChain Southeast Asia",
+        "title": "Multi-country warehouse & fleet orchestration platform",
+        "summary": "Engineered a custom ERP/WMS unifying 42 fulfillment hubs and live GPS telemetry across more than 1,800 active vehicles.",
+        "metrics": [
+          { "value": "28%", "label": "Fuel & routing cost reduction" },
+          { "value": "99.98%", "label": "Uptime over 24 months" }
+        ]
+      },
+      {
+        "industry": "Omnichannel Retail",
+        "client": "Aether Retail Group",
+        "title": "Unified CRM & 24/7 AI Customer Operations Assistant",
+        "summary": "Synchronized 3.2M customer profiles across retail POS and e-commerce, deploying an AI Agent resolving 70% of support inquiries.",
+        "metrics": [
+          { "value": "4.2x", "label": "Higher repeat purchase rate" },
+          { "value": "-45%", "label": "Support operations overhead" }
+        ]
+      }
+    ]
+  },
+  "engagement": {
+    "eyebrow": "FLEXIBLE ENGAGEMENT",
+    "title": "Choose the delivery model tailored to your stage",
+    "subtitle": "Transparent pricing, milestone-driven accountability, and effortless squad scaling as priorities evolve.",
+    "popularBadge": "Most Popular",
+    "plans": {
+      "mvp": {
+        "name": "Solution Sprint",
+        "tagline": "Ideal for validating a new digital product or shipping a focused core module quickly.",
+        "price": "6 – 10 Weeks",
+        "unit": "Fixed Scope & Milestone Delivery",
+        "features": [
+          "Discovery workshop, UI/UX & System Architecture",
+          "Complete MVP or core module engineering",
+          "Automated QA suite & Production deployment",
+          "3-month post-launch engineering warranty"
+        ],
+        "cta": "Request Sprint Quote"
+      },
+      "squad": {
+        "name": "Dedicated Engineering Squad",
+        "tagline": "A dedicated cross-functional team building and scaling your core technology platform.",
+        "price": "Monthly Retainer",
+        "unit": "4–8 Senior Engineers & Tech Lead",
+        "features": [
+          "Dedicated Tech Lead, Fullstack, DevOps & QA",
+          "Predictable 2-week Agile sprint cadence",
+          "Deep alignment with your internal Product team",
+          "Under-30-minute 24/7 incident SLA"
+        ],
+        "cta": "Assemble Your Squad"
+      },
+      "enterprise": {
+        "name": "Enterprise Transformation",
+        "tagline": "End-to-end digital modernization for multi-entity enterprises and complex ecosystems.",
+        "price": "Custom",
+        "unit": "Enterprise SLA & Governance",
+        "features": [
+          "Principal Solution Architect & roadmap advisory",
+          "Large-scale data migration & ERP/SAP integration",
+          "Private Cloud AI & ISO 27001 security posture",
+          "Team enablement & long-term managed operations"
+        ],
+        "cta": "Talk to an Architect"
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+    "title": "Everything you need to know before kicking off",
+    "items": [
+      {
+        "q": "Do we retain 100% ownership of the source code and intellectual property?",
+        "a": "Yes. All source code, architecture blueprints, UI assets, and Infrastructure-as-Code templates belong exclusively to your organization upon handover."
+      },
+      {
+        "q": "How long does it typically take to launch a production-ready platform?",
+        "a": "Focused MVPs or core modules typically go live in 6–10 weeks. Larger ERP/CRM initiatives are delivered in 4–6 week incremental phases so your teams realize value early."
+      },
+      {
+        "q": "Can NexaCore integrate with our existing ERP, accounting, or legacy databases?",
+        "a": "Absolutely. Our engineers regularly build resilient API, Webhook, and ETL bridges for SAP, Oracle NetSuite, Odoo, local accounting suites, payment gateways, and logistics providers."
+      },
+      {
+        "q": "How is enterprise data protected when deploying AI capabilities?",
+        "a": "We deploy private LLM endpoints and vector indexes strictly within your Private VPC or On-Premise environment. Your proprietary data is never used to train external public models."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "START YOUR PROJECT",
+    "title": "Ready to accelerate your engineering roadmap?",
+    "subtitle": "Tell us briefly about your goals. A NexaCore Solution Architect will respond within 24 business hours with an initial technical approach.",
+    "benefits": [
+      "Complimentary architecture review & transparent budget estimate",
+      "Mutual NDA signed prior to your first technical discovery call",
+      "Live walkthroughs of comparable production case studies"
+    ],
+    "form": {
+      "nameLabel": "Full Name",
+      "namePlaceholder": "Alex Nguyen",
+      "emailLabel": "Work Email",
+      "emailPlaceholder": "alex@company.com",
+      "companyLabel": "Company Name",
+      "companyPlaceholder": "Acme Technologies",
+      "solutionLabel": "Solution of Interest",
+      "solutionOptions": {
+        "custom": "Custom Enterprise Software",
+        "cloud": "Cloud Modernization & DevOps",
+        "ai": "Applied AI & Data Intelligence",
+        "erp": "Unified ERP / CRM System"
+      },
+      "messageLabel": "Project Brief or Objectives",
+      "messagePlaceholder": "e.g., We want to build a B2B partner portal integrated with warehouse inventory and automated invoicing...",
+      "submit": "Request Architecture Consultation",
+      "submitting": "Submitting request...",
+      "successTitle": "Consultation request received!",
+      "successMessage": "Thank you, {name}. Our Solution Architect will reach out via {email} within 24 business hours.",
+      "reset": "Submit another inquiry"
+    }
+  },
+  "footer": {
+    "description": "Specialized software engineering partner helping enterprises build resilient core platforms and measurable digital leverage.",
+    "columns": {
+      "solutions": "Solutions",
+      "company": "Company",
+      "contact": "Contact"
+    },
+    "links": {
+      "custom": "Custom Software",
+      "cloud": "Cloud & DevOps",
+      "ai": "AI & Data Platform",
+      "erp": "Enterprise ERP & CRM",
+      "architecture": "Engineering Standards",
+      "caseStudies": "Case Studies",
+      "engagement": "Engagement Models",
+      "faq": "FAQ"
+    },
+    "legal": {
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service",
+      "security": "Security Commitment"
+    }
+  }
+}

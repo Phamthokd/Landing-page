@@ -1,0 +1,338 @@
+{
+  "metadata": {
+    "title": "NexaCore Solutions | Giải Pháp Phần Mềm & Chuyển Đổi Số Doanh Nghiệp",
+    "description": "Thiết kế, xây dựng và vận hành hệ thống phần mềm doanh nghiệp, nền tảng Cloud, AI ứng dụng và ERP/CRM tùy biến với độ tin cậy 99.99%.",
+    "keywords": "phần mềm doanh nghiệp, chuyển đổi số, cloud devops, ai enterprise, erp crm tùy biến"
+  },
+  "brand": {
+    "name": "NexaCore",
+    "tagline": "Enterprise Software Architecture",
+    "email": "contact@nexacore.vn",
+    "phone": "+84 (028) 7300 8899",
+    "address": "Tầng 18, Tòa nhà TechHub, Quận 1, TP. Hồ Chí Minh",
+    "copyright": "© {year} NexaCore Solutions. Bảo lưu mọi quyền."
+  },
+  "nav": {
+    "solutions": "Giải pháp",
+    "architecture": "Năng lực kỹ thuật",
+    "caseStudies": "Dự án tiêu biểu",
+    "engagement": "Mô hình hợp tác",
+    "faq": "Hỏi đáp",
+    "contactCta": "Đặt lịch tư vấn",
+    "languageLabel": "Ngôn ngữ",
+    "themeLabel": "Giao diện",
+    "switchToLight": "Chuyển sang giao diện sáng",
+    "switchToDark": "Chuyển sang giao diện tối"
+  },
+  "hero": {
+    "badge": "Next-Gen Enterprise Engineering • ISO 27001 Ready",
+    "titleLead": "Kiến tạo nền tảng phần mềm",
+    "titleHighlight": "bền vững cho tăng trưởng số",
+    "subtitle": "NexaCore đồng hành cùng doanh nghiệp thiết kế kiến trúc phần mềm tùy biến, hiện đại hóa hạ tầng Cloud, tích hợp AI thực chiến và thống nhất vận hành ERP/CRM trên một lõi dữ liệu an toàn.",
+    "primaryCta": "Nhận tư vấn kiến trúc miễn phí",
+    "secondaryCta": "Khám phá hệ giải pháp",
+    "trustNote": "Triển khai chuẩn Production trong 6–12 tuần • Cam kết SLA 99.99%",
+    "metrics": {
+      "uptime": {
+        "value": "99.99%",
+        "label": "Cam kết độ sẵn sàng SLA"
+      },
+      "projects": {
+        "value": "140+",
+        "label": "Hệ thống Enterprise vận hành"
+      },
+      "speed": {
+        "value": "3.4x",
+        "label": "Tốc độ ra mắt sản phẩm"
+      }
+    },
+    "preview": {
+      "windowTitle": "nexacore-control-plane — production",
+      "status": "Hệ thống ổn định",
+      "tabs": {
+        "erp": "Core ERP & Dữ liệu",
+        "cloud": "Cloud & Kubernetes",
+        "ai": "AI Agent & RAG"
+      },
+      "panelData": {
+        "erp": {
+          "heading": "Đồng bộ vận hành đa chi nhánh theo thời gian thực",
+          "latency": "Độ trễ API: 18ms",
+          "throughput": "12,400 req/giây",
+          "items": [
+            { "name": "Order & Inventory Engine", "status": "Active", "metric": "99.99%" },
+            { "name": "Financial Ledger Sync", "status": "Synced", "metric": "0ms drift" },
+            { "name": "Omnichannel CRM Pipeline", "status": "Streaming", "metric": "42K events/m" }
+          ]
+        },
+        "cloud": {
+          "heading": "Tự động mở rộng đa vùng & CI/CD Zero-Downtime",
+          "latency": "Deploy Time: 42s",
+          "throughput": "Multi-AZ Active",
+          "items": [
+            { "name": "EKS Cluster (AP-Southeast)", "status": "Healthy", "metric": "24 nodes" },
+            { "name": "Zero-Trust WAF & Vault", "status": "Protected", "metric": "0 alerts" },
+            { "name": "Observability Telemetry", "status": "Tracing", "metric": "100% span" }
+          ]
+        },
+        "ai": {
+          "heading": "Tự động hóa tri thức nội bộ & xử lý chứng từ thông minh",
+          "latency": "Inference: 210ms",
+          "throughput": "98.4% Accuracy",
+          "items": [
+            { "name": "Enterprise Vector RAG", "status": "Indexed", "metric": "2.8M docs" },
+            { "name": "Invoice & Contract OCR", "status": "Running", "metric": "1.2s / file" },
+            { "name": "Anomaly Forecast Model", "status": "Calibrated", "metric": "R² 0.96" }
+          ]
+        }
+      }
+    }
+  },
+  "trustedBy": {
+    "eyebrow": "ĐƯỢC TIN TƯỞNG BỞI ĐỘI NGŨ CÔNG NGHỆ & VẬN HÀNH HÀNG ĐẦU",
+    "logos": [
+      "VietFin Group",
+      "LogiChain Asia",
+      "MedCore Systems",
+      "Aether Retail",
+      "OmniBank Digital",
+      "VinaManufacture"
+    ]
+  },
+  "solutions": {
+    "eyebrow": "HỆ GIẢI PHÁP CỐT LÕI",
+    "title": "Giải pháp phần mềm may đo cho bài toán doanh nghiệp phức tạp",
+    "subtitle": "Không rập khuôn bằng phần mềm đóng gói cứng nhắc. Chúng tôi xây dựng kiến trúc mô-đun linh hoạt, dễ mở rộng và làm chủ hoàn toàn mã nguồn.",
+    "items": {
+      "custom": {
+        "tag": "01 / CUSTOM ENGINEERING",
+        "title": "Phát triển phần mềm doanh nghiệp tùy biến",
+        "description": "Xây dựng hệ thống lõi nghiệp vụ (Core Business Systems), cổng giao dịch B2B/B2C và ứng dụng đa nền tảng với kiến trúc Microservices hoặc Modular Monolith tối ưu chi phí.",
+        "highlights": [
+          "Kiến trúc Type-safe End-to-End (Next.js, Node/Go, PostgreSQL)",
+          "Tích hợp mượt mà qua API với hệ thống kế thừa (Legacy)",
+          "Bàn giao 100% mã nguồn & tài liệu kỹ thuật chuẩn"
+        ],
+        "cta": "Xem kiến trúc mẫu"
+      },
+      "cloud": {
+        "tag": "02 / CLOUD & DEVOPS",
+        "title": "Hiện đại hóa hạ tầng Cloud & DevSecOps",
+        "description": "Di trú hệ thống lên AWS, GCP hoặc Azure an toàn, thiết lập Kubernetes, Terraform IaC và quy trình CI/CD tự động giúp giảm chi phí vận hành hạ tầng tới 35%.",
+        "highlights": [
+          "Infrastructure as Code (Terraform / Pulumi) tái lập tức thì",
+          "Giám sát tập trung Logs, Metrics, Traces 24/7",
+          "Kiểm soát chi phí FinOps & tối ưu auto-scaling"
+        ],
+        "cta": "Đánh giá hạ tầng"
+      },
+      "ai": {
+        "tag": "03 / APPLIED AI & DATA",
+        "title": "Trí tuệ nhân tạo ứng dụng & Kho dữ liệu",
+        "description": "Biến dữ liệu phân mảnh thành lợi thế cạnh tranh: xây dựng Data Lakehouse, hệ thống RAG tra cứu tri thức nội bộ bảo mật và AI Copilot tự động hóa quy trình.",
+        "highlights": [
+          "Triển khai LLM/RAG Private VPC — dữ liệu không rời doanh nghiệp",
+          "Xử lý tài liệu, đối soát hóa đơn và trích xuất dữ liệu tự động",
+          "Dashboard BI thời gian thực cho ban lãnh đạo"
+        ],
+        "cta": "Khám phá Demo AI"
+      },
+      "erp": {
+        "tag": "04 / UNIFIED ERP & CRM",
+        "title": "Hệ sinh thái ERP, CRM & Quản trị vận hành",
+        "description": "Hợp nhất quy trình bán hàng, kho vận, tài chính kế toán và nhân sự trên một nền tảng duy nhất được thiết kế đúng theo luồng phê duyệt đặc thù của doanh nghiệp.",
+        "highlights": [
+          "Phân quyền RBAC đa tầng & nhật ký kiểm toán (Audit Log)",
+          "Tự động hóa quy trình duyệt, cảnh báo tồn kho & công nợ",
+          "Kết nối trực tiếp hóa đơn điện tử, ngân hàng & sàn TMĐT"
+        ],
+        "cta": "Tư vấn lộ trình ERP"
+      }
+    }
+  },
+  "architecture": {
+    "eyebrow": "CHUẨN MỰC KỸ THUẬT",
+    "title": "Thiết kế cho hiệu năng cao, bảo mật khắt khe và dễ bảo trì",
+    "subtitle": "Mỗi dòng code và hạ tầng đều tuân thủ quy chuẩn kiểm thử tự động, bảo mật nhiều lớp và khả năng mở rộng theo tốc độ tăng trưởng doanh thu.",
+    "pillars": {
+      "security": {
+        "title": "Bảo mật Zero-Trust & Tuân thủ",
+        "description": "Mã hóa đầu cuối AES-256/TLS 1.3, quản lý bí mật qua Vault, quét lỗ hổng SAST/DAST tự động trong từng Pull Request."
+      },
+      "reliability": {
+        "title": "Kiến trúc High Availability",
+        "description": "Triển khai đa vùng (Multi-AZ), cơ chế Failover tự động và sao lưu Point-in-Time Recovery bảo vệ dữ liệu liên tục."
+      },
+      "delivery": {
+        "title": "Agile Sprint minh bạch theo tuần",
+        "description": "Demo sản phẩm chạy thực tế mỗi 2 tuần trên môi trường Staging, theo dõi tiến độ trực tiếp qua Jira/Linear và CI dashboard."
+      },
+      "ownership": {
+        "title": "Chuyển giao tri thức toàn diện",
+        "description": "Không khóa chặt nhà cung cấp (No Vendor Lock-in). Đào tạo đội ngũ nội bộ vận hành, kèm tài liệu OpenAPI & Runbook đầy đủ."
+      }
+    },
+    "stackLabel": "Công nghệ lõi chúng tôi làm chủ"
+  },
+  "caseStudies": {
+    "eyebrow": "HIỆU QUẢ ĐO LƯỜNG ĐƯỢC",
+    "title": "Những hệ thống đang tạo ra giá trị thực tế mỗi ngày",
+    "subtitle": "Chúng tôi đo lường thành công bằng tốc độ xử lý, chi phí tiết kiệm và doanh thu tăng thêm của khách hàng.",
+    "items": [
+      {
+        "industry": "Tài chính & Fintech",
+        "client": "VietFin Digital Lending",
+        "title": "Tái cấu trúc lõi xét duyệt tín dụng thời gian thực",
+        "summary": "Chuyển đổi hệ thống nguyên khối cũ sang kiến trúc Event-Driven trên Kubernetes, tích hợp AI chấm điểm hồ sơ tự động.",
+        "metrics": [
+          { "value": "92%", "label": "Giảm thời gian duyệt hồ sơ" },
+          { "value": "150K+", "label": "Giao dịch/ngày ổn định" }
+        ]
+      },
+      {
+        "industry": "Chuỗi cung ứng & Logistics",
+        "client": "LogiChain Southeast Asia",
+        "title": "Nền tảng quản trị kho vận & điều phối đội xe đa quốc gia",
+        "summary": "Xây dựng hệ thống ERP/WMS tùy biến kết nối 42 kho hàng và đồng bộ định vị GPS trực tiếp cho hơn 1.800 đầu xe.",
+        "metrics": [
+          { "value": "28%", "label": "Tiết kiệm chi phí nhiên liệu" },
+          { "value": "99.98%", "label": "Uptime suốt 24 tháng" }
+        ]
+      },
+      {
+        "industry": "Bán lẻ đa kênh",
+        "client": "Aether Retail Group",
+        "title": "Hợp nhất CRM & Trợ lý AI chăm sóc khách hàng 24/7",
+        "summary": "Đồng bộ dữ liệu 3.2 triệu khách hàng từ POS cửa hàng và sàn TMĐT, triển khai AI Agent xử lý 70% yêu cầu tra cứu tự động.",
+        "metrics": [
+          { "value": "4.2x", "label": "Tăng tỷ lệ quay lại mua hàng" },
+          { "value": "-45%", "label": "Chi phí vận hành CSKH" }
+        ]
+      }
+    ]
+  },
+  "engagement": {
+    "eyebrow": "MÔ HÌNH HỢP TÁC LINH HOẠT",
+    "title": "Chọn cách triển khai phù hợp với giai đoạn doanh nghiệp",
+    "subtitle": "Minh bạch chi phí, cam kết KPI đầu ra rõ ràng và dễ dàng mở rộng quy mô đội ngũ theo nhu cầu.",
+    "popularBadge": "Phổ biến nhất",
+    "plans": {
+      "mvp": {
+        "name": "Solution Sprint",
+        "tagline": "Phù hợp cho doanh nghiệp cần chứng minh giải pháp nhanh hoặc xây dựng module chuyên biệt.",
+        "price": "Từ 6 – 10 tuần",
+        "unit": "Theo phạm vi cố định (Fixed Scope)",
+        "features": [
+          "Khảo sát nghiệp vụ & Thiết kế UI/UX + Kiến trúc",
+          "Phát triển MVP / Module lõi hoàn chỉnh",
+          "Kiểm thử tự động & Triển khai Production",
+          "Bảo hành kỹ thuật 3 tháng sau bàn giao"
+        ],
+        "cta": "Nhận báo giá Sprint"
+      },
+      "squad": {
+        "name": "Dedicated Engineering Squad",
+        "tagline": "Đội ngũ kỹ sư chuyên trách đồng hành dài hạn xây dựng nền tảng công nghệ lõi.",
+        "price": "Theo tháng",
+        "unit": "4–8 kỹ sư Senior & Tech Lead",
+        "features": [
+          "Tech Lead, Fullstack, DevOps & QA chuyên trách",
+          "Làm việc trực tiếp theo Agile Sprint 2 tuần",
+          "Tích hợp sâu với đội ngũ Product nội bộ",
+          "SLA phản hồi sự cố dưới 30 phút 24/7"
+        ],
+        "cta": "Xây dựng đội ngũ ngay"
+      },
+      "enterprise": {
+        "name": "Enterprise Transformation",
+        "tagline": "Đồng hành chuyển đổi số toàn diện cho tập đoàn đa chi nhánh và hệ thống phức tạp.",
+        "price": "Tùy chỉnh",
+        "unit": "Cam kết SLA & Bảo mật cấp Tập đoàn",
+        "features": [
+          "Kiến trúc sư trưởng (Solution Architect) tư vấn lộ trình",
+          "Di trú dữ liệu lớn & Tích hợp đa hệ thống ERP/SAP",
+          "Triển khai AI Private Cloud & Bảo mật ISO 27001",
+          "Đào tạo chuyển giao & Hỗ trợ vận hành dài hạn"
+        ],
+        "cta": "Liên hệ Solution Architect"
+      }
+    }
+  },
+  "faq": {
+    "eyebrow": "CÂU HỎI THƯỜNG GẶP",
+    "title": "Giải đáp những băn khoăn trước khi bắt đầu dự án",
+    "items": [
+      {
+        "q": "Doanh nghiệp có được sở hữu 100% mã nguồn và quyền sở hữu trí tuệ không?",
+        "a": "Có. Toàn bộ mã nguồn, thiết kế hệ thống, tài liệu kiến trúc và hạ tầng IaC thuộc quyền sở hữu hoàn toàn của khách hàng ngay từ giai đoạn bàn giao."
+      },
+      {
+        "q": "Thời gian trung bình để đưa một giải pháp phần mềm vào vận hành thực tế là bao lâu?",
+        "a": "Với các module lõi hoặc MVP, thời gian ra mắt phiên bản đầu tiên là 6–10 tuần. Với các hệ thống ERP/CRM quy mô lớn, chúng tôi chia theo từng pha (Phase) mỗi 4–6 tuần để doanh nghiệp sử dụng sớm và thu hồi vốn nhanh."
+      },
+      {
+        "q": "NexaCore có hỗ trợ tích hợp với phần mềm kế toán hoặc ERP có sẵn của chúng tôi không?",
+        "a": "Hoàn toàn có thể. Đội ngũ của chúng tôi có kinh nghiệm tích hợp API/Webhook/ETL với SAP, Oracle NetSuite, Odoo, MISA, cũng như các cổng thanh toán, hóa đơn điện tử và đơn vị vận chuyển phổ biến tại Việt Nam."
+      },
+      {
+        "q": "Dữ liệu doanh nghiệp được bảo vệ như thế nào khi tích hợp giải pháp AI?",
+        "a": "Chúng tôi triển khai mô hình AI và cơ sở dữ liệu Vector trong Private VPC hoặc On-Premise của riêng bạn. Dữ liệu tuyệt đối không được sử dụng để huấn luyện các mô hình công cộng bên ngoài."
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "BẮT ĐẦU DỰ ÁN CỦA BẠN",
+    "title": "Sẵn sàng nâng cấp năng lực công nghệ cho doanh nghiệp?",
+    "subtitle": "Chia sẻ ngắn gọn bài toán của bạn. Solution Architect của NexaCore sẽ phản hồi trong vòng 24 giờ làm việc kèm đề xuất kiến trúc sơ bộ.",
+    "benefits": [
+      "Tư vấn kiến trúc & ước lượng ngân sách minh bạch miễn phí",
+      "Ký thỏa thuận bảo mật NDA ngay trước buổi trao đổi đầu tiên",
+      "Demo các hệ thống tương tự đã triển khai thực tế"
+    ],
+    "form": {
+      "nameLabel": "Họ và tên",
+      "namePlaceholder": "Nguyễn Minh Anh",
+      "emailLabel": "Email công việc",
+      "emailPlaceholder": "anh.nguyen@company.vn",
+      "companyLabel": "Tên doanh nghiệp",
+      "companyPlaceholder": "Công ty Cổ phần ABC",
+      "solutionLabel": "Giải pháp quan tâm",
+      "solutionOptions": {
+        "custom": "Phần mềm doanh nghiệp tùy biến",
+        "cloud": "Hạ tầng Cloud & DevOps",
+        "ai": "AI ứng dụng & Dữ liệu (RAG/BI)",
+        "erp": "Hệ thống ERP / CRM hợp nhất"
+      },
+      "messageLabel": "Mô tả ngắn bài toán hoặc mục tiêu",
+      "messagePlaceholder": "Ví dụ: Chúng tôi cần xây dựng cổng quản lý đại lý B2B kết nối kho vận và đồng bộ hóa đơn...",
+      "submit": "Gửi yêu cầu tư vấn",
+      "submitting": "Đang gửi thông tin...",
+      "successTitle": "Đã tiếp nhận yêu cầu tư vấn!",
+      "successMessage": "Cảm ơn {name}. Đội ngũ Solution Architect sẽ liên hệ qua {email} trong vòng 24 giờ làm việc.",
+      "reset": "Gửi yêu cầu khác"
+    }
+  },
+  "footer": {
+    "description": "Đối tác kỹ thuật phần mềm chuyên sâu, đồng hành cùng doanh nghiệp xây dựng hệ thống lõi vững chắc và bứt phá hiệu suất số.",
+    "columns": {
+      "solutions": "Giải pháp",
+      "company": "Công ty",
+      "contact": "Liên hệ"
+    },
+    "links": {
+      "custom": "Phần mềm tùy biến",
+      "cloud": "Cloud & DevOps",
+      "ai": "AI & Data Platform",
+      "erp": "ERP & CRM Enterprise",
+      "architecture": "Chuẩn mực kỹ thuật",
+      "caseStudies": "Dự án tiêu biểu",
+      "engagement": "Mô hình hợp tác",
+      "faq": "Câu hỏi thường gặp"
+    },
+    "legal": {
+      "privacy": "Chính sách bảo mật",
+      "terms": "Điều khoản dịch vụ",
+      "security": "Cam kết an toàn thông tin"
+    }
+  }
+}
