@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { JetBrains_Mono, Plus_Jakarta_Sans } from 'next/font/google';
+import { Be_Vietnam_Pro, Overpass_Mono, Saira } from 'next/font/google';
 import { notFound } from 'next/navigation';
 import Script from 'next/script';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
@@ -7,15 +7,25 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import { routing } from '@/i18n/routing';
 import '../globals.css';
 
-const plusJakarta = Plus_Jakarta_Sans({
+const beVietnamPro = Be_Vietnam_Pro({
   subsets: ['latin', 'vietnamese'],
-  variable: '--font-plus-jakarta',
+  weight: ['400', '500', '600'],
+  variable: '--font-body',
   display: 'swap',
 });
 
-const jetbrainsMono = JetBrains_Mono({
+const saira = Saira({
   subsets: ['latin', 'vietnamese'],
-  variable: '--font-jetbrains-mono',
+  weight: 'variable',
+  axes: ['wdth'],
+  variable: '--font-display',
+  display: 'swap',
+});
+
+const overpassMono = Overpass_Mono({
+  subsets: ['latin', 'vietnamese'],
+  weight: ['400', '600'],
+  variable: '--font-mono',
   display: 'swap',
 });
 
@@ -23,9 +33,7 @@ const THEME_INIT_SCRIPT = `
 (function () {
   try {
     var stored = localStorage.getItem('nexacore-theme');
-    var theme = stored === 'light' || stored === 'dark'
-      ? stored
-      : (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    var theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
     var isDark = theme === 'dark';
     document.documentElement.classList.toggle('dark', isDark);
     document.documentElement.style.colorScheme = theme;
@@ -52,12 +60,12 @@ export async function generateMetadata({
   const t = await getTranslations({ locale, namespace: 'metadata' });
 
   return {
-    title: t('title'),
-    description: t('description'),
+    title: t('homeTitle'),
+    description: t('homeDescription'),
     keywords: t('keywords'),
     alternates: {
       languages: {
-        vi: '/vi',
+        vi: '/',
         en: '/en',
       },
     },
@@ -83,9 +91,9 @@ export default async function LocaleLayout({
     <html
       lang={locale}
       suppressHydrationWarning
-      className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}
+      className={`${beVietnamPro.variable} ${saira.variable} ${overpassMono.variable} dark`}
     >
-      <body className="min-h-screen bg-slate-50 text-slate-900 antialiased selection:bg-indigo-500/20 selection:text-indigo-900 dark:bg-[#09090b] dark:text-slate-50 dark:selection:bg-indigo-500/30 dark:selection:text-indigo-200">
+      <body>
         <Script id="nexacore-theme-init" strategy="beforeInteractive">
           {THEME_INIT_SCRIPT}
         </Script>

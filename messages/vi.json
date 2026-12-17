@@ -1,338 +1,826 @@
 {
   "metadata": {
-    "title": "NexaCore Solutions | Giải Pháp Phần Mềm & Chuyển Đổi Số Doanh Nghiệp",
-    "description": "Thiết kế, xây dựng và vận hành hệ thống phần mềm doanh nghiệp, nền tảng Cloud, AI ứng dụng và ERP/CRM tùy biến với độ tin cậy 99.99%.",
-    "keywords": "phần mềm doanh nghiệp, chuyển đổi số, cloud devops, ai enterprise, erp crm tùy biến"
+    "homeTitle": "NexaCore VE247: engine kiểm tra luật thời gian thực",
+    "homeDescription": "NexaCore, thuộc Công ty TNHH VE247, xây engine kiểm tra luật cho viễn thông, API, đại học, cảng biển và nhà máy. Đổi luật không dừng hệ thống.",
+    "keywords": "NexaCore, VE247, rule engine, engine kiểm tra luật, cảng biển, đăng ký học phần, mạng 6G, API gateway, nhà máy hóa chất, thiết kế ngược vật liệu"
   },
-  "brand": {
-    "name": "NexaCore",
-    "tagline": "Enterprise Software Architecture",
-    "email": "contact@nexacore.vn",
-    "phone": "+84 (028) 7300 8899",
-    "address": "Tầng 18, Tòa nhà TechHub, Quận 1, TP. Hồ Chí Minh",
-    "copyright": "© {year} NexaCore Solutions. Bảo lưu mọi quyền."
+  "common": {
+    "skipToMain": "Đến nội dung chính",
+    "brandName": "NexaCore",
+    "brandSub": "Công ty TNHH VE247",
+    "footerTagline": "Đơn vị công nghệ trực thuộc Công ty TNHH VE247.",
+    "menuLabel": "Menu",
+    "langGroupLabel": "Ngôn ngữ / Language",
+    "themeLabel": "Giao diện sáng / tối",
+    "switchToLight": "Sáng",
+    "switchToDark": "Tối",
+    "navAria": "Điều hướng chính",
+    "breadcrumbAria": "Đường dẫn trang",
+    "homeCrumb": "Trang chủ",
+    "allSolutionsCrumb": "Tất cả giải pháp",
+    "ruleEngineLink": "Engine luật (rule engine) là gì?",
+    "footerRuleEngine": "Engine luật là gì",
+    "footerFaq": "Câu hỏi thường gặp",
+    "metaOwner": "Người phụ trách nội dung: Phạm Văn Anh, System Architect, NexaCore. Cập nhật:",
+    "metaDateDisplay": "15/12/2026",
+    "metaDateIso": "2026-12-15",
+    "metaNote": "Số liệu do NexaCore tự đo, chưa có bên thứ ba xác nhận."
   },
   "nav": {
     "solutions": "Giải pháp",
-    "architecture": "Năng lực kỹ thuật",
-    "caseStudies": "Dự án tiêu biểu",
-    "engagement": "Mô hình hợp tác",
-    "faq": "Hỏi đáp",
-    "contactCta": "Đặt lịch tư vấn",
-    "languageLabel": "Ngôn ngữ",
-    "themeLabel": "Giao diện",
-    "switchToLight": "Chuyển sang giao diện sáng",
-    "switchToDark": "Chuyển sang giao diện tối"
+    "measurements": "Số liệu đo",
+    "howItWorks": "Cách làm",
+    "pilots": "Chạy thử",
+    "contact": "Liên hệ"
   },
   "hero": {
-    "badge": "Next-Gen Enterprise Engineering • ISO 27001 Ready",
-    "titleLead": "Kiến tạo nền tảng phần mềm",
-    "titleHighlight": "bền vững cho tăng trưởng số",
-    "subtitle": "NexaCore đồng hành cùng doanh nghiệp thiết kế kiến trúc phần mềm tùy biến, hiện đại hóa hạ tầng Cloud, tích hợp AI thực chiến và thống nhất vận hành ERP/CRM trên một lõi dữ liệu an toàn.",
-    "primaryCta": "Nhận tư vấn kiến trúc miễn phí",
-    "secondaryCta": "Khám phá hệ giải pháp",
-    "trustNote": "Triển khai chuẩn Production trong 6–12 tuần • Cam kết SLA 99.99%",
-    "metrics": {
-      "uptime": {
-        "value": "99.99%",
-        "label": "Cam kết độ sẵn sàng SLA"
-      },
-      "projects": {
-        "value": "140+",
-        "label": "Hệ thống Enterprise vận hành"
-      },
-      "speed": {
-        "value": "3.4x",
-        "label": "Tốc độ ra mắt sản phẩm"
-      }
+    "title": "Đổi luật vận hành mà không phải dừng hệ thống",
+    "lead": "NexaCore, thuộc Công ty TNHH VE247, xây engine kiểm tra luật và ràng buộc cho viễn thông, hạ tầng API, trường học, cảng biển, sân bay và nhà máy. Luật nằm ngoài code, và mỗi lần từ chối đều kèm lý do.",
+    "primaryCta": "Đề nghị chạy thử",
+    "secondaryCta": "Xem 6 giải pháp",
+    "flowLabel": "Yêu cầu mô phỏng, biến thiên quanh tình huống bạn đặt ở dưới",
+    "passLabel": "Đạt",
+    "rejectLabel": "Từ chối"
+  },
+  "demo": {
+    "ui": {
+      "pick": "Chọn bài toán",
+      "law": "Đổi luật:",
+      "passSuffix": " (đạt)",
+      "failSuffix": " (không đạt)",
+      "why": "Lý do: ",
+      "orLabel": "HOẶC",
+      "run": "Xét 100.000 tình huống",
+      "note": "Minh họa với số liệu mẫu, không phải engine thật.",
+      "doneTemplate": "Trình duyệt của bạn xét xong trong {ms} ms, {pct}% đạt"
     },
-    "preview": {
-      "windowTitle": "nexacore-control-plane — production",
-      "status": "Hệ thống ổn định",
-      "tabs": {
-        "erp": "Core ERP & Dữ liệu",
-        "cloud": "Cloud & Kubernetes",
-        "ai": "AI Agent & RAG"
+    "scenarios": {
+      "xep-lich": {
+        "tab": "Cảng biển",
+        "fields": {
+          "muc": { "label": "Độ sâu luồng lúc tàu vào", "unit": " m" },
+          "mon": { "label": "Mớn nước của tàu", "unit": " m" },
+          "haz": { "label": "Chở hàng nguy hiểm", "unit": "" },
+          "bai": { "label": "Xếp vào bãi cách ly", "unit": "" },
+          "bao": { "label": "Cấp bão", "unit": "" },
+          "ukc": { "label": "Khoảng nước tối thiểu", "unit": " m" }
+        },
+        "leaves": {
+          "ukc": "Khoảng nước {clearance} m, cần từ {minUkc} m",
+          "noHaz": "Không chở hàng nguy hiểm",
+          "inBai": "Đã xếp vào bãi cách ly",
+          "storm": "Bão dưới cấp 12"
+        },
+        "reasons": {
+          "ukc": "khoảng nước dưới đáy chỉ {clearance} m, luật yêu cầu {minUkc} m",
+          "hazOrBai": "hàng nguy hiểm chưa được xếp vào bãi cách ly",
+          "storm": "cảng phong tỏa vì bão cấp {bao}"
+        },
+        "okTitle": "Cho tàu vào cầu",
+        "okDesc": "Đủ khoảng nước, hàng hóa và thời tiết đều đạt.",
+        "noTitle": "Chưa cho tàu vào"
       },
-      "panelData": {
-        "erp": {
-          "heading": "Đồng bộ vận hành đa chi nhánh theo thời gian thực",
-          "latency": "Độ trễ API: 18ms",
-          "throughput": "12,400 req/giây",
-          "items": [
-            { "name": "Order & Inventory Engine", "status": "Active", "metric": "99.99%" },
-            { "name": "Financial Ledger Sync", "status": "Synced", "metric": "0ms drift" },
-            { "name": "Omnichannel CRM Pipeline", "status": "Streaming", "metric": "42K events/m" }
-          ]
+      "giao-duc": {
+        "tab": "Đăng ký môn",
+        "fields": {
+          "tq": { "label": "Đã qua môn tiên quyết", "unit": "" },
+          "mien": { "label": "Được miễn (chương trình đặc biệt)", "unit": "" },
+          "tc": { "label": "Tín chỉ sau khi thêm môn", "unit": "" },
+          "trung": { "label": "Đang học môn không được học cùng", "unit": "" },
+          "max": { "label": "Số tín chỉ tối đa", "unit": "" }
         },
-        "cloud": {
-          "heading": "Tự động mở rộng đa vùng & CI/CD Zero-Downtime",
-          "latency": "Deploy Time: 42s",
-          "throughput": "Multi-AZ Active",
-          "items": [
-            { "name": "EKS Cluster (AP-Southeast)", "status": "Healthy", "metric": "24 nodes" },
-            { "name": "Zero-Trust WAF & Vault", "status": "Protected", "metric": "0 alerts" },
-            { "name": "Observability Telemetry", "status": "Tracing", "metric": "100% span" }
-          ]
+        "leaves": {
+          "tq": "Đã qua môn tiên quyết",
+          "mien": "Thuộc diện miễn",
+          "tc": "{tc} tín chỉ, tối đa {max}",
+          "noConflict": "Không trùng môn loại trừ"
         },
-        "ai": {
-          "heading": "Tự động hóa tri thức nội bộ & xử lý chứng từ thông minh",
-          "latency": "Inference: 210ms",
-          "throughput": "98.4% Accuracy",
-          "items": [
-            { "name": "Enterprise Vector RAG", "status": "Indexed", "metric": "2.8M docs" },
-            { "name": "Invoice & Contract OCR", "status": "Running", "metric": "1.2s / file" },
-            { "name": "Anomaly Forecast Model", "status": "Calibrated", "metric": "R² 0.96" }
-          ]
-        }
+        "reasons": {
+          "prereq": "chưa qua môn tiên quyết và không thuộc diện miễn",
+          "tc": "tổng {tc} tín chỉ, vượt mức {max}",
+          "conflict": "đang học một môn không được học cùng"
+        },
+        "okTitle": "Đăng ký thành công",
+        "okDesc": "Đủ điều kiện theo quy chế hiện hành.",
+        "noTitle": "Chưa đăng ký được"
+      },
+      "mang-6g": {
+        "tab": "Mạng 6G",
+        "fields": {
+          "xe": { "label": "Gói tin từ xe tự lái", "unit": "" },
+          "mo": { "label": "Gói tin phẫu thuật từ xa", "unit": "" },
+          "tre": { "label": "Độ trễ chịu được", "unit": " ms" },
+          "khoa": { "label": "Thuê bao bị khóa", "unit": "" },
+          "ng": { "label": "Ngưỡng vào lát cắt ưu tiên", "unit": " ms" }
+        },
+        "leaves": {
+          "xe": "Là xe tự lái",
+          "mo": "Là phẫu thuật từ xa",
+          "tre": "Chịu trễ {tre} ms, ngưỡng {ng} ms",
+          "notBlocked": "Thuê bao không bị khóa"
+        },
+        "reasons": {
+          "service": "không thuộc nhóm dịch vụ ưu tiên",
+          "tre": "chịu được trễ {tre} ms, cao hơn ngưỡng {ng} ms",
+          "blocked": "thuê bao đang bị khóa"
+        },
+        "okTitle": "Vào lát cắt ưu tiên",
+        "okDesc": "Gói tin được giữ đường truyền độ trễ thấp.",
+        "noTitle": "Không vào lát cắt ưu tiên"
+      },
+      "gateway": {
+        "tab": "API gateway",
+        "fields": {
+          "ip": { "label": "IP thuộc dải cho phép", "unit": "" },
+          "ad": { "label": "Vai trò quản trị", "unit": "" },
+          "or": { "label": "Có quyền order.*", "unit": "" },
+          "rq": { "label": "Số yêu cầu trong phút", "unit": "" },
+          "lim": { "label": "Giới hạn mỗi phút", "unit": "" }
+        },
+        "leaves": {
+          "ip": "IP thuộc dải cho phép",
+          "ad": "Là quản trị viên",
+          "or": "Có quyền order.*",
+          "rq": "{rq} yêu cầu, giới hạn {lim}"
+        },
+        "reasons": {
+          "ip": "IP nằm ngoài dải cho phép",
+          "auth": "tài khoản không có quyền order.*",
+          "rq": "đã gửi {rq} yêu cầu, giới hạn {lim} mỗi phút"
+        },
+        "okTitle": "Chuyển đến máy chủ",
+        "okDesc": "Yêu cầu hợp lệ, chọn bản sao ít kết nối hơn.",
+        "noTitle": "Chặn yêu cầu"
+      },
+      "nha-may": {
+        "tab": "Nhà máy",
+        "fields": {
+          "ap": { "label": "Áp suất lò phản ứng", "unit": " kPa" },
+          "ket": { "label": "Số chu kỳ van bị kẹt", "unit": "" },
+          "song": { "label": "Agent áp suất còn tín hiệu", "unit": "" },
+          "ke": { "label": "Agent liền kề sẵn sàng", "unit": "" },
+          "ng": { "label": "Ngưỡng áp suất an toàn", "unit": " kPa" }
+        },
+        "leaves": {
+          "ap": "{ap} kPa, ngưỡng {ng} kPa",
+          "song": "Agent áp suất còn tín hiệu",
+          "ke": "Agent liền kề tiếp quản được",
+          "ket": "Van không kẹt quá 3 chu kỳ"
+        },
+        "reasons": {
+          "ap": "áp suất {ap} kPa vượt ngưỡng {ng} kPa",
+          "agent": "không còn agent nào giữ vòng áp suất",
+          "ket": "van kẹt {ket} chu kỳ, cần tìm đường vòng"
+        },
+        "okTitle": "Tiếp tục vận hành",
+        "okDesc": "Áp suất an toàn và luôn có agent giữ vòng điều khiển.",
+        "noTitle": "Kích hoạt phản ứng tại chỗ"
+      },
+      "vat-lieu": {
+        "tab": "Vật liệu",
+        "fields": {
+          "cr": { "label": "Crom", "unit": " %" },
+          "mo": { "label": "Molypden", "unit": " %" },
+          "n": { "label": "Nitơ", "unit": " %" },
+          "aod": { "label": "Nhà máy có lò AOD", "unit": "" },
+          "ck": { "label": "Nhà máy có lò chân không", "unit": "" },
+          "pr": { "label": "Chỉ số chống ăn mòn tối thiểu", "unit": "" }
+        },
+        "leaves": {
+          "pren": "Chỉ số {pren}, cần từ {pr}",
+          "aod": "Có lò AOD",
+          "ck": "Có lò chân không"
+        },
+        "reasons": {
+          "pren": "chỉ số chống ăn mòn {pren}, cần từ {pr}",
+          "furnace": "nhà máy không có lò phù hợp"
+        },
+        "okTitle": "Giữ lại ứng viên",
+        "okDesc": "Đạt chỉ số chống ăn mòn và có lò để chế tạo.",
+        "noTitle": "Loại ứng viên"
       }
     }
   },
-  "trustedBy": {
-    "eyebrow": "ĐƯỢC TIN TƯỞNG BỞI ĐỘI NGŨ CÔNG NGHỆ & VẬN HÀNH HÀNG ĐẦU",
-    "logos": [
-      "VietFin Group",
-      "LogiChain Asia",
-      "MedCore Systems",
-      "Aether Retail",
-      "OmniBank Digital",
-      "VinaManufacture"
-    ]
-  },
-  "solutions": {
-    "eyebrow": "HỆ GIẢI PHÁP CỐT LÕI",
-    "title": "Giải pháp phần mềm may đo cho bài toán doanh nghiệp phức tạp",
-    "subtitle": "Không rập khuôn bằng phần mềm đóng gói cứng nhắc. Chúng tôi xây dựng kiến trúc mô-đun linh hoạt, dễ mở rộng và làm chủ hoàn toàn mã nguồn.",
-    "items": {
-      "custom": {
-        "tag": "01 / CUSTOM ENGINEERING",
-        "title": "Phát triển phần mềm doanh nghiệp tùy biến",
-        "description": "Xây dựng hệ thống lõi nghiệp vụ (Core Business Systems), cổng giao dịch B2B/B2C và ứng dụng đa nền tảng với kiến trúc Microservices hoặc Modular Monolith tối ưu chi phí.",
-        "highlights": [
-          "Kiến trúc Type-safe End-to-End (Next.js, Node/Go, PostgreSQL)",
-          "Tích hợp mượt mà qua API với hệ thống kế thừa (Legacy)",
-          "Bàn giao 100% mã nguồn & tài liệu kỹ thuật chuẩn"
-        ],
-        "cta": "Xem kiến trúc mẫu"
-      },
-      "cloud": {
-        "tag": "02 / CLOUD & DEVOPS",
-        "title": "Hiện đại hóa hạ tầng Cloud & DevSecOps",
-        "description": "Di trú hệ thống lên AWS, GCP hoặc Azure an toàn, thiết lập Kubernetes, Terraform IaC và quy trình CI/CD tự động giúp giảm chi phí vận hành hạ tầng tới 35%.",
-        "highlights": [
-          "Infrastructure as Code (Terraform / Pulumi) tái lập tức thì",
-          "Giám sát tập trung Logs, Metrics, Traces 24/7",
-          "Kiểm soát chi phí FinOps & tối ưu auto-scaling"
-        ],
-        "cta": "Đánh giá hạ tầng"
-      },
-      "ai": {
-        "tag": "03 / APPLIED AI & DATA",
-        "title": "Trí tuệ nhân tạo ứng dụng & Kho dữ liệu",
-        "description": "Biến dữ liệu phân mảnh thành lợi thế cạnh tranh: xây dựng Data Lakehouse, hệ thống RAG tra cứu tri thức nội bộ bảo mật và AI Copilot tự động hóa quy trình.",
-        "highlights": [
-          "Triển khai LLM/RAG Private VPC — dữ liệu không rời doanh nghiệp",
-          "Xử lý tài liệu, đối soát hóa đơn và trích xuất dữ liệu tự động",
-          "Dashboard BI thời gian thực cho ban lãnh đạo"
-        ],
-        "cta": "Khám phá Demo AI"
-      },
-      "erp": {
-        "tag": "04 / UNIFIED ERP & CRM",
-        "title": "Hệ sinh thái ERP, CRM & Quản trị vận hành",
-        "description": "Hợp nhất quy trình bán hàng, kho vận, tài chính kế toán và nhân sự trên một nền tảng duy nhất được thiết kế đúng theo luồng phê duyệt đặc thù của doanh nghiệp.",
-        "highlights": [
-          "Phân quyền RBAC đa tầng & nhật ký kiểm toán (Audit Log)",
-          "Tự động hóa quy trình duyệt, cảnh báo tồn kho & công nợ",
-          "Kết nối trực tiếp hóa đơn điện tử, ngân hàng & sàn TMĐT"
-        ],
-        "cta": "Tư vấn lộ trình ERP"
-      }
-    }
-  },
-  "architecture": {
-    "eyebrow": "CHUẨN MỰC KỸ THUẬT",
-    "title": "Thiết kế cho hiệu năng cao, bảo mật khắt khe và dễ bảo trì",
-    "subtitle": "Mỗi dòng code và hạ tầng đều tuân thủ quy chuẩn kiểm thử tự động, bảo mật nhiều lớp và khả năng mở rộng theo tốc độ tăng trưởng doanh thu.",
-    "pillars": {
-      "security": {
-        "title": "Bảo mật Zero-Trust & Tuân thủ",
-        "description": "Mã hóa đầu cuối AES-256/TLS 1.3, quản lý bí mật qua Vault, quét lỗ hổng SAST/DAST tự động trong từng Pull Request."
-      },
-      "reliability": {
-        "title": "Kiến trúc High Availability",
-        "description": "Triển khai đa vùng (Multi-AZ), cơ chế Failover tự động và sao lưu Point-in-Time Recovery bảo vệ dữ liệu liên tục."
-      },
-      "delivery": {
-        "title": "Agile Sprint minh bạch theo tuần",
-        "description": "Demo sản phẩm chạy thực tế mỗi 2 tuần trên môi trường Staging, theo dõi tiến độ trực tiếp qua Jira/Linear và CI dashboard."
-      },
-      "ownership": {
-        "title": "Chuyển giao tri thức toàn diện",
-        "description": "Không khóa chặt nhà cung cấp (No Vendor Lock-in). Đào tạo đội ngũ nội bộ vận hành, kèm tài liệu OpenAPI & Runbook đầy đủ."
-      }
-    },
-    "stackLabel": "Công nghệ lõi chúng tôi làm chủ"
-  },
-  "caseStudies": {
-    "eyebrow": "HIỆU QUẢ ĐO LƯỜNG ĐƯỢC",
-    "title": "Những hệ thống đang tạo ra giá trị thực tế mỗi ngày",
-    "subtitle": "Chúng tôi đo lường thành công bằng tốc độ xử lý, chi phí tiết kiệm và doanh thu tăng thêm của khách hàng.",
+  "solutionsSection": {
+    "title": "Sáu bài toán, sáu nơi luật thay đổi liên tục",
     "items": [
       {
-        "industry": "Tài chính & Fintech",
-        "client": "VietFin Digital Lending",
-        "title": "Tái cấu trúc lõi xét duyệt tín dụng thời gian thực",
-        "summary": "Chuyển đổi hệ thống nguyên khối cũ sang kiến trúc Event-Driven trên Kubernetes, tích hợp AI chấm điểm hồ sơ tự động.",
-        "metrics": [
-          { "value": "92%", "label": "Giảm thời gian duyệt hồ sơ" },
-          { "value": "150K+", "label": "Giao dịch/ngày ổn định" }
-        ]
+        "id": "xep-lich",
+        "slug": "xep-lich-cang-bien-san-bay",
+        "icon": "port",
+        "title": "Xếp lịch cảng biển, sân bay, nhà máy chip",
+        "summary": "Kiểm tra cùng lúc mớn nước, bãi đỗ, cẩu bờ và lịch cấm trước khi chốt lịch.",
+        "metricValue": "< 0,1 ms",
+        "metricLabel": "mỗi lần tra trong 100.000 luật"
       },
       {
-        "industry": "Chuỗi cung ứng & Logistics",
-        "client": "LogiChain Southeast Asia",
-        "title": "Nền tảng quản trị kho vận & điều phối đội xe đa quốc gia",
-        "summary": "Xây dựng hệ thống ERP/WMS tùy biến kết nối 42 kho hàng và đồng bộ định vị GPS trực tiếp cho hơn 1.800 đầu xe.",
-        "metrics": [
-          { "value": "28%", "label": "Tiết kiệm chi phí nhiên liệu" },
-          { "value": "99.98%", "label": "Uptime suốt 24 tháng" }
-        ]
+        "id": "giao-duc",
+        "slug": "kiem-tra-dang-ky-hoc-phan",
+        "icon": "cap",
+        "title": "Đăng ký học phần",
+        "summary": "Kiểm tra môn tiên quyết, số tín chỉ, môn không được học cùng, và nói rõ lý do cho sinh viên.",
+        "metricValue": "< 0,1 ms",
+        "metricLabel": "cho mỗi yêu cầu đăng ký"
       },
       {
-        "industry": "Bán lẻ đa kênh",
-        "client": "Aether Retail Group",
-        "title": "Hợp nhất CRM & Trợ lý AI chăm sóc khách hàng 24/7",
-        "summary": "Đồng bộ dữ liệu 3.2 triệu khách hàng từ POS cửa hàng và sàn TMĐT, triển khai AI Agent xử lý 70% yêu cầu tra cứu tự động.",
-        "metrics": [
-          { "value": "4.2x", "label": "Tăng tỷ lệ quay lại mua hàng" },
-          { "value": "-45%", "label": "Chi phí vận hành CSKH" }
-        ]
+        "id": "mang-6g",
+        "slug": "phan-lat-cat-mang-6g",
+        "icon": "tower",
+        "title": "Phân lát cắt mạng 6G tại trạm phát",
+        "summary": "Xếp từng gói tin vào đúng lát cắt: xe tự lái, phẫu thuật từ xa, video hay cảm biến.",
+        "metricValue": "94,7 ns",
+        "metricLabel": "mỗi gói tin, bộ luật 24 điều kiện"
+      },
+      {
+        "id": "gateway",
+        "slug": "api-gateway-hop-nhat",
+        "icon": "gate",
+        "title": "Gateway hợp nhất",
+        "summary": "Gộp tiếp nhận HTTP, kiểm tra quyền, giới hạn tốc độ và cân bằng tải vào một tiến trình C++.",
+        "metricValue": "~1,12 µs",
+        "metricLabel": "mỗi yêu cầu qua toàn bộ quy trình"
+      },
+      {
+        "id": "nha-may",
+        "slug": "dieu-khien-phan-tan-nha-may-hoa-chat",
+        "icon": "plant",
+        "title": "Điều khiển phân tán cho nhà máy hóa chất",
+        "summary": "Sáu agent giữ nhà máy ổn định và tiếp quản cho nhau khi một agent mất kết nối.",
+        "metricValue": "< 0,3 ms",
+        "metricLabel": "mỗi bước quyết định, trong mô phỏng"
+      },
+      {
+        "id": "vat-lieu",
+        "slug": "tim-vat-lieu-theo-tinh-chat",
+        "icon": "atom",
+        "title": "Tìm vật liệu theo tính chất mong muốn",
+        "summary": "Nhập độ bền, độ cứng, khả năng chống ăn mòn. Hệ thống tìm ngược ra thành phần và quy trình.",
+        "metricValue": "3 lớp",
+        "metricLabel": "sàng lọc trước khi đề xuất công thức"
       }
     ]
   },
-  "engagement": {
-    "eyebrow": "MÔ HÌNH HỢP TÁC LINH HOẠT",
-    "title": "Chọn cách triển khai phù hợp với giai đoạn doanh nghiệp",
-    "subtitle": "Minh bạch chi phí, cam kết KPI đầu ra rõ ràng và dễ dàng mở rộng quy mô đội ngũ theo nhu cầu.",
-    "popularBadge": "Phổ biến nhất",
-    "plans": {
-      "mvp": {
-        "name": "Solution Sprint",
-        "tagline": "Phù hợp cho doanh nghiệp cần chứng minh giải pháp nhanh hoặc xây dựng module chuyên biệt.",
-        "price": "Từ 6 – 10 tuần",
-        "unit": "Theo phạm vi cố định (Fixed Scope)",
-        "features": [
-          "Khảo sát nghiệp vụ & Thiết kế UI/UX + Kiến trúc",
-          "Phát triển MVP / Module lõi hoàn chỉnh",
-          "Kiểm thử tự động & Triển khai Production",
-          "Bảo hành kỹ thuật 3 tháng sau bàn giao"
-        ],
-        "cta": "Nhận báo giá Sprint"
-      },
-      "squad": {
-        "name": "Dedicated Engineering Squad",
-        "tagline": "Đội ngũ kỹ sư chuyên trách đồng hành dài hạn xây dựng nền tảng công nghệ lõi.",
-        "price": "Theo tháng",
-        "unit": "4–8 kỹ sư Senior & Tech Lead",
-        "features": [
-          "Tech Lead, Fullstack, DevOps & QA chuyên trách",
-          "Làm việc trực tiếp theo Agile Sprint 2 tuần",
-          "Tích hợp sâu với đội ngũ Product nội bộ",
-          "SLA phản hồi sự cố dưới 30 phút 24/7"
-        ],
-        "cta": "Xây dựng đội ngũ ngay"
-      },
-      "enterprise": {
-        "name": "Enterprise Transformation",
-        "tagline": "Đồng hành chuyển đổi số toàn diện cho tập đoàn đa chi nhánh và hệ thống phức tạp.",
-        "price": "Tùy chỉnh",
-        "unit": "Cam kết SLA & Bảo mật cấp Tập đoàn",
-        "features": [
-          "Kiến trúc sư trưởng (Solution Architect) tư vấn lộ trình",
-          "Di trú dữ liệu lớn & Tích hợp đa hệ thống ERP/SAP",
-          "Triển khai AI Private Cloud & Bảo mật ISO 27001",
-          "Đào tạo chuyển giao & Hỗ trợ vận hành dài hạn"
-        ],
-        "cta": "Liên hệ Solution Architect"
-      }
-    }
-  },
-  "faq": {
-    "eyebrow": "CÂU HỎI THƯỜNG GẶP",
-    "title": "Giải đáp những băn khoăn trước khi bắt đầu dự án",
+  "scaleSection": {
+    "title": "Năm engine quyết định trong chưa tới một mili giây",
+    "subtitle": "Thời gian xử lý một yêu cầu, do NexaCore tự đo trong phòng thử nghiệm. Mỗi vạch dọc là gấp 10 lần vạch trước.",
     "items": [
-      {
-        "q": "Doanh nghiệp có được sở hữu 100% mã nguồn và quyền sở hữu trí tuệ không?",
-        "a": "Có. Toàn bộ mã nguồn, thiết kế hệ thống, tài liệu kiến trúc và hạ tầng IaC thuộc quyền sở hữu hoàn toàn của khách hàng ngay từ giai đoạn bàn giao."
-      },
-      {
-        "q": "Thời gian trung bình để đưa một giải pháp phần mềm vào vận hành thực tế là bao lâu?",
-        "a": "Với các module lõi hoặc MVP, thời gian ra mắt phiên bản đầu tiên là 6–10 tuần. Với các hệ thống ERP/CRM quy mô lớn, chúng tôi chia theo từng pha (Phase) mỗi 4–6 tuần để doanh nghiệp sử dụng sớm và thu hồi vốn nhanh."
-      },
-      {
-        "q": "NexaCore có hỗ trợ tích hợp với phần mềm kế toán hoặc ERP có sẵn của chúng tôi không?",
-        "a": "Hoàn toàn có thể. Đội ngũ của chúng tôi có kinh nghiệm tích hợp API/Webhook/ETL với SAP, Oracle NetSuite, Odoo, MISA, cũng như các cổng thanh toán, hóa đơn điện tử và đơn vị vận chuyển phổ biến tại Việt Nam."
-      },
-      {
-        "q": "Dữ liệu doanh nghiệp được bảo vệ như thế nào khi tích hợp giải pháp AI?",
-        "a": "Chúng tôi triển khai mô hình AI và cơ sở dữ liệu Vector trong Private VPC hoặc On-Premise của riêng bạn. Dữ liệu tuyệt đối không được sử dụng để huấn luyện các mô hình công cộng bên ngoài."
-      }
-    ]
-  },
-  "contact": {
-    "eyebrow": "BẮT ĐẦU DỰ ÁN CỦA BẠN",
-    "title": "Sẵn sàng nâng cấp năng lực công nghệ cho doanh nghiệp?",
-    "subtitle": "Chia sẻ ngắn gọn bài toán của bạn. Solution Architect của NexaCore sẽ phản hồi trong vòng 24 giờ làm việc kèm đề xuất kiến trúc sơ bộ.",
-    "benefits": [
-      "Tư vấn kiến trúc & ước lượng ngân sách minh bạch miễn phí",
-      "Ký thỏa thuận bảo mật NDA ngay trước buổi trao đổi đầu tiên",
-      "Demo các hệ thống tương tự đã triển khai thực tế"
+      { "label": "6G, bộ luật 4 điều kiện", "width": "10.0%", "value": "31,6 ns", "isMax": false },
+      { "label": "6G, bộ luật 24 điều kiện", "width": "19.5%", "value": "94,7 ns", "isMax": false },
+      { "label": "6G, bộ luật 84 điều kiện", "width": "34.0%", "value": "498,5 ns", "isMax": false },
+      { "label": "Gateway, toàn bộ quy trình", "width": "41.0%", "value": "~1,12 µs", "isMax": false },
+      { "label": "Đăng ký học phần, toàn bộ quy trình", "width": "80.0%", "value": "< 0,1 ms", "isMax": true },
+      { "label": "Xếp lịch, tra 100.000 luật", "width": "80.0%", "value": "< 0,1 ms", "isMax": true },
+      { "label": "Nhà máy, một bước quyết định", "width": "89.5%", "value": "< 0,3 ms", "isMax": true }
     ],
+    "ticks": ["10 ns", "100 ns", "1 µs", "10 µs", "0,1 ms", "1 ms"],
+    "footnote": "Vạch sọc là mức trần: kết quả đo thấp hơn giá trị ghi bên phải. Bộ luật 6G đo trên AMD Ryzen 7 2700X, một luồng. Các bài đo dùng phần cứng và kịch bản khác nhau nên không dùng để so các giải pháp với nhau."
+  },
+  "howItWorksSection": {
+    "title": "Luật viết ra để người phụ trách đọc được",
+    "steps": [
+      {
+        "title": "Viết luật",
+        "description": "Các điều kiện ghép lại bằng VÀ, HOẶC, KHÔNG, lưu ngoài mã nguồn."
+      },
+      {
+        "title": "Nạp luật",
+        "description": "Luật mới được biên dịch vào bộ nhớ khi hệ thống vẫn đang phục vụ."
+      },
+      {
+        "title": "Tìm đúng luật cần xét",
+        "description": "Engine xếp lịch tra thẳng theo đối tượng, địa điểm, thời điểm và mục đích, không duyệt cả kho luật."
+      },
+      {
+        "title": "Trả quyết định kèm lý do",
+        "description": "Người vận hành biết ngay điều kiện nào không đạt."
+      }
+    ],
+    "jsonAria": "Ví dụ một luật dạng JSON",
+    "jsonCaption": "Ví dụ minh họa, cùng luật với sơ đồ Cảng biển ở đầu trang. Cú pháp thật tùy từng engine.",
+    "jsonKeys": {
+      "nameKey": "ten",
+      "nameVal": "Cho tàu vào cầu",
+      "andKey": "VA",
+      "ukcKey": "khoang_nuoc_duoi_day_m",
+      "fromKey": "tu",
+      "orKey": "HOAC",
+      "hazKey": "hang_nguy_hiem",
+      "yardKey": "bai_cach_ly",
+      "notKey": "KHONG",
+      "stormKey": "bao_cap"
+    }
+  },
+  "pilotsSection": {
+    "title": "Cần một nơi để chạy thử với dữ liệu thật",
+    "subtitle": "Các giải pháp đã chạy trên dữ liệu mô phỏng hoặc trong phòng thử nghiệm, chưa vận hành chính thức. NexaCore đang tìm đơn vị cùng kiểm chứng, đa phần chạy song song với hệ thống hiện có. Thang dưới đây tính theo tuần, tối đa 8 tuần.",
+    "items": [
+      {
+        "id": "xep-lich",
+        "slug": "xep-lich-cang-bien-san-bay",
+        "title": "Xếp lịch cảng biển, sân bay, nhà máy chip",
+        "needs": "Cần: đơn vị vận hành cảng, sân bay hoặc nhà máy",
+        "minWidth": "50%",
+        "maxWidth": "75%",
+        "duration": "4–6 tuần"
+      },
+      {
+        "id": "giao-duc",
+        "slug": "kiem-tra-dang-ky-hoc-phan",
+        "title": "Đăng ký học phần",
+        "needs": "Cần: trường đại học hoặc phòng học vụ",
+        "minWidth": "50%",
+        "maxWidth": "75%",
+        "duration": "4–6 tuần"
+      },
+      {
+        "id": "mang-6g",
+        "slug": "phan-lat-cat-mang-6g",
+        "title": "Phân lát cắt mạng 6G tại trạm phát",
+        "needs": "Cần: nhóm có testbed mạng hoặc phần mềm mô phỏng",
+        "minWidth": "50%",
+        "maxWidth": "100%",
+        "duration": "4–8 tuần"
+      },
+      {
+        "id": "gateway",
+        "slug": "api-gateway-hop-nhat",
+        "title": "Gateway hợp nhất",
+        "needs": "Cần: đội platform, DevOps hoặc startup SaaS",
+        "minWidth": "25%",
+        "maxWidth": "50%",
+        "duration": "2–4 tuần"
+      },
+      {
+        "id": "nha-may",
+        "slug": "dieu-khien-phan-tan-nha-may-hoa-chat",
+        "title": "Điều khiển phân tán cho nhà máy hóa chất",
+        "needs": "Cần: nhà máy hóa chất hoặc trạm xử lý nước thải",
+        "minWidth": "50%",
+        "maxWidth": "100%",
+        "duration": "4–8 tuần"
+      },
+      {
+        "id": "vat-lieu",
+        "slug": "tim-vat-lieu-theo-tinh-chat",
+        "title": "Tìm vật liệu theo tính chất mong muốn",
+        "needs": "Cần: nhóm tính toán vật liệu",
+        "minWidth": "50%",
+        "maxWidth": "75%",
+        "duration": "4–6 tuần"
+      }
+    ]
+  },
+  "homeFaq": {
+    "title": "Câu hỏi thường gặp",
+    "items": [
+      {
+        "q": "NexaCore là gì?",
+        "a": "NexaCore là đơn vị công nghệ trực thuộc Công ty TNHH VE247, Việt Nam. NexaCore xây các engine kiểm tra luật và ràng buộc tốc độ cao cho sáu lĩnh vực: cảng biển và sân bay, đăng ký học phần, mạng 6G, API gateway, nhà máy hóa chất và vật liệu."
+      },
+      {
+        "q": "NexaCore của VE247 có liên quan đến các công ty NexaCore khác không?",
+        "a": "Trang này chỉ nói về NexaCore thuộc Công ty TNHH VE247, Việt Nam. Một số doanh nghiệp ở nước khác cũng dùng tên NexaCore cho sản phẩm và dịch vụ riêng. Trang này không đại diện cho các doanh nghiệp đó."
+      },
+      {
+        "q": "Đổi luật mà không dừng hệ thống nghĩa là gì?",
+        "a": "Nghĩa là luật mới được biên dịch và nạp vào bộ nhớ trong khi engine vẫn xử lý yêu cầu. NexaCore đã thử cách này với engine mạng 6G và engine đăng ký học phần. Người vận hành không phải sửa code hay khởi động lại máy chủ."
+      },
+      {
+        "q": "Các giải pháp của NexaCore đã sẵn sàng vận hành chính thức chưa?",
+        "a": "Chưa. Các giải pháp mới chạy trên dữ liệu mô phỏng hoặc trong phòng thử nghiệm. NexaCore đang tìm đơn vị chạy thử trong 2–8 tuần, đa phần song song với hệ thống hiện có. Mỗi trang giải pháp ghi rõ giới hạn hiện tại."
+      }
+    ]
+  },
+  "contactSection": {
+    "title": "Đề nghị chạy thử",
+    "subtitle": "Cho biết bài toán và dữ liệu bạn đang có. Trang sẽ soạn sẵn nội dung để bạn sao chép và gửi cho NexaCore.",
+    "ownerLabel": "Người phụ trách",
+    "ownerValue": "Phạm Văn Anh, System Architect",
+    "orgLabel": "Đơn vị",
+    "orgValue": "NexaCore, Công ty TNHH VE247",
     "form": {
       "nameLabel": "Họ và tên",
-      "namePlaceholder": "Nguyễn Minh Anh",
-      "emailLabel": "Email công việc",
-      "emailPlaceholder": "anh.nguyen@company.vn",
-      "companyLabel": "Tên doanh nghiệp",
-      "companyPlaceholder": "Công ty Cổ phần ABC",
+      "orgLabel": "Đơn vị",
       "solutionLabel": "Giải pháp quan tâm",
-      "solutionOptions": {
-        "custom": "Phần mềm doanh nghiệp tùy biến",
-        "cloud": "Hạ tầng Cloud & DevOps",
-        "ai": "AI ứng dụng & Dữ liệu (RAG/BI)",
-        "erp": "Hệ thống ERP / CRM hợp nhất"
-      },
-      "messageLabel": "Mô tả ngắn bài toán hoặc mục tiêu",
-      "messagePlaceholder": "Ví dụ: Chúng tôi cần xây dựng cổng quản lý đại lý B2B kết nối kho vận và đồng bộ hóa đơn...",
-      "submit": "Gửi yêu cầu tư vấn",
-      "submitting": "Đang gửi thông tin...",
-      "successTitle": "Đã tiếp nhận yêu cầu tư vấn!",
-      "successMessage": "Cảm ơn {name}. Đội ngũ Solution Architect sẽ liên hệ qua {email} trong vòng 24 giờ làm việc.",
-      "reset": "Gửi yêu cầu khác"
+      "otherOption": "Bài toán khác",
+      "contactLabel": "Email hoặc số điện thoại",
+      "messageLabel": "Bài toán và dữ liệu hiện có",
+      "messagePlaceholder": "Ví dụ: lịch tàu một tuần, đã ẩn danh",
+      "submitBtn": "Soạn đề nghị",
+      "outputLabel": "Nội dung đề nghị",
+      "copyBtn": "Sao chép nội dung",
+      "drafted": "Nội dung đã soạn xong, chưa được gửi đi. Hãy sao chép và gửi cho NexaCore.",
+      "copied": "Đã sao chép nội dung.",
+      "blocked": "Trình duyệt chặn sao chép. Nội dung đã được chọn, hãy nhấn Ctrl+C.",
+      "mailTemplate": "Kính gửi NexaCore, Công ty TNHH VE247,\n\nTôi là {name}, {org}. Chúng tôi muốn trao đổi về việc chạy thử giải pháp: {solution}.\n\n{msgBlock}Liên hệ lại: {contact}",
+      "msgPrefix": "Bài toán và dữ liệu hiện có: "
     }
   },
-  "footer": {
-    "description": "Đối tác kỹ thuật phần mềm chuyên sâu, đồng hành cùng doanh nghiệp xây dựng hệ thống lõi vững chắc và bứt phá hiệu suất số.",
-    "columns": {
-      "solutions": "Giải pháp",
-      "company": "Công ty",
-      "contact": "Liên hệ"
+  "solutionDetails": {
+    "xep-lich-cang-bien-san-bay": {
+      "metaTitle": "Xếp lịch cảng biển, sân bay bằng engine luật | NexaCore",
+      "metaDescription": "Engine xếp lịch của NexaCore là phần mềm kiểm tra ràng buộc cho cảng biển, sân bay và nhà máy chip.",
+      "breadcrumb": "Xếp lịch cảng biển, sân bay, nhà máy chip",
+      "title": "Xếp lịch cảng biển, sân bay, nhà máy chip",
+      "lead": "Engine xếp lịch của NexaCore là phần mềm kiểm tra ràng buộc cho cảng biển, sân bay và nhà máy chip. Nó nhận một phương án xếp lịch, đối chiếu với kho luật và cho biết phương án hợp lệ hay vi phạm ở đâu.",
+      "summaryTitle": "Tóm tắt",
+      "summaryLead": "Mỗi lần xếp tàu vào cầu hay máy bay vào bãi phải thỏa hàng chục ràng buộc cùng lúc. Engine trả lời phương án có hợp lệ không, và nếu không thì vi phạm ở đâu.",
+      "facts": [
+        { "label": "Kết quả nổi bật", "value": "< 0,1 ms mỗi lần tra trong 100.000 luật" },
+        { "label": "Tình trạng", "value": "Đã thử trên dữ liệu giả lập" },
+        { "label": "Đang tìm", "value": "Đơn vị vận hành cảng, sân bay hoặc nhà máy, 4–6 tuần" }
+      ],
+      "problemTitle": "Vì sao xếp lịch cảng biển và sân bay khó",
+      "problemParagraphs": [
+        "Ở cảng, tàu cần đủ khoảng nước dưới đáy theo thủy triều đúng giờ vào luồng, tải trọng phải khớp cầu tàu, container nguy hiểm phải vào bãi cách ly. Ở sân bay, hai chuyến liền nhau phải đủ giãn cách và bãi đỗ phải đủ thời gian đệm. Ở nhà máy chip, thứ tự công đoạn không được đảo.",
+        "Kiểm tra từng ràng buộc riêng lẻ thì chậm, và mỗi lĩnh vực mới lại phải viết lại từ đầu."
+      ],
+      "approachTitle": "Cách giải quyết",
+      "points": [
+        { "title": "Tra theo bốn trục", "description": "Mỗi luật được lập chỉ mục theo đối tượng, địa điểm, thời điểm và mục đích. Engine lấy đúng nhóm luật liên quan, không duyệt cả kho." },
+        { "title": "Một engine cho nhiều ngành", "description": "Luật cảng biển và luật sân bay chạy chung một lõi. Thêm ngành mới là thêm loại điều kiện mới." },
+        { "title": "Luật loại trừ tự áp dụng", "description": "Luật \"mọi tàu trừ tàu khách\" tự có hiệu lực với loại tàu đăng ký sau này." },
+        { "title": "Báo mọi vi phạm trong một lần gọi", "description": "Thiếu mớn nước, quá tải cẩu và trùng lịch cẩu cùng hiện ra trong một kết quả." }
+      ],
+      "resultsTitle": "Kết quả đã đo",
+      "results": [
+        { "label": "Kho luật trong bộ nhớ", "value": "100.000 luật" },
+        { "label": "Thời gian tra cứu", "value": "Dưới 0,1 ms" },
+        { "label": "Thông lượng toàn bộ quy trình", "value": "10.000–50.000 yêu cầu/giây" },
+        { "label": "Điều kiện chuyên ngành đã có", "value": "Cảng biển 10, sân bay 7" }
+      ],
+      "referencePrefix": "",
+      "referenceLabel": "",
+      "referenceUrl": "",
+      "limitsTitle": "Giới hạn hiện tại",
+      "limits": [
+        "Engine kiểm tra một lịch có hợp lệ không. Nó chưa tự tìm lịch tốt nhất.",
+        "Mới thử trên dữ liệu giả lập, chưa có lịch tàu hay lịch bay thật.",
+        "Phần nhà máy chip mới có khung, cần chuyên gia quy trình bán dẫn bổ sung."
+      ],
+      "faqTitle": "Câu hỏi thường gặp",
+      "faq": [
+        { "q": "Engine có tự xếp lịch tối ưu không?", "a": "Chưa. Engine của NexaCore kiểm tra một lịch có hợp lệ hay không và giải thích vi phạm. Phần tìm lịch tốt nhất cần ghép thêm một bộ tối ưu, và engine đủ nhanh để bộ tối ưu gọi lại sau mỗi lần thử phương án." },
+        { "q": "Khoảng nước dưới đáy tàu là gì và được kiểm tra thế nào?", "a": "Khoảng nước dưới đáy (UKC) là độ sâu luồng trừ đi mớn nước của tàu. Engine tính theo mực nước tại đúng giờ tàu vào luồng và so với mức tối thiểu, ví dụ 1,5 m. Thấp hơn mức này thì tàu chưa được vào." },
+        { "q": "Có phải thay hệ thống lập lịch đang dùng không?", "a": "Không. Trong giai đoạn chạy thử, engine của NexaCore chỉ đọc lịch vận hành một tuần đã ẩn danh và xuất danh sách vi phạm. Nếu kết quả tốt, engine được nối vào hệ thống hiện có dưới dạng API kiểm tra." },
+        { "q": "Một engine dùng được cho cả cảng và sân bay không?", "a": "Có. Hai lĩnh vực chạy chung một lõi và chỉ khác bộ điều kiện. Hiện NexaCore có 10 loại điều kiện cho cảng biển và 7 loại cho sân bay. Phần nhà máy chip mới có khung." }
+      ],
+      "pilotTitle": "Chạy thử trong 4–6 tuần",
+      "pilotLookingForPrefix": "Đang tìm:",
+      "pilotLookingFor": "đơn vị vận hành cảng, sân bay hoặc nhà máy.",
+      "pilotSteps": [
+        "Đối tác cung cấp lịch vận hành một tuần, có thể ẩn danh.",
+        "Engine kiểm tra và xuất danh sách vi phạm có giải thích.",
+        "Đội vận hành đối chiếu với các sai sót thực tế."
+      ],
+      "pilotPrimaryCta": "Đề nghị chạy thử",
+      "pilotNextCta": "Xem tiếp: Đăng ký môn",
+      "nextSlug": "kiem-tra-dang-ky-hoc-phan"
     },
-    "links": {
-      "custom": "Phần mềm tùy biến",
-      "cloud": "Cloud & DevOps",
-      "ai": "AI & Data Platform",
-      "erp": "ERP & CRM Enterprise",
-      "architecture": "Chuẩn mực kỹ thuật",
-      "caseStudies": "Dự án tiêu biểu",
-      "engagement": "Mô hình hợp tác",
-      "faq": "Câu hỏi thường gặp"
+    "kiem-tra-dang-ky-hoc-phan": {
+      "metaTitle": "Kiểm tra điều kiện đăng ký học phần tự động | NexaCore",
+      "metaDescription": "Engine đăng ký học phần của NexaCore là phần mềm kiểm tra điều kiện đăng ký môn cho trường đại học.",
+      "breadcrumb": "Đăng ký học phần",
+      "title": "Đăng ký học phần",
+      "lead": "Engine đăng ký học phần của NexaCore là phần mềm kiểm tra điều kiện đăng ký môn cho trường đại học. Nó đối chiếu từng yêu cầu với quy chế về môn tiên quyết, tín chỉ, môn loại trừ, rồi trả lời sinh viên kèm lý do.",
+      "summaryTitle": "Tóm tắt",
+      "summaryLead": "Hàng nghìn sinh viên đăng ký cùng lúc, mỗi em kèm hàng chục ràng buộc. Phòng học vụ tự cập nhật quy chế, sinh viên thấy ngay vì sao bị từ chối.",
+      "facts": [
+        { "label": "Kết quả nổi bật", "value": "< 0,1 ms cho mỗi yêu cầu đăng ký" },
+        { "label": "Tình trạng", "value": "Đã thử với 100.000 luật sinh tự động" },
+        { "label": "Đang tìm", "value": "Trường đại học hoặc phòng học vụ, 4–6 tuần" }
+      ],
+      "problemTitle": "Vì sao đăng ký học phần hay chậm và khó sửa",
+      "problemParagraphs": [
+        "Đầu học kỳ, hệ thống phải kiểm tra tức thì từng sinh viên: đã qua môn tiên quyết chưa, tổng tín chỉ có hợp lệ không, hai môn có được học cùng nhau không.",
+        "Khi quy chế nằm cứng trong code hoặc cơ sở dữ liệu, mỗi thay đổi đều phải qua đội kỹ thuật và có rủi ro làm hỏng phần khác."
+      ],
+      "approachTitle": "Cách giải quyết",
+      "points": [
+        { "title": "Quy chế là các khối ghép được", "description": "Phòng học vụ ghép VÀ, HOẶC, KHÔNG, tiên quyết, tổng tín chỉ trên giao diện kéo thả." },
+        { "title": "Có hiệu lực ngay", "description": "Luật mới được biên dịch và nạp vào bộ nhớ, không tắt máy chủ, không sửa code." },
+        { "title": "Từ chối có lý do", "description": "Sinh viên thấy đúng dòng quy chế bị vi phạm, bằng tiếng Việt." }
+      ],
+      "resultsTitle": "Kết quả đã đo",
+      "results": [
+        { "label": "Tìm luật phù hợp trong 100.000 luật", "value": "Trung bình dưới 0,05 ms" },
+        { "label": "Toàn bộ quy trình kiểm tra", "value": "Dưới 0,1 ms mỗi yêu cầu" },
+        { "label": "Thông lượng một luồng", "value": "Trên 10.000 yêu cầu/giây" },
+        { "label": "Thử 1.000 sinh viên đồng thời", "value": "0 vi phạm sau khi xếp xong" },
+        { "label": "Đổi luật khi đang chạy", "value": "Đạt trong bộ kiểm thử" }
+      ],
+      "referencePrefix": "",
+      "referenceLabel": "",
+      "referenceUrl": "",
+      "limitsTitle": "Giới hạn hiện tại",
+      "limits": [
+        "Dữ liệu thử là 100.000 luật sinh tự động, chưa có hồ sơ sinh viên thật.",
+        "Giao diện kéo thả đang ở mức demo.",
+        "Chưa nối với hệ thống quản lý đào tạo nào, hiện chạy riêng qua REST API."
+      ],
+      "faqTitle": "Câu hỏi thường gặp",
+      "faq": [
+        { "q": "Hệ thống kiểm tra môn tiên quyết như thế nào?", "a": "Engine của NexaCore so danh sách môn sinh viên đã qua với điều kiện của môn muốn đăng ký. Điều kiện có thể ghép bằng VÀ, HOẶC, KHÔNG, ví dụ đã qua môn A hoặc thuộc diện miễn. Nếu không đạt, sinh viên thấy đúng dòng quy chế bị vi phạm." },
+        { "q": "Phòng học vụ có tự đổi quy chế được không?", "a": "Có. Quy chế nằm ngoài code, được ghép trên giao diện kéo thả và có hiệu lực ngay sau khi nạp, không phải tắt máy chủ. Giao diện này hiện ở mức demo và cần được kiểm thử với cán bộ học vụ thật." },
+        { "q": "Engine chịu được bao nhiêu sinh viên đăng ký cùng lúc?", "a": "Trong bài đo của NexaCore, một luồng xử lý trên 10.000 yêu cầu mỗi giây trên máy phổ thông. Thử với 1.000 sinh viên đồng thời cho 0 vi phạm sau khi xếp xong. Chưa có số liệu từ một đợt đăng ký thật." },
+        { "q": "Có nối được với phần mềm quản lý đào tạo của trường không?", "a": "Hiện engine của NexaCore chạy độc lập qua REST API và chưa tích hợp sẵn với phần mềm quản lý đào tạo nào. Vì vậy giai đoạn chạy thử được làm song song, không thay hệ thống trường đang dùng." }
+      ],
+      "pilotTitle": "Chạy thử trong 4–6 tuần",
+      "pilotLookingForPrefix": "Đang tìm:",
+      "pilotLookingFor": "trường đại học hoặc phòng học vụ.",
+      "pilotSteps": [
+        "Chạy song song trong một đợt đăng ký học kỳ, không thay hệ thống đang dùng.",
+        "Đo độ chính xác của luật và tốc độ phản hồi.",
+        "Ghi nhận trải nghiệm của cán bộ học vụ khi tự cập nhật quy chế."
+      ],
+      "pilotPrimaryCta": "Đề nghị chạy thử",
+      "pilotNextCta": "Xem tiếp: Mạng 6G",
+      "nextSlug": "phan-lat-cat-mang-6g"
     },
-    "legal": {
-      "privacy": "Chính sách bảo mật",
-      "terms": "Điều khoản dịch vụ",
-      "security": "Cam kết an toàn thông tin"
+    "phan-lat-cat-mang-6g": {
+      "metaTitle": "Phân lát cắt mạng 6G tại trạm gNodeB | NexaCore",
+      "metaDescription": "Engine phân lát cắt 6G của NexaCore là phần mềm phân loại gói tin tại trạm phát (gNodeB).",
+      "breadcrumb": "Phân lát cắt mạng 6G tại trạm phát",
+      "title": "Phân lát cắt mạng 6G tại trạm phát",
+      "lead": "Engine phân lát cắt 6G của NexaCore là phần mềm phân loại gói tin tại trạm phát (gNodeB). Nó xét từng gói theo bộ luật của nhà mạng và xếp vào lát cắt phù hợp như xe tự lái, phẫu thuật từ xa, video hoặc cảm biến.",
+      "summaryTitle": "Tóm tắt",
+      "summaryLead": "Một trạm phát phục vụ cùng lúc xe tự lái, phẫu thuật từ xa, video và cảm biến. Engine xếp từng gói tin vào đúng lát cắt trong ngân sách 500 nano giây.",
+      "facts": [
+        { "label": "Kết quả nổi bật", "value": "94,7 ns mỗi gói tin, bộ luật 24 điều kiện" },
+        { "label": "Tình trạng", "value": "TRL 4, đã kiểm chứng trong phòng thử nghiệm" },
+        { "label": "Đang tìm", "value": "Nhóm có testbed mạng hoặc phần mềm mô phỏng, 4–8 tuần" }
+      ],
+      "problemTitle": "Vì sao phân loại gói tin tại trạm phát khó",
+      "problemParagraphs": [
+        "Mỗi loại kết nối cần được ưu tiên theo cách khác nhau. Mỗi nhà mạng, mỗi vùng lại có bộ luật phân bổ tài nguyên riêng và có thể thay đổi bất cứ lúc nào.",
+        "Ngân sách thời gian cho phần mềm tại trạm phát là dưới 500 nano giây, trong khi các bộ luật thông dụng thường mất vài mili giây."
+      ],
+      "approachTitle": "Cách giải quyết",
+      "points": [
+        { "title": "Cấp phát bộ nhớ một lần", "description": "Bộ nhớ được cấp lúc khởi động. Khi xử lý gói tin, không có bước dọn rác nào gây trễ bất ngờ." },
+        { "title": "Nhiều luồng, không khóa", "description": "Tám luồng dùng chung một bộ luật mà không cần đồng bộ. Đã thử 8 triệu gói tin, không có lỗi dữ liệu." },
+        { "title": "Đổi luật không tắt trạm", "description": "Đã thử hai vòng cập nhật liên tiếp, thông lượng hồi phục gần 100%." },
+        { "title": "Luật dạng JSON", "description": "Chuyên gia đọc và viết được. Mỗi luật được kiểm tra hợp lệ ngay lúc nạp." }
+      ],
+      "resultsTitle": "Kết quả đã đo",
+      "results": [
+        { "label": "Bộ luật cơ bản, 4 điều kiện", "value": "31,6 ns · 31,7 triệu gói/giây" },
+        { "label": "Bộ luật thực chiến, 24 điều kiện", "value": "94,7 ns · 10,6 triệu gói/giây" },
+        { "label": "Bộ luật phức tạp, 84 điều kiện", "value": "498,5 ns · 2,0 triệu gói/giây" },
+        { "label": "Tám luồng song song, 8 triệu gói", "value": "40,3 triệu gói/giây, 0 lỗi dữ liệu" }
+      ],
+      "referencePrefix": "",
+      "referenceLabel": "",
+      "referenceUrl": "",
+      "limitsTitle": "Giới hạn hiện tại",
+      "limits": [
+        "Mức sẵn sàng TRL 4: đã kiểm chứng trong phòng thử nghiệm, chưa chạy trên firmware trạm phát thật.",
+        "Đo trên máy tính thông thường (AMD Ryzen 7 2700X), chưa đo trên SmartNIC hay máy chủ viễn thông.",
+        "Với 84 điều kiện, độ trễ trung bình đã sát ngưỡng 500 ns.",
+        "Bộ luật là mẫu minh họa, cần hiệu chỉnh theo lưu lượng thật của từng nhà mạng."
+      ],
+      "faqTitle": "Câu hỏi thường gặp",
+      "faq": [
+        { "q": "Lát cắt mạng (network slicing) là gì?", "a": "Lát cắt mạng là cách chia một mạng vật lý thành nhiều mạng logic, mỗi mạng có mức ưu tiên riêng. Ví dụ, xe tự lái cần độ trễ rất thấp còn cảm biến chỉ cần kênh rẻ và thưa. Engine của NexaCore quyết định mỗi gói tin thuộc lát cắt nào." },
+        { "q": "Engine xử lý một gói tin mất bao lâu?", "a": "Trên AMD Ryzen 7 2700X, một luồng, engine của NexaCore mất trung bình 31,6 ns với 4 điều kiện, 94,7 ns với 24 điều kiện và 498,5 ns với 84 điều kiện. Mức cuối đã sát ngân sách 500 ns dành cho phần mềm tại trạm." },
+        { "q": "Đổi luật có phải tắt trạm không?", "a": "Không. Engine của NexaCore nạp luật mới trong lúc vẫn xử lý gói tin. Bài thử hai vòng cập nhật liên tiếp cho thấy thông lượng hồi phục gần 100% và chương trình không bị dừng đột ngột." },
+        { "q": "Engine đã chạy trên trạm phát thật chưa?", "a": "Chưa. Engine đang ở mức sẵn sàng TRL 4, nghĩa là đã kiểm chứng trong phòng thử nghiệm. Bước tiếp theo là ghép C-API vào OpenAirInterface, srsRAN hoặc DPDK cùng một nhóm có testbed mạng." }
+      ],
+      "pilotTitle": "Chạy thử trong 4–8 tuần",
+      "pilotLookingForPrefix": "Đang tìm:",
+      "pilotLookingFor": "nhóm có testbed mạng hoặc phần mềm mô phỏng.",
+      "pilotSteps": [
+        "Ghép C-API vào OpenAirInterface, srsRAN, DPDK hoặc tương đương.",
+        "Chạy song song và so với bộ lập lịch đang dùng.",
+        "Hai bên cùng có bộ số liệu độ trễ và thông lượng trên lưu lượng thật."
+      ],
+      "pilotPrimaryCta": "Đề nghị chạy thử",
+      "pilotNextCta": "Xem tiếp: API gateway",
+      "nextSlug": "api-gateway-hop-nhat"
+    },
+    "api-gateway-hop-nhat": {
+      "metaTitle": "API gateway và cân bằng tải hợp nhất C++ | NexaCore",
+      "metaDescription": "Gateway hợp nhất của NexaCore là phần mềm C++ gộp tiếp nhận HTTP, kiểm tra quyền, giới hạn tốc độ và cân bằng tải vào một tiến trình.",
+      "breadcrumb": "Gateway hợp nhất",
+      "title": "Gateway hợp nhất",
+      "lead": "Gateway hợp nhất của NexaCore là phần mềm C++ gộp tiếp nhận HTTP, kiểm tra quyền, giới hạn tốc độ và cân bằng tải vào một tiến trình. Mục tiêu là bỏ bớt các lớp trung gian giữa internet và dịch vụ phía sau.",
+      "summaryTitle": "Tóm tắt",
+      "summaryLead": "Một yêu cầu thường đi qua ba lớp: máy chủ web, API gateway và bộ điều phối. Gateway này làm các việc đó trong một tiến trình C++ duy nhất.",
+      "facts": [
+        { "label": "Kết quả nổi bật", "value": "~1,12 µs mỗi yêu cầu qua toàn bộ quy trình" },
+        { "label": "Tình trạng", "value": "Đã đo với 1 triệu yêu cầu liên tiếp" },
+        { "label": "Đang tìm", "value": "Đội platform, DevOps hoặc startup SaaS, 2–4 tuần" }
+      ],
+      "problemTitle": "Vì sao nhiều lớp gateway làm chậm hệ thống",
+      "problemParagraphs": [
+        "Hạ tầng backend thường ghép Nginx, Kong và Kubernetes. Mỗi lớp là một tiến trình riêng, dữ liệu phải sao chép qua lại giữa các lớp.",
+        "Độ trễ và chi phí vì thế cộng dồn qua từng lớp trung gian."
+      ],
+      "approachTitle": "Cách giải quyết",
+      "points": [
+        { "title": "Đọc yêu cầu tại chỗ", "description": "Bộ phân tích HTTP trỏ thẳng vào bộ đệm mạng, không sao chép chuỗi." },
+        { "title": "Kiểm tra quyền trong bộ nhớ", "description": "Dải IP, vai trò, quyền, giờ làm việc và giới hạn tốc độ được biên dịch thành cây luật." },
+        { "title": "Chọn máy chủ đích", "description": "Tìm dịch vụ theo đường dẫn, lấy danh sách bản sao đang khỏe, rồi cân bằng tải theo thuật toán được cấu hình." },
+        { "title": "Tự tăng giảm bản sao", "description": "Một luồng riêng đánh giá luật mỗi giây. Bản sao cần tắt sẽ xử lý xong kết nối đang có rồi mới dừng." }
+      ],
+      "resultsTitle": "Kết quả đã đo",
+      "results": [
+        { "label": "Độ trễ trung bình toàn quy trình", "value": "~1,12 µs mỗi yêu cầu" },
+        { "label": "Thông lượng trên một nhân CPU", "value": "~1 triệu yêu cầu/giây" },
+        { "label": "Kịch bản đo", "value": "1 triệu yêu cầu liên tiếp" },
+        { "label": "Cấp phát bộ nhớ khi xử lý", "value": "0 lần" }
+      ],
+      "referencePrefix": "",
+      "referenceLabel": "",
+      "referenceUrl": "",
+      "limitsTitle": "Giới hạn hiện tại",
+      "limits": [
+        "Chưa xử lý HTTPS trực tiếp, cần đặt sau một TLS proxy như HAProxy hoặc Envoy.",
+        "Giao diện quản trị đang ở bản beta.",
+        "Chưa tách không gian riêng cho nhiều khách hàng."
+      ],
+      "faqTitle": "Câu hỏi thường gặp",
+      "faq": [
+        { "q": "Gateway này có thay được Nginx, Kong và Kubernetes không?", "a": "Một phần. Gateway của NexaCore làm các việc định tuyến, kiểm tra quyền, giới hạn tốc độ, cân bằng tải và tăng giảm bản sao. Nó chưa xử lý HTTPS trực tiếp và chưa tách riêng nhiều khách hàng, nên cần chạy thử song song trước khi bỏ lớp nào." },
+        { "q": "Gateway xử lý được bao nhiêu yêu cầu mỗi giây?", "a": "Trong bài đo 1 triệu yêu cầu liên tiếp của NexaCore, gateway đạt khoảng 1 triệu yêu cầu mỗi giây trên một nhân CPU, trung bình khoảng 1,12 µs mỗi yêu cầu. Đây là số đo thử nghiệm, chưa phải lưu lượng thật." },
+        { "q": "Có dùng được với HTTPS không?", "a": "Có, nhưng phải qua một lớp trung gian. Gateway của NexaCore chưa tự xử lý TLS, nên hiện cần đặt sau HAProxy, Envoy hoặc một TLS proxy tương đương." },
+        { "q": "Chạy thử có ảnh hưởng đến dịch vụ đang chạy không?", "a": "Chương trình chạy thử chỉ chuyển 5–10% lưu lượng qua gateway của NexaCore trong 2–4 tuần, song song với hạ tầng cũ. Trước đó hai bên đo độ trễ, số node và chi phí hiện tại để có mốc so sánh. Dịch vụ phía sau không cần sửa code." }
+      ],
+      "pilotTitle": "Chạy thử trong 2–4 tuần",
+      "pilotLookingForPrefix": "Đang tìm:",
+      "pilotLookingFor": "đội platform, DevOps hoặc startup SaaS.",
+      "pilotSteps": [
+        "Đo độ trễ, số node và chi phí của hạ tầng hiện tại.",
+        "Chạy song song với 5–10% lưu lượng thật.",
+        "So độ trễ, mức dùng CPU và chi phí giữa hai phương án."
+      ],
+      "pilotPrimaryCta": "Đề nghị chạy thử",
+      "pilotNextCta": "Xem tiếp: Nhà máy",
+      "nextSlug": "dieu-khien-phan-tan-nha-may-hoa-chat"
+    },
+    "dieu-khien-phan-tan-nha-may-hoa-chat": {
+      "metaTitle": "Điều khiển phân tán nhà máy hóa chất | NexaCore",
+      "metaDescription": "Hệ điều khiển phân tán của NexaCore là phần mềm chia việc điều khiển nhà máy hóa chất cho sáu agent chuyên biệt.",
+      "breadcrumb": "Điều khiển phân tán cho nhà máy hóa chất",
+      "title": "Điều khiển phân tán cho nhà máy hóa chất",
+      "lead": "Hệ điều khiển phân tán của NexaCore là phần mềm chia việc điều khiển nhà máy hóa chất cho sáu agent chuyên biệt. Khi một agent dừng, agent bên cạnh tiếp quản vòng điều khiển để nhà máy tiếp tục chạy.",
+      "summaryTitle": "Tóm tắt",
+      "summaryLead": "Thay một bộ điều khiển trung tâm bằng sáu agent phối hợp. Một agent dừng thì agent bên cạnh tiếp quản. Cùng kiến trúc này áp dụng được cho trạm xử lý nước thải.",
+      "facts": [
+        { "label": "Kết quả nổi bật", "value": "< 0,3 ms mỗi bước quyết định, trong mô phỏng" },
+        { "label": "Tình trạng", "value": "Đã thử hoàn toàn trên mô phỏng" },
+        { "label": "Đang tìm", "value": "Nhà máy hóa chất hoặc trạm xử lý nước thải, 4–8 tuần" }
+      ],
+      "problemTitle": "Vì sao điều khiển tập trung dễ gãy",
+      "problemParagraphs": [
+        "Lò phản ứng làm việc ở điểm nhạy cảm: nhiệt độ lệch vài độ hay áp suất dao động vài chục kPa có thể dẫn đến dừng khẩn cấp.",
+        "Khi mọi thứ phụ thuộc một bộ điều khiển trung tâm, bộ đó hỏng là cả nhà máy mất điều khiển."
+      ],
+      "approachTitle": "Cách giải quyết",
+      "points": [
+        { "title": "Mô phỏng trước khi triển khai", "description": "Mô hình Tennessee Eastman với 41 biến đo, 12 biến điều khiển và 20 kịch bản lỗi công nghiệp." },
+        { "title": "Sáu agent chuyên biệt", "description": "Áp suất, nhiệt độ, mức lò, bình tách, tháp tách và tiện ích. Mỗi agent chạy vòng điều khiển riêng." },
+        { "title": "Tiếp quản tự động", "description": "Agent liền kề phát hiện mất tín hiệu và nhận vòng điều khiển, không chờ người vận hành." },
+        { "title": "Van tự phản ứng và đi đường vòng", "description": "Van đọc ngưỡng an toàn tại chỗ. Khi van kẹt quá 3 chu kỳ, hệ thống tìm đường dòng chảy khác." }
+      ],
+      "resultsTitle": "Kết quả đã đo",
+      "results": [
+        { "label": "Thời gian ra quyết định", "value": "Dưới 0,3 ms mỗi bước" },
+        { "label": "Tốc độ mô phỏng trên hơn 100 node", "value": "~0,26 ms mỗi chu kỳ" },
+        { "label": "Kịch bản thử", "value": "20 lỗi × 5 cấu hình điều khiển" },
+        { "label": "Khi một agent dừng", "value": "Agent bên cạnh tiếp quản, nhà máy chạy tiếp" },
+        { "label": "Mất 50% gói tin, trễ 1 chu kỳ", "value": "Vẫn ổn định, sai lệch tăng nhẹ" }
+      ],
+      "referencePrefix": "Nguồn tham khảo:",
+      "referenceLabel": "Mô hình gốc: J. J. Downs và E. F. Vogel, \"A plant-wide industrial process control problem\", Computers & Chemical Engineering, 1993",
+      "referenceUrl": "https://doi.org/10.1016/0098-1354(93)80018-I",
+      "limitsTitle": "Giới hạn hiện tại",
+      "limits": [
+        "Mô hình vật lý là xấp xỉ bậc nhất: đủ để so thuật toán, chưa đủ để chốt thông số vận hành thật.",
+        "Chạy hoàn toàn bằng mô phỏng, chưa nối cảm biến hay PLC thật.",
+        "Chưa có màn hình vận hành theo chuẩn ISA-101."
+      ],
+      "faqTitle": "Câu hỏi thường gặp",
+      "faq": [
+        { "q": "Mô phỏng Tennessee Eastman là gì?", "a": "Tennessee Eastman là bài toán mẫu về điều khiển nhà máy hóa chất do Downs và Vogel công bố năm 1993, thường dùng để so sánh thuật toán điều khiển. Bản của NexaCore có 41 biến đo, 12 biến điều khiển, 20 kịch bản lỗi và là xấp xỉ bậc nhất của mô hình gốc." },
+        { "q": "Điều gì xảy ra khi một agent dừng?", "a": "Agent liền kề phát hiện mất tín hiệu và tự nhận vòng điều khiển của agent đã dừng, không chờ người vận hành. Trong mô phỏng của NexaCore, nhà máy tiếp tục chạy. Hệ thống cũng ổn định khi mạng mất 50% gói tin và trễ 1 chu kỳ." },
+        { "q": "Hệ thống đã dùng trong nhà máy thật chưa?", "a": "Chưa. Hệ điều khiển của NexaCore mới chạy bằng mô phỏng và chưa nối cảm biến hay PLC thật. Kết nối OPC-UA hoặc Modbus là bước tiếp theo, sau khi hiệu chỉnh mô hình bằng dữ liệu vận hành của đối tác." },
+        { "q": "Có dùng được cho trạm xử lý nước thải không?", "a": "Kiến trúc agent áp dụng được cho trạm xử lý nước thải, với van điều chỉnh pH và cụm màng lọc thay cho thiết bị hóa chất. NexaCore đang tìm trạm cung cấp sơ đồ P&ID và dữ liệu vận hành để kiểm chứng." }
+      ],
+      "pilotTitle": "Chạy thử trong 4–8 tuần",
+      "pilotLookingForPrefix": "Đang tìm:",
+      "pilotLookingFor": "nhà máy hóa chất hoặc trạm xử lý nước thải.",
+      "pilotSteps": [
+        "Đối tác cung cấp sơ đồ P&ID và dữ liệu vận hành 1–4 tuần.",
+        "Hiệu chỉnh mô hình theo thiết bị thật.",
+        "So với bộ điều khiển hiện tại: độ lệch, chi phí và số lần dừng khẩn cấp."
+      ],
+      "pilotPrimaryCta": "Đề nghị chạy thử",
+      "pilotNextCta": "Xem tiếp: Vật liệu",
+      "nextSlug": "tim-vat-lieu-theo-tinh-chat"
+    },
+    "tim-vat-lieu-theo-tinh-chat": {
+      "metaTitle": "Tìm vật liệu theo tính chất mong muốn | NexaCore",
+      "metaDescription": "Công cụ tìm vật liệu của NexaCore là phần mềm thiết kế ngược: người dùng nhập tính chất cần có, hệ thống đề xuất thành phần và quy trình chế tạo.",
+      "breadcrumb": "Tìm vật liệu theo tính chất mong muốn",
+      "title": "Tìm vật liệu theo tính chất mong muốn",
+      "lead": "Công cụ tìm vật liệu của NexaCore là phần mềm thiết kế ngược: người dùng nhập tính chất cần có, hệ thống đề xuất thành phần nguyên tố và quy trình chế tạo phù hợp với thiết bị lò của nhà máy.",
+      "summaryTitle": "Tóm tắt",
+      "summaryLead": "Thay vì đoán công thức rồi thử, nhà khoa học nhập tính chất cần có. Hệ thống tìm ngược về thành phần nguyên tố và quy trình mà lò của nhà máy làm được.",
+      "facts": [
+        { "label": "Kết quả nổi bật", "value": "3 lớp sàng lọc trước khi đề xuất công thức" },
+        { "label": "Tình trạng", "value": "Sàng lọc lý thuyết, chưa so với thực nghiệm" },
+        { "label": "Đang tìm", "value": "Nhóm tính toán vật liệu, 4–6 tuần" }
+      ],
+      "problemTitle": "Vì sao tìm vật liệu mới tốn thời gian",
+      "problemParagraphs": [
+        "Để có một vật liệu đúng yêu cầu, nhà khoa học thường đoán công thức, thử, đo rồi chỉnh lại. Mỗi vòng có thể mất từ vài tuần đến vài tháng.",
+        "Phần lớn phần mềm hỗ trợ chạy theo chiều thuận: cho công thức, tính ra tính chất. Việc đoán công thức ban đầu vẫn là của con người."
+      ],
+      "approachTitle": "Cách giải quyết",
+      "points": [
+        { "title": "Lớp vật lý", "description": "Loại ngay ứng viên vi phạm cân bằng hóa trị hoặc giới hạn pha." },
+        { "title": "Lớp tính chất", "description": "So độ bền kéo, độ cứng, chống ăn mòn, khả năng hàn với mục tiêu, rồi đề xuất chỉnh nguyên tố nếu thiếu." },
+        { "title": "Lớp luyện kim", "description": "Mô phỏng xử lý nhiệt để tìm lỗi ẩn như nứt biên hạt hay kết tủa pha giòn." },
+        { "title": "Truy ngược quy trình", "description": "Ứng viên đạt cả ba lớp được khai triển ngược đến nguyên liệu có bán, lọc theo thiết bị lò của nhà máy." }
+      ],
+      "resultsTitle": "Tình trạng kiểm chứng",
+      "results": [
+        { "label": "Thép Duplex 2205 và Inox 316L", "value": "Đã có chuỗi phản ứng lý thuyết hoàn chỉnh" },
+        { "label": "Titan hàng không, polymer sinh học", "value": "Đã có quy trình mẫu" },
+        { "label": "Tìm lại công thức của chất đã biết", "value": "Chưa chạy" },
+        { "label": "So với thực nghiệm", "value": "Chưa có" }
+      ],
+      "referencePrefix": "",
+      "referenceLabel": "",
+      "referenceUrl": "",
+      "limitsTitle": "Giới hạn hiện tại",
+      "limits": [
+        "Ứng viên là kết quả sàng lọc lý thuyết, không thay thế thí nghiệm.",
+        "Dữ liệu phản ứng tập trung vào thép, mới có vài chục phản ứng công nghiệp.",
+        "Hiện dùng qua dòng lệnh, giao diện đang phát triển."
+      ],
+      "faqTitle": "Câu hỏi thường gặp",
+      "faq": [
+        { "q": "Thiết kế ngược vật liệu là gì?", "a": "Thiết kế ngược bắt đầu từ tính chất mong muốn rồi tìm ra công thức, thay vì có công thức rồi mới tính tính chất. Công cụ của NexaCore nhận các mục tiêu như độ bền kéo, độ cứng, chống ăn mòn và tìm ngược về thành phần cùng quy trình." },
+        { "q": "Hệ thống hỗ trợ những vật liệu nào?", "a": "Công cụ của NexaCore hiện có ba họ: thép, titan hàng không và polymer sinh học. Thép đầy đủ nhất, đã có chuỗi phản ứng lý thuyết cho Duplex 2205 và Inox 316L. Hai họ còn lại mới có quy trình mẫu." },
+        { "q": "Kết quả có thay được thí nghiệm không?", "a": "Không. Mỗi đề xuất của NexaCore là ứng viên đã qua ba lớp sàng lọc lý thuyết: vật lý, tính chất và luyện kim. Ứng viên vẫn cần được tổng hợp và đo trong phòng thí nghiệm trước khi sử dụng." },
+        { "q": "Độ chính xác đã được kiểm chứng chưa?", "a": "Chưa. NexaCore đang tìm nhóm tính toán vật liệu để nhập tính chất thật của 5–10 hợp kim đã biết và xem hệ thống có tìm lại đúng công thức không. Việc này dự kiến mất 4–6 tuần." }
+      ],
+      "pilotTitle": "Chạy thử trong 4–6 tuần",
+      "pilotLookingForPrefix": "Đang tìm:",
+      "pilotLookingFor": "nhóm tính toán vật liệu.",
+      "pilotSteps": [
+        "Chọn 5–10 hợp kim đã biết tính chất.",
+        "Nhập tính chất thật, xem hệ thống có tìm lại đúng công thức không.",
+        "Nếu kết quả tốt, nhóm thực nghiệm thử tổng hợp 1–2 ứng viên mới."
+      ],
+      "pilotPrimaryCta": "Đề nghị chạy thử",
+      "pilotNextCta": "Xem tiếp: Cảng biển",
+      "nextSlug": "xep-lich-cang-bien-san-bay"
     }
+  },
+  "ruleEngineGuide": {
+    "metaTitle": "Engine luật (rule engine) là gì? Cách hoạt động | NexaCore",
+    "metaDescription": "Engine luật là phần mềm giữ quy tắc nghiệp vụ tách khỏi mã nguồn, nhận dữ liệu vào, đối chiếu với các quy tắc đó rồi trả về quyết định.",
+    "breadcrumb": "Engine luật là gì",
+    "title": "Engine luật (rule engine) là gì?",
+    "lead": "Engine luật là phần mềm giữ quy tắc nghiệp vụ tách khỏi mã nguồn, nhận dữ liệu vào, đối chiếu với các quy tắc đó rồi trả về quyết định. Nhờ vậy, khi quy định thay đổi, người phụ trách sửa luật mà không phải sửa và phát hành lại phần mềm.",
+    "howTitle": "Engine luật hoạt động như thế nào?",
+    "steps": [
+      { "title": "Viết luật", "description": "Người phụ trách mô tả điều kiện, ví dụ: khoảng nước dưới đáy từ 1,5 m, và không chở hàng nguy hiểm hoặc đã xếp vào bãi cách ly." },
+      { "title": "Kiểm tra và nạp luật", "description": "Engine kiểm tra luật viết đúng cấu trúc rồi biên dịch thành cây điều kiện trong bộ nhớ." },
+      { "title": "Chọn luật liên quan", "description": "Với mỗi yêu cầu, engine chỉ lấy những luật áp dụng cho đối tượng, địa điểm và thời điểm đó." },
+      { "title": "Ra quyết định", "description": "Engine xét cây điều kiện và trả kết quả kèm điều kiện không đạt." }
+    ],
+    "compareTitle": "Engine luật khác gì viết quy tắc thẳng trong code?",
+    "compareHeaders": {
+      "criterion": "Tiêu chí",
+      "hardCoded": "Viết trong code",
+      "ruleEngine": "Engine luật"
+    },
+    "compareRows": [
+      { "criterion": "Ai đổi được quy tắc", "hardCoded": "Lập trình viên", "ruleEngine": "Người phụ trách nghiệp vụ, sau khi được cấp quyền" },
+      { "criterion": "Khi đổi quy tắc", "hardCoded": "Sửa, kiểm thử và phát hành lại phần mềm", "ruleEngine": "Nạp luật mới, phần mềm giữ nguyên" },
+      { "criterion": "Giải thích vì sao từ chối", "hardCoded": "Phải tự viết cho từng trường hợp", "ruleEngine": "Lấy từ điều kiện không đạt" },
+      { "criterion": "Chi phí ban đầu", "hardCoded": "Thấp", "ruleEngine": "Cao hơn, vì cần engine và quy trình quản lý luật" },
+      { "criterion": "Phù hợp khi", "hardCoded": "Ít quy tắc, hiếm khi đổi", "ruleEngine": "Nhiều quy tắc, đổi thường xuyên" }
+    ],
+    "whenTitle": "Khi nào nên dùng engine luật?",
+    "whenBullets": [
+      "Quy tắc thay đổi theo mùa, theo khách hàng hoặc theo quy định mới.",
+      "Một quyết định phải thỏa nhiều điều kiện cùng lúc.",
+      "Mỗi lần từ chối cần có lý do rõ ràng để giải thích hoặc kiểm tra lại."
+    ],
+    "whenNote": "Không cần engine luật nếu hệ thống chỉ có vài quy tắc gần như không đổi. Khi đó viết thẳng trong code đơn giản và dễ kiểm thử hơn. Engine luật cũng không tự tìm phương án tốt nhất: việc đó thuộc về bộ tối ưu.",
+    "speedTitle": "Engine luật chạy nhanh đến mức nào?",
+    "speedParagraphs": [
+      "Tốc độ phụ thuộc vào số điều kiện phải xét. Trong phòng thử nghiệm của NexaCore, engine phân lát cắt 6G mất trung bình 31,6 ns với 4 điều kiện, 94,7 ns với 24 điều kiện và 498,5 ns với 84 điều kiện, đo trên AMD Ryzen 7 2700X, một luồng.",
+      "Một thuật toán kinh điển cho việc so khớp nhiều luật là Rete, do Charles Forgy công bố năm 1982."
+    ],
+    "referencePrefix": "Nguồn tham khảo:",
+    "referenceLabel": "C. L. Forgy, \"Rete: A fast algorithm for the many pattern/many object pattern match problem\", Artificial Intelligence, 1982",
+    "referenceUrl": "https://doi.org/10.1016/0004-3702(82)90020-0",
+    "examplesTitle": "Ví dụ engine luật trong sáu lĩnh vực"
   }
 }
