@@ -78,6 +78,12 @@ jobs:
               missing=1
             fi
           done
+          if [ "$missing" -eq 0 ]; then
+            if ! printf '%s\n' "$VPS_SSH_KEY" | grep -q "BEGIN .*PRIVATE KEY" || ! printf '%s\n' "$VPS_SSH_KEY" | grep -q "END .*PRIVATE KEY"; then
+              echo "::error::VPS_SSH_KEY must be the full private key including -----BEGIN ... PRIVATE KEY----- and -----END ... PRIVATE KEY----- lines (not the .pub public key)."
+              missing=1
+            fi
+          fi
           exit $missing
 
       - name: Deploy over SSH & rebuild Docker container
@@ -89,9 +95,10 @@ jobs:
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           port: ${{ secrets.VPS_PORT || 22 }}
+          command_timeout: 10m
           envs: VPS_APP_DIR
-          script_stop: true
           script: |
+            set -e
             if [ ! -d "$VPS_APP_DIR/.git" ]; then
               echo "Directory $VPS_APP_DIR is not a git repository."
               exit 1
