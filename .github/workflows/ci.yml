@@ -1,4 +1,4 @@
-name: CI
+name: CI & Deploy
 
 on:
   push:
@@ -56,3 +56,78 @@ jobs:
 
       - name: Production build
         run: npm run build
+
+  deploy:
+    name: Deploy to VPS (Docker)
+    needs: validate
+    if: (github.event_name == 'push' || github.event_name == 'workflow_dispatch') && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Verify required deploy secrets
+        env:
+          VPS_HOST: ${{ secrets.VPS_HOST }}
+          VPS_USER: ${{ secrets.VPS_USER }}
+          VPS_SSH_KEY: ${{ secrets.VPS_SSH_KEY }}
+          VPS_APP_DIR: ${{ secrets.VPS_APP_DIR }}
+        run: |
+          missing=0
+          for var in VPS_HOST VPS_USER VPS_SSH_KEY VPS_APP_DIR; do
+            if [ -z "${!var}" ]; then
+              echo "::error::Missing GitHub Secret: $var"
+              missing=1
+            fi
+          done
+          exit $missing
+
+      - name: Deploy over SSH & rebuild Docker container
+        uses: appleboy/ssh-action@v1
+        env:
+          VPS_APP_DIR: ${{ secrets.VPS_APP_DIR }}
+        with:
+          host: ${{ secrets.VPS_HOST }}
+          username: ${{ secrets.VPS_USER }}
+          key: ${{ secrets.VPS_SSH_KEY }}
+          port: ${{ secrets.VPS_PORT || 22 }}
+          envs: VPS_APP_DIR
+          script_stop: true
+          script: |
+            if [ ! -d "$VPS_APP_DIR/.git" ]; then
+              echo "Directory $VPS_APP_DIR is not a git repository."
+              exit 1
+            fi
+
+            cd "$VPS_APP_DIR"
+            git fetch origin main
+
+            # Remove untracked Dockerfile if it existed on VPS before being tracked in git
+            if [ -f Dockerfile ] && ! git ls-files --error-unmatch Dockerfile >/dev/null 2>&1; then
+              rm -f Dockerfile
+            fi
+
+            git checkout main
+            git reset --hard origin/main
+
+            docker build -t landing-page-app .
+            docker rm -f landing-page-web || true
+            docker run -d \
+              --name landing-page-web \
+              --restart unless-stopped \
+              -p 3000:3000 \
+              landing-page-app
+
+            ok=0
+            for i in 1 2 3 4 5 6; do
+              if curl -fsS http://127.0.0.1:3000/ >/dev/null; then
+                ok=1
+                break
+              fi
+              sleep 2
+            done
+
+            if [ "$ok" -ne 1 ]; then
+              echo "Container did not respond on http://127.0.0.1:3000/ after restart."
+              docker logs --tail 40 landing-page-web || true
+              exit 1
+            fi
+            echo "Deploy succeeded and container landing-page-web is responding on port 3000."
