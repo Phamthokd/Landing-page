@@ -1,7 +1,7 @@
 {
   "metadata": {
     "homeTitle": "NexaCore by VE247: real-time rule engines",
-    "homeDescription": "NexaCore, a unit of VE247 Co., Ltd., builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and plants.",
+    "homeDescription": "NexaCore, a unit of VE247 Co., Ltd., builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and industrial plants.",
     "keywords": "NexaCore, VE247, rule engine, constraint engine, port scheduling, course enrolment, 6G network slicing, API gateway, chemical plant control, materials inverse design"
   },
   "common": {
@@ -12,8 +12,8 @@
     "menuLabel": "Menu",
     "langGroupLabel": "Ngôn ngữ / Language",
     "themeLabel": "Light / Dark theme",
-    "switchToLight": "Light",
-    "switchToDark": "Dark",
+    "switchToLight": "Light mode",
+    "switchToDark": "Dark mode",
     "navAria": "Main navigation",
     "breadcrumbAria": "Breadcrumb",
     "homeCrumb": "Home",
@@ -28,15 +28,15 @@
   },
   "nav": {
     "solutions": "Solutions",
-    "measurements": "Measurements",
+    "measurements": "Benchmarks",
     "howItWorks": "How it works",
-    "pilots": "Pilots",
+    "pilots": "Pilot trials",
     "contact": "Contact"
   },
   "hero": {
     "title": "Change the rules without stopping the system",
-    "lead": "NexaCore, a unit of VE247 Co., Ltd., builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and plants. Rules live outside the code, and every rejection comes with a reason.",
-    "primaryCta": "Request a pilot",
+    "lead": "NexaCore, a unit of VE247 Co., Ltd., builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and industrial plants. Rules live outside the code, and every rejection comes with a reason.",
+    "primaryCta": "Request a trial",
     "secondaryCta": "See 6 solutions",
     "flowLabel": "Simulated requests, varied around the situation you set below",
     "passLabel": "Pass",
@@ -51,7 +51,7 @@
       "why": "Reason: ",
       "orLabel": "OR",
       "run": "Check 100,000 situations",
-      "note": "Illustration with sample figures, not the real engine.",
+      "note": "Illustration with sample figures, not the production rule engine.",
       "doneTemplate": "Your browser finished in {ms} ms, {pct}% pass"
     },
     "scenarios": {
@@ -153,7 +153,7 @@
         "noTitle": "Block the request"
       },
       "nha-may": {
-        "tab": "Plant",
+        "tab": "Chemical plant",
         "fields": {
           "ap": { "label": "Reactor pressure", "unit": " kPa" },
           "ket": { "label": "Cycles a valve has been stuck", "unit": "" },
@@ -387,12 +387,12 @@
       },
       {
         "q": "Are NexaCore solutions ready for production?",
-        "a": "Not yet. They have run on simulated data or in the lab. NexaCore is looking for organisations to pilot them for 2–8 weeks, mostly alongside existing systems. Each solution page states its current limits."
+        "a": "Not yet. They have run on simulated data or in the lab. NexaCore is looking for organisations to run pilot trials for 2–8 weeks, mostly alongside existing systems. Each solution page states its current limits."
       }
     ]
   },
   "contactSection": {
-    "title": "Request a pilot",
+    "title": "Request a pilot trial",
     "subtitle": "Tell us about your problem and the data you have. This page drafts the message for you to copy and send to NexaCore.",
     "ownerLabel": "Contact person",
     "ownerValue": "Phạm Văn Anh, System Architect",
@@ -412,7 +412,7 @@
       "drafted": "Your request is drafted but has not been sent. Copy it and send it to NexaCore.",
       "copied": "Text copied.",
       "blocked": "The browser blocked copying. The text is selected, so press Ctrl+C.",
-      "mailTemplate": "Dear NexaCore, VE247 Co., Ltd.,\n\nMy name is {name}, from {org}. We would like to discuss a pilot of: {solution}.\n\n{msgBlock}Contact: {contact}",
+      "mailTemplate": "Dear NexaCore, VE247 Co., Ltd.,\n\nMy name is {name}, from {org}. We would like to discuss a pilot trial of: {solution}.\n\n{msgBlock}Contact: {contact}",
       "msgPrefix": "Our problem and available data: "
     }
   },
@@ -462,10 +462,10 @@
       "faq": [
         { "q": "Does the engine find the best schedule by itself?", "a": "Not yet. The NexaCore engine checks whether a schedule is valid and explains violations. Finding the best schedule needs an added optimiser, and the engine is fast enough for an optimiser to call it after every candidate plan." },
         { "q": "What is under-keel clearance and how is it checked?", "a": "Under-keel clearance (UKC) is the channel depth minus the ship’s draught. The engine uses the water level at the exact arrival time and compares the result with a minimum, for example 1.5 m. Below that, the ship is held." },
-        { "q": "Do we have to replace our current scheduling system?", "a": "No. During a pilot the NexaCore engine only reads one week of anonymised schedules and produces a list of violations. If results are good, it connects to the existing system as a validation API." },
+        { "q": "Do we have to replace our current scheduling system?", "a": "No. During a trial, the NexaCore engine only reads one week of anonymised schedules and produces a list of violations. If results are good, it connects to the existing system as a validation API." },
         { "q": "Can one engine serve both ports and airports?", "a": "Yes. Both run on the same core and differ only in their conditions. NexaCore currently has 10 condition types for seaports and 7 for airports. The chip fab part is still a framework." }
       ],
-      "pilotTitle": "A 4–6 week pilot",
+      "pilotTitle": "A 4–6 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a port, airport or factory operator.",
       "pilotSteps": [
@@ -473,7 +473,7 @@
         "The engine checks them and lists violations with explanations.",
         "The operations team compares the list with actual errors."
       ],
-      "pilotPrimaryCta": "Request a pilot",
+      "pilotPrimaryCta": "Request a trial",
       "pilotNextCta": "Next: Enrolment",
       "nextSlug": "kiem-tra-dang-ky-hoc-phan"
     },
@@ -523,9 +523,9 @@
         { "q": "How does the system check prerequisites?", "a": "The NexaCore engine compares the courses a student has passed with the conditions of the requested course. Conditions combine with AND, OR and NOT, for example passed course A or is exempt. If it fails, the student sees the exact regulation that was not met." },
         { "q": "Can the registrar change the regulations directly?", "a": "Yes. Regulations live outside the code, are assembled in a drag-and-drop interface and apply as soon as they load, with no server restart. The interface is currently a demo and still needs testing with real registrar staff." },
         { "q": "How many students can enrol at the same time?", "a": "In NexaCore’s tests a single thread handled over 10,000 requests per second on ordinary hardware. A run with 1,000 concurrent students ended with 0 violations. There are no figures yet from a real enrolment period." },
-        { "q": "Does it connect to our student information system?", "a": "The NexaCore engine currently runs standalone over a REST API and has no ready-made integration with any student information system. Pilots therefore run in parallel and do not replace the system already in use." }
+        { "q": "Does it connect to our student information system?", "a": "The NexaCore engine currently runs standalone over a REST API and has no ready-made integration with any student information system. Trials therefore run in parallel and do not replace the system already in use." }
       ],
-      "pilotTitle": "A 4–6 week pilot",
+      "pilotTitle": "A 4–6 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a university or registrar’s office.",
       "pilotSteps": [
@@ -533,7 +533,7 @@
         "Measure rule accuracy and response time.",
         "Record how registrar staff find updating the regulations themselves."
       ],
-      "pilotPrimaryCta": "Request a pilot",
+      "pilotPrimaryCta": "Request a trial",
       "pilotNextCta": "Next: 6G network",
       "nextSlug": "phan-lat-cat-mang-6g"
     },
@@ -586,7 +586,7 @@
         { "q": "Does changing rules require taking the station down?", "a": "No. The NexaCore engine loads new rules while it keeps processing packets. In a test with two consecutive updates, throughput recovered to nearly 100% and the program did not crash." },
         { "q": "Has the engine run on a real base station?", "a": "Not yet. The engine is at technology readiness level 4, meaning it has been validated in the lab. The next step is connecting its C API to OpenAirInterface, srsRAN or DPDK with a team that has a network testbed." }
       ],
-      "pilotTitle": "A 4–8 week pilot",
+      "pilotTitle": "A 4–8 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a team with a network testbed or simulator.",
       "pilotSteps": [
@@ -594,7 +594,7 @@
         "Run in parallel and compare with the current scheduler.",
         "Both sides get latency and throughput figures on real traffic."
       ],
-      "pilotPrimaryCta": "Request a pilot",
+      "pilotPrimaryCta": "Request a trial",
       "pilotNextCta": "Next: API gateway",
       "nextSlug": "api-gateway-hop-nhat"
     },
@@ -644,9 +644,9 @@
         { "q": "Can it replace Nginx, Kong and Kubernetes?", "a": "Partly. The NexaCore gateway covers routing, access checks, rate limiting, load balancing and replica scaling. It does not handle HTTPS directly or isolate multiple customers yet, so run it in parallel before removing any layer." },
         { "q": "How many requests per second can it handle?", "a": "In NexaCore’s test of 1 million consecutive requests, the gateway reached about 1 million requests per second on one CPU core, averaging about 1.12 µs each. This is a lab measurement, not production traffic." },
         { "q": "Does it work with HTTPS?", "a": "Yes, but only through another layer. The NexaCore gateway does not terminate TLS itself, so it currently has to sit behind HAProxy, Envoy or a similar TLS proxy." },
-        { "q": "Will a pilot affect running services?", "a": "A pilot sends only 5–10% of traffic through the NexaCore gateway for 2–4 weeks, alongside the existing stack. Latency, node count and cost are measured first as a baseline. The services behind it need no code changes." }
+        { "q": "Will a trial affect running services?", "a": "A pilot trial sends only 5–10% of traffic through the NexaCore gateway for 2–4 weeks, alongside the existing stack. Latency, node count and cost are measured first as a baseline. The services behind it need no code changes." }
       ],
-      "pilotTitle": "A 2–4 week pilot",
+      "pilotTitle": "A 2–4 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a platform team, DevOps team or SaaS startup.",
       "pilotSteps": [
@@ -654,8 +654,8 @@
         "Run in parallel with 5–10% of real traffic.",
         "Compare latency, CPU use and cost between the two."
       ],
-      "pilotPrimaryCta": "Request a pilot",
-      "pilotNextCta": "Next: Plant",
+      "pilotPrimaryCta": "Request a trial",
+      "pilotNextCta": "Next: Chemical plant",
       "nextSlug": "dieu-khien-phan-tan-nha-may-hoa-chat"
     },
     "dieu-khien-phan-tan-nha-may-hoa-chat": {
@@ -707,7 +707,7 @@
         { "q": "Has it been used in a real plant?", "a": "Not yet. The NexaCore control system has only run in simulation, with no real sensors or PLCs. OPC-UA or Modbus connection is the next step, after the model is calibrated with a partner’s operating data." },
         { "q": "Does it work for wastewater treatment?", "a": "The agent architecture applies to wastewater treatment, with pH valves and membrane units in place of chemical equipment. NexaCore is looking for a treatment plant that can share P&ID drawings and operating data to validate it." }
       ],
-      "pilotTitle": "A 4–8 week pilot",
+      "pilotTitle": "A 4–8 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a chemical plant or wastewater treatment plant.",
       "pilotSteps": [
@@ -715,7 +715,7 @@
         "Calibrate the model to the real equipment.",
         "Compare with the current controller: deviation, cost and emergency shutdowns."
       ],
-      "pilotPrimaryCta": "Request a pilot",
+      "pilotPrimaryCta": "Request a trial",
       "pilotNextCta": "Next: Materials",
       "nextSlug": "tim-vat-lieu-theo-tinh-chat"
     },
@@ -767,7 +767,7 @@
         { "q": "Can the results replace experiments?", "a": "No. Each NexaCore proposal is a candidate that passed three layers of theoretical screening: physics, properties and metallurgy. It still has to be made and measured in a laboratory before use." },
         { "q": "Has the accuracy been validated?", "a": "Not yet. NexaCore is looking for a computational materials group to enter the real properties of 5–10 known alloys and see whether the system recovers the right formulas. This should take 4–6 weeks." }
       ],
-      "pilotTitle": "A 4–6 week pilot",
+      "pilotTitle": "A 4–6 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a computational materials group.",
       "pilotSteps": [
@@ -775,7 +775,7 @@
         "Enter the real properties and see whether the system recovers the right formula.",
         "If results are good, an experimental group tries making 1–2 new candidates."
       ],
-      "pilotPrimaryCta": "Request a pilot",
+      "pilotPrimaryCta": "Request a trial",
       "pilotNextCta": "Next: Seaport",
       "nextSlug": "xep-lich-cang-bien-san-bay"
     }

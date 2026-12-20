@@ -13,7 +13,7 @@ export function Footer() {
         <div>
           <Link className="brand" href="/">
             <span>
-              <b>{common('brandName')}</b>
+              <b translate="no">{common('brandName')}</b>
             </span>
           </Link>
           <p>{common('footerTagline')}</p>

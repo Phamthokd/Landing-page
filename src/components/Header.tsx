@@ -35,7 +35,7 @@ export function Header() {
           <Link className="brand" href="/">
             <BrandLogo />
             <span>
-              <b>{common('brandName')}</b>
+              <b translate="no">{common('brandName')}</b>
               <small>{common('brandSub')}</small>
             </span>
           </Link>

@@ -10,7 +10,12 @@ export function LanguageSwitcher() {
   const t = useTranslations('common');
 
   return (
-    <div className="lang" role="group" aria-label={t('langGroupLabel')}>
+    <div
+      className="lang"
+      role="group"
+      aria-label={t('langGroupLabel')}
+      translate="no"
+    >
       <Link
         href={pathname}
         locale="vi"
