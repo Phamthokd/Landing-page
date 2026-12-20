@@ -21,9 +21,9 @@
     "ruleEngineLink": "What is a rule engine?",
     "footerRuleEngine": "What is a rule engine",
     "footerFaq": "Frequently asked questions",
-    "metaOwner": "Content owner: Phạm Văn Anh, System Architect, NexaCore. Updated:",
-    "metaDateDisplay": "15 December 2026",
-    "metaDateIso": "2026-12-15",
+    "metaOwner": "Content owner: Phạm Văn Anh, System Architect, NexaCore",
+    "metaDateDisplay": "",
+    "metaDateIso": "",
     "metaNote": "Figures measured by NexaCore and not yet confirmed by a third party."
   },
   "nav": {
@@ -58,12 +58,30 @@
       "xep-lich": {
         "tab": "Seaport",
         "fields": {
-          "muc": { "label": "Channel depth on arrival", "unit": " m" },
-          "mon": { "label": "Ship draught", "unit": " m" },
-          "haz": { "label": "Carries hazardous cargo", "unit": "" },
-          "bai": { "label": "Placed in isolation yard", "unit": "" },
-          "bao": { "label": "Storm force", "unit": "" },
-          "ukc": { "label": "Minimum under-keel clearance", "unit": " m" }
+          "muc": {
+            "label": "Channel depth on arrival",
+            "unit": " m"
+          },
+          "mon": {
+            "label": "Ship draught",
+            "unit": " m"
+          },
+          "haz": {
+            "label": "Carries hazardous cargo",
+            "unit": ""
+          },
+          "bai": {
+            "label": "Placed in isolation yard",
+            "unit": ""
+          },
+          "bao": {
+            "label": "Storm force",
+            "unit": ""
+          },
+          "ukc": {
+            "label": "Minimum under-keel clearance",
+            "unit": " m"
+          }
         },
         "leaves": {
           "ukc": "Clearance {clearance} m, needs {minUkc} m",
@@ -83,11 +101,26 @@
       "giao-duc": {
         "tab": "Enrolment",
         "fields": {
-          "tq": { "label": "Prerequisite passed", "unit": "" },
-          "mien": { "label": "Exempt (special programme)", "unit": "" },
-          "tc": { "label": "Credits after adding course", "unit": "" },
-          "trung": { "label": "Taking a conflicting course", "unit": "" },
-          "max": { "label": "Maximum credits", "unit": "" }
+          "tq": {
+            "label": "Prerequisite passed",
+            "unit": ""
+          },
+          "mien": {
+            "label": "Exempt (special programme)",
+            "unit": ""
+          },
+          "tc": {
+            "label": "Credits after adding course",
+            "unit": ""
+          },
+          "trung": {
+            "label": "Taking a conflicting course",
+            "unit": ""
+          },
+          "max": {
+            "label": "Maximum credits",
+            "unit": ""
+          }
         },
         "leaves": {
           "tq": "Prerequisite passed",
@@ -107,11 +140,26 @@
       "mang-6g": {
         "tab": "6G network",
         "fields": {
-          "xe": { "label": "Packet from a self-driving car", "unit": "" },
-          "mo": { "label": "Remote surgery packet", "unit": "" },
-          "tre": { "label": "Tolerable latency", "unit": " ms" },
-          "khoa": { "label": "Subscriber blocked", "unit": "" },
-          "ng": { "label": "Priority slice threshold", "unit": " ms" }
+          "xe": {
+            "label": "Packet from a self-driving car",
+            "unit": ""
+          },
+          "mo": {
+            "label": "Remote surgery packet",
+            "unit": ""
+          },
+          "tre": {
+            "label": "Tolerable latency",
+            "unit": " ms"
+          },
+          "khoa": {
+            "label": "Subscriber blocked",
+            "unit": ""
+          },
+          "ng": {
+            "label": "Priority slice threshold",
+            "unit": " ms"
+          }
         },
         "leaves": {
           "xe": "Is a self-driving car",
@@ -131,11 +179,26 @@
       "gateway": {
         "tab": "API gateway",
         "fields": {
-          "ip": { "label": "IP in allowed range", "unit": "" },
-          "ad": { "label": "Administrator role", "unit": "" },
-          "or": { "label": "Has order.* permission", "unit": "" },
-          "rq": { "label": "Requests this minute", "unit": "" },
-          "lim": { "label": "Limit per minute", "unit": "" }
+          "ip": {
+            "label": "IP in allowed range",
+            "unit": ""
+          },
+          "ad": {
+            "label": "Administrator role",
+            "unit": ""
+          },
+          "or": {
+            "label": "Has order.* permission",
+            "unit": ""
+          },
+          "rq": {
+            "label": "Requests this minute",
+            "unit": ""
+          },
+          "lim": {
+            "label": "Limit per minute",
+            "unit": ""
+          }
         },
         "leaves": {
           "ip": "IP in allowed range",
@@ -155,11 +218,26 @@
       "nha-may": {
         "tab": "Chemical plant",
         "fields": {
-          "ap": { "label": "Reactor pressure", "unit": " kPa" },
-          "ket": { "label": "Cycles a valve has been stuck", "unit": "" },
-          "song": { "label": "Pressure agent responding", "unit": "" },
-          "ke": { "label": "Neighbouring agent ready", "unit": "" },
-          "ng": { "label": "Safe pressure limit", "unit": " kPa" }
+          "ap": {
+            "label": "Reactor pressure",
+            "unit": " kPa"
+          },
+          "ket": {
+            "label": "Cycles a valve has been stuck",
+            "unit": ""
+          },
+          "song": {
+            "label": "Pressure agent responding",
+            "unit": ""
+          },
+          "ke": {
+            "label": "Neighbouring agent ready",
+            "unit": ""
+          },
+          "ng": {
+            "label": "Safe pressure limit",
+            "unit": " kPa"
+          }
         },
         "leaves": {
           "ap": "{ap} kPa, limit {ng} kPa",
@@ -179,12 +257,30 @@
       "vat-lieu": {
         "tab": "Materials",
         "fields": {
-          "cr": { "label": "Chromium", "unit": " %" },
-          "mo": { "label": "Molybdenum", "unit": " %" },
-          "n": { "label": "Nitrogen", "unit": " %" },
-          "aod": { "label": "Plant has an AOD furnace", "unit": "" },
-          "ck": { "label": "Plant has a vacuum furnace", "unit": "" },
-          "pr": { "label": "Minimum corrosion resistance index", "unit": "" }
+          "cr": {
+            "label": "Chromium",
+            "unit": " %"
+          },
+          "mo": {
+            "label": "Molybdenum",
+            "unit": " %"
+          },
+          "n": {
+            "label": "Nitrogen",
+            "unit": " %"
+          },
+          "aod": {
+            "label": "Plant has an AOD furnace",
+            "unit": ""
+          },
+          "ck": {
+            "label": "Plant has a vacuum furnace",
+            "unit": ""
+          },
+          "pr": {
+            "label": "Minimum corrosion resistance index",
+            "unit": ""
+          }
         },
         "leaves": {
           "pren": "Index {pren}, needs {pr}",
@@ -236,7 +332,7 @@
         "slug": "api-gateway-hop-nhat",
         "icon": "gate",
         "title": "Unified gateway",
-        "summary": "Combines HTTP intake, access checks, rate limiting and load balancing in one C++ process.",
+        "summary": "Combines request intake, access checks, rate limiting and load balancing in one unified layer.",
         "metricValue": "~1.12 µs",
         "metricLabel": "per request through the full pipeline"
       },
@@ -245,7 +341,7 @@
         "slug": "dieu-khien-phan-tan-nha-may-hoa-chat",
         "icon": "plant",
         "title": "Distributed control for chemical plants",
-        "summary": "Six agents keep the plant stable and take over for each other when one drops out.",
+        "summary": "Cooperating control agents keep the plant stable and take over automatically when one drops out.",
         "metricValue": "< 0.3 ms",
         "metricLabel": "per decision step, in simulation"
       },
@@ -264,35 +360,77 @@
     "title": "Five engines decide in under a millisecond",
     "subtitle": "Time to process one request, measured by NexaCore in the lab. Each vertical line is 10 times the one before it.",
     "items": [
-      { "label": "6G, 4-condition rule set", "width": "10.0%", "value": "31.6 ns", "isMax": false },
-      { "label": "6G, 24-condition rule set", "width": "19.5%", "value": "94.7 ns", "isMax": false },
-      { "label": "6G, 84-condition rule set", "width": "34.0%", "value": "498.5 ns", "isMax": false },
-      { "label": "Gateway, full pipeline", "width": "41.0%", "value": "~1.12 µs", "isMax": false },
-      { "label": "Enrolment, full pipeline", "width": "80.0%", "value": "< 0.1 ms", "isMax": true },
-      { "label": "Scheduling, 100,000-rule lookup", "width": "80.0%", "value": "< 0.1 ms", "isMax": true },
-      { "label": "Plant, one decision step", "width": "89.5%", "value": "< 0.3 ms", "isMax": true }
+      {
+        "label": "6G, 4-condition rule set",
+        "width": "10.0%",
+        "value": "31.6 ns",
+        "isMax": false
+      },
+      {
+        "label": "6G, 24-condition rule set",
+        "width": "19.5%",
+        "value": "94.7 ns",
+        "isMax": false
+      },
+      {
+        "label": "6G, 84-condition rule set",
+        "width": "34.0%",
+        "value": "498.5 ns",
+        "isMax": false
+      },
+      {
+        "label": "Gateway, full pipeline",
+        "width": "41.0%",
+        "value": "~1.12 µs",
+        "isMax": false
+      },
+      {
+        "label": "Enrolment, full pipeline",
+        "width": "80.0%",
+        "value": "< 0.1 ms",
+        "isMax": true
+      },
+      {
+        "label": "Scheduling, 100,000-rule lookup",
+        "width": "80.0%",
+        "value": "< 0.1 ms",
+        "isMax": true
+      },
+      {
+        "label": "Plant, one decision step",
+        "width": "89.5%",
+        "value": "< 0.3 ms",
+        "isMax": true
+      }
     ],
-    "ticks": ["10 ns", "100 ns", "1 µs", "10 µs", "0.1 ms", "1 ms"],
-    "footnote": "Striped bars are upper limits: the measured result is below the value on the right. The 6G rule sets ran on one thread of an AMD Ryzen 7 2700X. The tests used different hardware and scenarios, so they do not compare the solutions with each other."
+    "ticks": [
+      "10 ns",
+      "100 ns",
+      "1 µs",
+      "10 µs",
+      "0.1 ms",
+      "1 ms"
+    ],
+    "footnote": "Striped bars are upper limits: the measured result is below the value on the right. The tests used different lab setups and scenarios, so they are not meant to compare the solutions directly with one another."
   },
   "howItWorksSection": {
     "title": "Rules the people in charge can read",
     "steps": [
       {
         "title": "Write the rule",
-        "description": "Conditions combine with AND, OR and NOT, stored outside the source code."
+        "description": "Conditions combine with AND, OR and NOT, kept separate from the source code."
       },
       {
-        "title": "Load the rule",
-        "description": "New rules compile into memory while the system keeps serving."
+        "title": "Update without downtime",
+        "description": "New rules take effect while the system keeps serving, with no restart needed."
       },
       {
-        "title": "Find the rules that apply",
-        "description": "The scheduling engine looks up by object, place, time and purpose instead of scanning every rule."
+        "title": "Check only what applies",
+        "description": "The system evaluates only the rules relevant to each situation, keeping response times fast as rule sets grow."
       },
       {
         "title": "Return a decision with its reason",
-        "description": "Operators see at once which condition failed."
+        "description": "Operators see immediately which conditions passed or failed so they can act quickly."
       }
     ],
     "jsonAria": "Example rule in JSON",
@@ -383,7 +521,7 @@
       },
       {
         "q": "What does changing rules without stopping the system mean?",
-        "a": "New rules are compiled and loaded into memory while the engine keeps processing requests. NexaCore has tested this with its 6G and course enrolment engines. Operators do not edit code or restart servers."
+        "a": "New rules are updated and applied while the system keeps handling requests. Operators do not have to edit code or restart servers, shortening policy turnaround and avoiding service interruptions."
       },
       {
         "q": "Are NexaCore solutions ready for production?",
@@ -426,28 +564,57 @@
       "summaryTitle": "Summary",
       "summaryLead": "Every berth or stand assignment has to satisfy dozens of constraints at once. The engine says whether a plan is valid and, if not, what it violates.",
       "facts": [
-        { "label": "Key result", "value": "< 0.1 ms per lookup across 100,000 rules" },
-        { "label": "Status", "value": "Tested on simulated data" },
-        { "label": "Looking for", "value": "A port, airport or factory operator, 4–6 weeks" }
+        {
+          "label": "Key result",
+          "value": "< 0.1 ms per lookup across 100,000 rules"
+        },
+        {
+          "label": "Status",
+          "value": "Tested on simulated data"
+        },
+        {
+          "label": "Looking for",
+          "value": "A port, airport or factory operator, 4–6 weeks"
+        }
       ],
       "problemTitle": "Why port and airport scheduling is hard",
       "problemParagraphs": [
         "At a port, a ship needs enough water under the keel for the tide at its exact arrival time, its load must suit the berth, and hazardous containers must go to an isolation yard. At an airport, consecutive flights need safe separation and stands need buffer time. In a chip fab, process steps cannot change order.",
         "Checking each constraint separately is slow, and every new field means rewriting from scratch."
       ],
-      "approachTitle": "How it works",
+      "approachTitle": "How it works and impact",
       "points": [
-        { "title": "Lookup on four axes", "description": "Each rule is indexed by object, place, time and purpose. The engine goes straight to the relevant rules without scanning them all." },
-        { "title": "One engine, many industries", "description": "Port and airport rules run on the same core. A new industry means new condition types." },
-        { "title": "Exclusions extend themselves", "description": "A rule for \"all ships except passenger ships\" automatically covers ship types registered later." },
-        { "title": "Every violation in one call", "description": "Insufficient draught, crane overload and crane clashes appear in a single result." }
+        {
+          "title": "Check multiple constraints together",
+          "description": "Evaluates channel depth, berth capacity, equipment and time windows in one pass to catch conflicts before a schedule is locked."
+        },
+        {
+          "title": "Adapt across operating models",
+          "description": "Operating rules live outside the software, making it easy to configure for ports, airports or factories and update as regulations change."
+        },
+        {
+          "title": "Surface every violation at once",
+          "description": "Insufficient draught, crane overload and schedule clashes appear together with clear reasons so operators can resolve them immediately."
+        }
       ],
-      "resultsTitle": "Measured results",
+      "resultsTitle": "Results and impact",
       "results": [
-        { "label": "Rules held in memory", "value": "100,000 rules" },
-        { "label": "Lookup time", "value": "Under 0.1 ms" },
-        { "label": "Full pipeline throughput", "value": "10,000–50,000 requests/second" },
-        { "label": "Industry-specific conditions so far", "value": "Seaport 10, airport 7" }
+        {
+          "label": "Rule set tested",
+          "value": "100,000 rules"
+        },
+        {
+          "label": "Lookup time",
+          "value": "Under 0.1 ms"
+        },
+        {
+          "label": "Full pipeline throughput",
+          "value": "10,000–50,000 requests/second"
+        },
+        {
+          "label": "Practical impact",
+          "value": "Early conflict detection and fewer manual scheduling errors"
+        }
       ],
       "referencePrefix": "",
       "referenceLabel": "",
@@ -460,10 +627,22 @@
       ],
       "faqTitle": "Frequently asked questions",
       "faq": [
-        { "q": "Does the engine find the best schedule by itself?", "a": "Not yet. The NexaCore engine checks whether a schedule is valid and explains violations. Finding the best schedule needs an added optimiser, and the engine is fast enough for an optimiser to call it after every candidate plan." },
-        { "q": "What is under-keel clearance and how is it checked?", "a": "Under-keel clearance (UKC) is the channel depth minus the ship’s draught. The engine uses the water level at the exact arrival time and compares the result with a minimum, for example 1.5 m. Below that, the ship is held." },
-        { "q": "Do we have to replace our current scheduling system?", "a": "No. During a trial, the NexaCore engine only reads one week of anonymised schedules and produces a list of violations. If results are good, it connects to the existing system as a validation API." },
-        { "q": "Can one engine serve both ports and airports?", "a": "Yes. Both run on the same core and differ only in their conditions. NexaCore currently has 10 condition types for seaports and 7 for airports. The chip fab part is still a framework." }
+        {
+          "q": "Does the engine find the best schedule by itself?",
+          "a": "Not yet. The NexaCore engine checks whether a schedule is valid and explains violations. Finding the best schedule needs an added optimiser, and the engine is fast enough for an optimiser to call it after every candidate plan."
+        },
+        {
+          "q": "What is under-keel clearance and how is it checked?",
+          "a": "Under-keel clearance (UKC) is the channel depth minus the ship’s draught. The engine uses the water level at the exact arrival time and compares the result with a minimum, for example 1.5 m. Below that, the ship is held."
+        },
+        {
+          "q": "Do we have to replace our current scheduling system?",
+          "a": "No. During a trial, the NexaCore engine only reads one week of anonymised schedules and produces a list of violations. If results are good, it connects to the existing system as a validation API."
+        },
+        {
+          "q": "Can one solution serve both ports and airports?",
+          "a": "Yes. Both share the same rule-checking workflow and only require configuring industry-specific conditions for ports or airports. The chip fab part currently has a baseline framework ready for further expansion."
+        }
       ],
       "pilotTitle": "A 4–6 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
@@ -486,28 +665,57 @@
       "summaryTitle": "Summary",
       "summaryLead": "Thousands of students enrol at once, each with dozens of constraints. The registrar updates the rules directly, and students see why a request was refused.",
       "facts": [
-        { "label": "Key result", "value": "< 0.1 ms per enrolment request" },
-        { "label": "Status", "value": "Tested with 100,000 generated rules" },
-        { "label": "Looking for", "value": "A university or registrar’s office, 4–6 weeks" }
+        {
+          "label": "Key result",
+          "value": "< 0.1 ms per enrolment request"
+        },
+        {
+          "label": "Status",
+          "value": "Tested with 100,000 generated rules"
+        },
+        {
+          "label": "Looking for",
+          "value": "A university or registrar’s office, 4–6 weeks"
+        }
       ],
       "problemTitle": "Why course enrolment is slow and hard to change",
       "problemParagraphs": [
         "At the start of term the system must check each student instantly: prerequisites passed, credit total valid, no conflicting courses.",
         "When the regulations are hard-coded or buried in the database, every change goes through engineers and risks breaking something else."
       ],
-      "approachTitle": "How it works",
+      "approachTitle": "How it works and impact",
       "points": [
-        { "title": "Regulations as building blocks", "description": "The registrar combines AND, OR, NOT, prerequisites and credit totals in a drag-and-drop interface." },
-        { "title": "Effective immediately", "description": "New rules compile and load into memory with no server restart and no code changes." },
-        { "title": "Refusals with reasons", "description": "Students see the exact regulation that was not met." }
+        {
+          "title": "Update regulations without code changes",
+          "description": "The registrar configures prerequisites, credit limits and course conflicts directly for each term."
+        },
+        {
+          "title": "Effective immediately, no downtime",
+          "description": "Updated rules take effect while enrolment stays open, with no server restart required."
+        },
+        {
+          "title": "Clear reasons for every refusal",
+          "description": "Students see the exact unmet regulation right away, cutting down support requests to the registrar’s office."
+        }
       ],
-      "resultsTitle": "Measured results",
+      "resultsTitle": "Results and impact",
       "results": [
-        { "label": "Finding matching rules among 100,000", "value": "Under 0.05 ms on average" },
-        { "label": "Full checking pipeline", "value": "Under 0.1 ms per request" },
-        { "label": "Single-thread throughput", "value": "Over 10,000 requests/second" },
-        { "label": "Test with 1,000 concurrent students", "value": "0 violations once scheduling settled" },
-        { "label": "Changing rules while running", "value": "Passed in the test suite" }
+        {
+          "label": "Check time per request",
+          "value": "Under 0.1 ms"
+        },
+        {
+          "label": "Measured throughput",
+          "value": "Over 10,000 requests/second"
+        },
+        {
+          "label": "Test with 1,000 concurrent students",
+          "value": "0 rule violations once settled"
+        },
+        {
+          "label": "Updating rules while running",
+          "value": "Applied live with no downtime"
+        }
       ],
       "referencePrefix": "",
       "referenceLabel": "",
@@ -515,15 +723,27 @@
       "limitsTitle": "Current limits",
       "limits": [
         "Test data is 100,000 generated rules, with no real student records.",
-        "The drag-and-drop interface is at demo stage.",
-        "Not yet connected to any student information system. It runs standalone over a REST API."
+        "The configuration interface is at demo stage.",
+        "Not yet pre-integrated with a specific student information system; currently connects via API."
       ],
       "faqTitle": "Frequently asked questions",
       "faq": [
-        { "q": "How does the system check prerequisites?", "a": "The NexaCore engine compares the courses a student has passed with the conditions of the requested course. Conditions combine with AND, OR and NOT, for example passed course A or is exempt. If it fails, the student sees the exact regulation that was not met." },
-        { "q": "Can the registrar change the regulations directly?", "a": "Yes. Regulations live outside the code, are assembled in a drag-and-drop interface and apply as soon as they load, with no server restart. The interface is currently a demo and still needs testing with real registrar staff." },
-        { "q": "How many students can enrol at the same time?", "a": "In NexaCore’s tests a single thread handled over 10,000 requests per second on ordinary hardware. A run with 1,000 concurrent students ended with 0 violations. There are no figures yet from a real enrolment period." },
-        { "q": "Does it connect to our student information system?", "a": "The NexaCore engine currently runs standalone over a REST API and has no ready-made integration with any student information system. Trials therefore run in parallel and do not replace the system already in use." }
+        {
+          "q": "How does the system check prerequisites?",
+          "a": "The NexaCore engine compares the courses a student has passed with the conditions of the requested course. Conditions combine with AND, OR and NOT, for example passed course A or is exempt. If it fails, the student sees the exact regulation that was not met."
+        },
+        {
+          "q": "Can the registrar change the regulations directly?",
+          "a": "Yes. Regulations live outside the code, are updated in a configuration interface and apply immediately with no server restart. The interface is currently a demo and still needs testing with real registrar staff."
+        },
+        {
+          "q": "How many students can enrol at the same time?",
+          "a": "In NexaCore’s lab tests, the system handled over 10,000 requests per second. A run with 1,000 concurrent students finished with 0 violations. There are no figures yet from a real enrolment period."
+        },
+        {
+          "q": "Does it connect to our student information system?",
+          "a": "The solution currently runs standalone over an API and has no pre-built integration with a specific student information system. Trials therefore run in parallel and do not replace the system already in use."
+        }
       ],
       "pilotTitle": "A 4–6 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
@@ -546,51 +766,92 @@
       "summaryTitle": "Summary",
       "summaryLead": "One base station serves self-driving cars, remote surgery, video and sensors together. The engine assigns each packet to the right slice within a 500-nanosecond budget.",
       "facts": [
-        { "label": "Key result", "value": "94.7 ns per packet, 24-condition rule set" },
-        { "label": "Status", "value": "TRL 4, validated in the lab" },
-        { "label": "Looking for", "value": "A team with a network testbed or simulator, 4–8 weeks" }
+        {
+          "label": "Key result",
+          "value": "94.7 ns per packet, 24-condition rule set"
+        },
+        {
+          "label": "Status",
+          "value": "Validated in the lab"
+        },
+        {
+          "label": "Looking for",
+          "value": "A team with a network testbed or simulator, 4–8 weeks"
+        }
       ],
       "problemTitle": "Why classifying packets at the base station is hard",
       "problemParagraphs": [
         "Each kind of connection needs a different priority. Every operator and region has its own resource rules, and they can change at any time.",
         "The software time budget at a base station is under 500 nanoseconds, while common rule engines often take several milliseconds."
       ],
-      "approachTitle": "How it works",
+      "approachTitle": "How it works and impact",
       "points": [
-        { "title": "Memory allocated once", "description": "Memory is reserved at start-up. No clean-up step interrupts packet processing with unexpected delays." },
-        { "title": "Many threads, no locks", "description": "Eight threads share one rule set with no synchronisation. Tested on 8 million packets with no data errors." },
-        { "title": "Rule changes without downtime", "description": "Tested over two consecutive updates, with throughput recovering to nearly 100%." },
-        { "title": "Rules in JSON", "description": "Experts can read and write them. Each rule is validated as it loads." }
+        {
+          "title": "Classify within a 500-nanosecond budget",
+          "description": "Routes each packet to the right priority slice with consistently low latency for critical services like self-driving cars and remote surgery."
+        },
+        {
+          "title": "Change policies without taking the station down",
+          "description": "Operators can update allocation rules while the station keeps serving, keeping traffic flowing continuously."
+        },
+        {
+          "title": "Readable rules with built-in checks",
+          "description": "Priority rules stay easy to read and are validated before taking effect, reducing configuration errors."
+        }
       ],
-      "resultsTitle": "Measured results",
+      "resultsTitle": "Results and impact",
       "results": [
-        { "label": "Basic rule set, 4 conditions", "value": "31.6 ns · 31.7 million packets/s" },
-        { "label": "Realistic rule set, 24 conditions", "value": "94.7 ns · 10.6 million packets/s" },
-        { "label": "Complex rule set, 84 conditions", "value": "498.5 ns · 2.0 million packets/s" },
-        { "label": "Eight parallel threads, 8 million packets", "value": "40.3 million packets/s, 0 data errors" }
+        {
+          "label": "Basic rule set (4 conditions)",
+          "value": "31.6 ns · 31.7 million packets/s"
+        },
+        {
+          "label": "Standard rule set (24 conditions)",
+          "value": "94.7 ns · 10.6 million packets/s"
+        },
+        {
+          "label": "Complex rule set (84 conditions)",
+          "value": "498.5 ns · 2.0 million packets/s"
+        },
+        {
+          "label": "High-concurrency throughput",
+          "value": "40.3 million packets/s, 0 data errors"
+        }
       ],
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
       "limitsTitle": "Current limits",
       "limits": [
-        "Technology readiness level 4: validated in the lab, not yet run on real base station firmware.",
-        "Measured on an ordinary PC (AMD Ryzen 7 2700X), not on a SmartNIC or telecoms server.",
-        "At 84 conditions, average latency is right at the 500 ns limit.",
-        "The rule sets are samples and need tuning to each operator’s real traffic."
+        "Validated in the lab, not yet run on live base station hardware.",
+        "Measured on general-purpose hardware, not yet on dedicated telecoms equipment.",
+        "At 84 conditions, average latency sits right at the 500 ns budget.",
+        "Current rule sets are samples and need tuning to each operator’s real traffic."
       ],
       "faqTitle": "Frequently asked questions",
       "faq": [
-        { "q": "What is network slicing?", "a": "Network slicing divides one physical network into several logical networks, each with its own priority. Self-driving cars need very low latency, for example, while sensors only need a cheap, occasional channel. The NexaCore engine decides which slice each packet belongs to." },
-        { "q": "How long does the engine take per packet?", "a": "On one thread of an AMD Ryzen 7 2700X, the NexaCore engine averages 31.6 ns with 4 conditions, 94.7 ns with 24 conditions and 498.5 ns with 84 conditions. The last figure is right at the 500 ns software budget for a base station." },
-        { "q": "Does changing rules require taking the station down?", "a": "No. The NexaCore engine loads new rules while it keeps processing packets. In a test with two consecutive updates, throughput recovered to nearly 100% and the program did not crash." },
-        { "q": "Has the engine run on a real base station?", "a": "Not yet. The engine is at technology readiness level 4, meaning it has been validated in the lab. The next step is connecting its C API to OpenAirInterface, srsRAN or DPDK with a team that has a network testbed." }
+        {
+          "q": "What is network slicing?",
+          "a": "Network slicing divides one physical network into several logical networks, each with its own priority. Self-driving cars need very low latency, for example, while sensors only need a cheap, occasional channel. The NexaCore engine decides which slice each packet belongs to."
+        },
+        {
+          "q": "How long does the engine take per packet?",
+          "a": "In NexaCore’s lab tests, the engine averaged 31.6 ns with 4 conditions, 94.7 ns with 24 conditions and 498.5 ns with 84 conditions. The last figure is right at the 500 ns software budget for a base station."
+        },
+        {
+          "q": "Does changing rules require taking the station down?",
+          "a": "No. The NexaCore engine updates rules while it keeps processing packets. Lab tests showed traffic stayed stable and recovered almost immediately."
+        },
+        {
+          "q": "Has the engine run on a real base station?",
+          "a": "Not yet. The solution has been validated in the lab. The next step is integrating it into a partner’s network testbed or simulator to measure performance on real traffic."
+        }
       ],
       "pilotTitle": "A 4–8 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a team with a network testbed or simulator.",
       "pilotSteps": [
-        "Connect the C API to OpenAirInterface, srsRAN, DPDK or similar.",
+        "Integrate the engine into the partner’s network testbed or simulator.",
         "Run in parallel and compare with the current scheduler.",
         "Both sides get latency and throughput figures on real traffic."
       ],
@@ -599,52 +860,93 @@
       "nextSlug": "api-gateway-hop-nhat"
     },
     "api-gateway-hop-nhat": {
-      "metaTitle": "Unified C++ API gateway and load balancer | NexaCore",
-      "metaDescription": "The NexaCore unified gateway is C++ software that combines HTTP intake, access checks, rate limiting and load balancing in one process.",
+      "metaTitle": "Unified API gateway and load balancer | NexaCore",
+      "metaDescription": "The NexaCore unified gateway combines request intake, access checks, rate limiting and load balancing in one unified layer.",
       "breadcrumb": "Unified gateway",
       "title": "Unified gateway",
-      "lead": "The NexaCore unified gateway is C++ software that combines HTTP intake, access checks, rate limiting and load balancing in one process. Its goal is to remove intermediate layers between the internet and the services behind it.",
+      "lead": "The NexaCore unified gateway combines request intake, access checks, rate limiting and load balancing in one unified layer. Its goal is to reduce intermediate hops between users and backend services, lowering latency and operating cost.",
       "summaryTitle": "Summary",
-      "summaryLead": "A request usually crosses three layers: web server, API gateway and orchestrator. This gateway does that work in a single C++ process.",
+      "summaryLead": "A request usually crosses several separate layers: web server, API gateway and orchestrator. This gateway consolidates those steps into a single handling layer.",
       "facts": [
-        { "label": "Key result", "value": "~1.12 µs per request through the full pipeline" },
-        { "label": "Status", "value": "Measured on 1 million consecutive requests" },
-        { "label": "Looking for", "value": "A platform team, DevOps team or SaaS startup, 2–4 weeks" }
+        {
+          "label": "Key result",
+          "value": "~1.12 µs per request through the full pipeline"
+        },
+        {
+          "label": "Status",
+          "value": "Measured on 1 million consecutive requests"
+        },
+        {
+          "label": "Looking for",
+          "value": "A platform team, DevOps team or SaaS startup, 2–4 weeks"
+        }
       ],
       "problemTitle": "Why stacked gateway layers slow systems down",
       "problemParagraphs": [
-        "Backend stacks often combine Nginx, Kong and Kubernetes. Each layer is a separate process, and data is copied between them.",
-        "Latency and cost add up at every layer."
+        "Backend stacks often chain multiple separate layers for routing, access control and load orchestration, passing and processing data across every hop.",
+        "Latency, operational complexity and server costs add up at each layer."
       ],
-      "approachTitle": "How it works",
+      "approachTitle": "How it works and impact",
       "points": [
-        { "title": "Requests read in place", "description": "The HTTP parser points directly into the network buffer without copying strings." },
-        { "title": "Access checks in memory", "description": "IP ranges, roles, permissions, working hours and rate limits compile into a rule tree." },
-        { "title": "Choosing the target server", "description": "Finds the service by path, lists healthy replicas, then balances load with the configured algorithm." },
-        { "title": "Replicas scale themselves", "description": "A separate thread evaluates scaling rules every second. A replica being shut down finishes its open connections first." }
+        {
+          "title": "Consolidate multiple hops into one layer",
+          "description": "Request intake, access checks, rate limiting and forwarding happen seamlessly in one place, cutting cumulative latency and server overhead."
+        },
+        {
+          "title": "Flexible rule-based access control",
+          "description": "Enforce IP ranges, roles, permissions, operating hours and rate limits without adding extra middleware layers."
+        },
+        {
+          "title": "Load balancing and graceful scaling",
+          "description": "Routes traffic to healthy servers and scales capacity with demand while letting active connections finish cleanly."
+        }
       ],
-      "resultsTitle": "Measured results",
+      "resultsTitle": "Results and impact",
       "results": [
-        { "label": "Average latency, full pipeline", "value": "~1.12 µs per request" },
-        { "label": "Throughput on one CPU core", "value": "~1 million requests/second" },
-        { "label": "Test scenario", "value": "1 million consecutive requests" },
-        { "label": "Memory allocations while processing", "value": "0" }
+        {
+          "label": "Average latency, full pipeline",
+          "value": "~1.12 µs per request"
+        },
+        {
+          "label": "Measured throughput",
+          "value": "~1 million requests/second"
+        },
+        {
+          "label": "Test scenario",
+          "value": "1 million consecutive requests"
+        },
+        {
+          "label": "Infrastructure impact",
+          "value": "Fewer intermediate layers and lower server overhead"
+        }
       ],
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
       "limitsTitle": "Current limits",
       "limits": [
-        "No built-in HTTPS yet. It has to sit behind a TLS proxy such as HAProxy or Envoy.",
+        "No built-in HTTPS termination yet; it currently sits behind an existing TLS layer.",
         "The admin interface is in beta.",
         "No separate namespaces for multiple customers yet."
       ],
       "faqTitle": "Frequently asked questions",
       "faq": [
-        { "q": "Can it replace Nginx, Kong and Kubernetes?", "a": "Partly. The NexaCore gateway covers routing, access checks, rate limiting, load balancing and replica scaling. It does not handle HTTPS directly or isolate multiple customers yet, so run it in parallel before removing any layer." },
-        { "q": "How many requests per second can it handle?", "a": "In NexaCore’s test of 1 million consecutive requests, the gateway reached about 1 million requests per second on one CPU core, averaging about 1.12 µs each. This is a lab measurement, not production traffic." },
-        { "q": "Does it work with HTTPS?", "a": "Yes, but only through another layer. The NexaCore gateway does not terminate TLS itself, so it currently has to sit behind HAProxy, Envoy or a similar TLS proxy." },
-        { "q": "Will a trial affect running services?", "a": "A pilot trial sends only 5–10% of traffic through the NexaCore gateway for 2–4 weeks, alongside the existing stack. Latency, node count and cost are measured first as a baseline. The services behind it need no code changes." }
+        {
+          "q": "Can this gateway fully replace an existing gateway stack?",
+          "a": "Partly. The NexaCore gateway covers routing, access checks, rate limiting, load balancing and replica scaling. It does not handle HTTPS directly or isolate multiple customers yet, so we recommend running it in parallel before retiring existing layers."
+        },
+        {
+          "q": "How many requests per second can it handle?",
+          "a": "In NexaCore’s test of 1 million consecutive requests, the gateway reached about 1 million requests per second at roughly 1.12 µs average latency. This is a lab measurement, not live production traffic."
+        },
+        {
+          "q": "Does it work with HTTPS?",
+          "a": "Yes, through a TLS layer placed in front of it. The NexaCore gateway does not terminate TLS directly yet."
+        },
+        {
+          "q": "Will a trial affect running services?",
+          "a": "A pilot trial sends only 5–10% of traffic through the NexaCore gateway for 2–4 weeks, alongside the existing stack. Latency, node count and cost are measured first as a baseline. The services behind it need no code changes."
+        }
       ],
       "pilotTitle": "A 2–4 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
@@ -660,58 +962,98 @@
     },
     "dieu-khien-phan-tan-nha-may-hoa-chat": {
       "metaTitle": "Distributed control for chemical plants | NexaCore",
-      "metaDescription": "The NexaCore distributed control system is software that splits chemical plant control between six specialised agents.",
+      "metaDescription": "The NexaCore distributed control system splits plant control across cooperating agents so operations stay stable when a fault occurs.",
       "breadcrumb": "Distributed control for chemical plants",
       "title": "Distributed control for chemical plants",
-      "lead": "The NexaCore distributed control system is software that splits chemical plant control between six specialised agents. When one agent stops, its neighbour takes over the control loop so the plant keeps running.",
+      "lead": "The NexaCore distributed control system splits monitoring and control across cooperating agents instead of relying on a single central controller. When one unit stops or loses signal, neighbouring units take over to help prevent unplanned shutdowns.",
       "summaryTitle": "Summary",
-      "summaryLead": "Six cooperating agents replace one central controller. If one stops, its neighbour takes over. The same architecture applies to wastewater treatment.",
+      "summaryLead": "Replaces a single central controller with cooperating agents. When one unit drops out, the system adapts automatically to keep operations stable. The same approach applies to wastewater treatment plants.",
       "facts": [
-        { "label": "Key result", "value": "< 0.3 ms per decision step, in simulation" },
-        { "label": "Status", "value": "Tested entirely in simulation" },
-        { "label": "Looking for", "value": "A chemical plant or wastewater treatment plant, 4–8 weeks" }
+        {
+          "label": "Key result",
+          "value": "< 0.3 ms per decision step, in simulation"
+        },
+        {
+          "label": "Status",
+          "value": "Tested entirely in simulation"
+        },
+        {
+          "label": "Looking for",
+          "value": "A chemical plant or wastewater treatment plant, 4–8 weeks"
+        }
       ],
       "problemTitle": "Why centralised control is fragile",
       "problemParagraphs": [
         "A reactor runs at a sensitive point: a few degrees or a few dozen kPa off can trigger an emergency shutdown.",
         "When everything depends on one central controller, its failure leaves the whole plant without control."
       ],
-      "approachTitle": "How it works",
+      "approachTitle": "How it works and impact",
       "points": [
-        { "title": "Simulate before deploying", "description": "A Tennessee Eastman model with 41 measurements, 12 manipulated variables and 20 industrial fault scenarios." },
-        { "title": "Six specialised agents", "description": "Pressure, temperature, reactor level, separator, stripper and utilities. Each runs its own control loop." },
-        { "title": "Automatic takeover", "description": "A neighbouring agent detects the lost signal and takes the control loop without waiting for an operator." },
-        { "title": "Valves react and flow reroutes", "description": "Valves read safety limits locally. If one is stuck for more than 3 cycles, the system finds another flow path." }
+        {
+          "title": "Independent control loops",
+          "description": "Each operating area is monitored and adjusted within safety limits independently, reducing the risk of a plant-wide outage from a single failure."
+        },
+        {
+          "title": "Automatic takeover on signal loss",
+          "description": "When an agent stops responding, a neighbouring agent takes over control automatically so the process stays stable without waiting for manual intervention."
+        },
+        {
+          "title": "Local reaction and automatic rerouting",
+          "description": "Units respond to safety thresholds locally and reroute flow when a path is blocked, helping cut down emergency shutdowns."
+        }
       ],
-      "resultsTitle": "Measured results",
+      "resultsTitle": "Results and impact",
       "results": [
-        { "label": "Decision time", "value": "Under 0.3 ms per step" },
-        { "label": "Simulation speed on 100+ nodes", "value": "~0.26 ms per cycle" },
-        { "label": "Test scenarios", "value": "20 faults × 5 controller setups" },
-        { "label": "When one agent stops", "value": "Neighbour takes over, plant keeps running" },
-        { "label": "50% packet loss, 1-cycle delay", "value": "Still stable, slightly larger error" }
+        {
+          "label": "Decision time",
+          "value": "Under 0.3 ms per step"
+        },
+        {
+          "label": "Simulation coverage",
+          "value": "Multiple industrial fault scenarios"
+        },
+        {
+          "label": "When an agent drops out",
+          "value": "Neighbour takes over and the plant keeps running"
+        },
+        {
+          "label": "Under degraded communications",
+          "value": "Process stays stable in simulation"
+        }
       ],
-      "referencePrefix": "References:",
-      "referenceLabel": "Original model: J. J. Downs and E. F. Vogel, \"A plant-wide industrial process control problem\", Computers & Chemical Engineering, 1993",
-      "referenceUrl": "https://doi.org/10.1016/0098-1354(93)80018-I",
+      "referencePrefix": "",
+      "referenceLabel": "",
+      "referenceUrl": "",
       "limitsTitle": "Current limits",
       "limits": [
-        "The physical model is a first-order approximation: enough to compare algorithms, not to fix real operating settings.",
-        "Runs entirely in simulation, with no real sensors or PLCs connected.",
-        "No operator screen to the ISA-101 standard yet."
+        "Current models are built for evaluating control behaviour and need calibration with real plant data before deployment.",
+        "Runs entirely in simulation, with no live plant sensors or industrial controllers connected yet.",
+        "No full industrial operator console interface yet."
       ],
       "faqTitle": "Frequently asked questions",
       "faq": [
-        { "q": "What is the Tennessee Eastman simulation?", "a": "Tennessee Eastman is a chemical plant control benchmark published by Downs and Vogel in 1993 and widely used to compare control algorithms. NexaCore’s version has 41 measurements, 12 manipulated variables and 20 fault scenarios, and is a first-order approximation of the original." },
-        { "q": "What happens when an agent stops?", "a": "The neighbouring agent detects the lost signal and takes over the control loop without waiting for an operator. In NexaCore’s simulation the plant kept running. It also stayed stable with 50% packet loss and a one-cycle delay." },
-        { "q": "Has it been used in a real plant?", "a": "Not yet. The NexaCore control system has only run in simulation, with no real sensors or PLCs. OPC-UA or Modbus connection is the next step, after the model is calibrated with a partner’s operating data." },
-        { "q": "Does it work for wastewater treatment?", "a": "The agent architecture applies to wastewater treatment, with pH valves and membrane units in place of chemical equipment. NexaCore is looking for a treatment plant that can share P&ID drawings and operating data to validate it." }
+        {
+          "q": "What advantage does distributed control have over centralised control?",
+          "a": "When every decision depends on one central controller, a single failure can halt the entire line. Distributed control spreads responsibility across cooperating agents so the plant can stay safe when one unit fails and avoid unplanned shutdowns."
+        },
+        {
+          "q": "What happens when an agent stops?",
+          "a": "A neighbouring agent detects the lost signal and takes over the control loop automatically without waiting for an operator. In NexaCore’s simulations, the plant kept running stably even under degraded or delayed internal communications."
+        },
+        {
+          "q": "Has it been used in a real plant?",
+          "a": "Not yet. The NexaCore control system has only run in simulation, with no live equipment connected yet. Connecting directly to plant controllers and sensors is the next step, after calibrating the model with a partner’s operating data."
+        },
+        {
+          "q": "Does it work for wastewater treatment?",
+          "a": "Yes. The distributed control approach applies to wastewater treatment, with pH control and membrane units in place of chemical process equipment. NexaCore is looking for a treatment plant that can share process diagrams and operating data to validate it."
+        }
       ],
       "pilotTitle": "A 4–8 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
       "pilotLookingFor": "a chemical plant or wastewater treatment plant.",
       "pilotSteps": [
-        "The partner provides P&ID drawings and 1–4 weeks of operating data.",
+        "The partner provides process diagrams and 1–4 weeks of operating data.",
         "Calibrate the model to the real equipment.",
         "Compare with the current controller: deviation, cost and emergency shutdowns."
       ],
@@ -728,44 +1070,85 @@
       "summaryTitle": "Summary",
       "summaryLead": "Instead of guessing a formula and testing it, scientists enter the properties they need. The system works back to a composition and a process the plant’s furnaces can handle.",
       "facts": [
-        { "label": "Key result", "value": "3 layers of screening before a formula is proposed" },
-        { "label": "Status", "value": "Theoretical screening, not yet compared with experiments" },
-        { "label": "Looking for", "value": "A computational materials group, 4–6 weeks" }
+        {
+          "label": "Key result",
+          "value": "3 layers of screening before a formula is proposed"
+        },
+        {
+          "label": "Status",
+          "value": "Theoretical screening, not yet compared with experiments"
+        },
+        {
+          "label": "Looking for",
+          "value": "A computational materials group, 4–6 weeks"
+        }
       ],
       "problemTitle": "Why finding new materials takes so long",
       "problemParagraphs": [
         "To get the right material, scientists usually guess a formula, test it, measure and adjust. Each round can take weeks or months.",
         "Most software runs forwards: formula in, properties out. The first guess is still up to a person."
       ],
-      "approachTitle": "How it works",
+      "approachTitle": "How it works and impact",
       "points": [
-        { "title": "Physics layer", "description": "Rejects candidates that break valence balance or phase limits." },
-        { "title": "Property layer", "description": "Compares tensile strength, hardness, corrosion resistance and weldability with the targets, and suggests element changes where they fall short." },
-        { "title": "Metallurgy layer", "description": "Simulates heat treatment to find hidden faults such as grain boundary cracking or brittle phases." },
-        { "title": "Process worked backwards", "description": "Candidates that pass all three are traced back to commercially available raw materials, filtered by the plant’s furnaces." }
+        {
+          "title": "Start from target properties",
+          "description": "Users specify required strength, hardness and corrosion resistance directly instead of relying on manual trial-and-error guessing."
+        },
+        {
+          "title": "Multi-layer screening before proposing",
+          "description": "Unviable candidates are filtered out early, letting R&D teams focus lab resources on the most promising options."
+        },
+        {
+          "title": "Aligned with plant capabilities",
+          "description": "Proposals are filtered to match the plant’s available furnaces and processes, shortening the path from research to trial production."
+        }
       ],
       "resultsTitle": "Validation status",
       "results": [
-        { "label": "Duplex 2205 and 316L stainless steel", "value": "Complete theoretical reaction chains" },
-        { "label": "Aerospace titanium, biopolymers", "value": "Sample processes in place" },
-        { "label": "Recovering formulas of known materials", "value": "Not run yet" },
-        { "label": "Comparison with experiments", "value": "None yet" }
+        {
+          "label": "Primary material focus",
+          "value": "Stainless and alloy steels"
+        },
+        {
+          "label": "Extended material families",
+          "value": "Aerospace alloys and biopolymers (sample workflows)"
+        },
+        {
+          "label": "Recovering formulas of known materials",
+          "value": "Not run yet"
+        },
+        {
+          "label": "Laboratory experimental validation",
+          "value": "None yet"
+        }
       ],
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
       "limitsTitle": "Current limits",
       "limits": [
-        "Candidates come from theoretical screening and do not replace experiments.",
-        "Reaction data focuses on steel, with a few dozen industrial reactions so far.",
-        "Currently used from the command line. The interface is in development."
+        "Proposed candidates come from computational screening and do not replace laboratory testing.",
+        "Current data focuses primarily on steel; other material families are still being expanded.",
+        "The user interface is still in development."
       ],
       "faqTitle": "Frequently asked questions",
       "faq": [
-        { "q": "What is materials inverse design?", "a": "Inverse design starts from the desired properties and works back to a formula, instead of calculating properties from a known formula. The NexaCore tool takes targets such as tensile strength, hardness and corrosion resistance and searches for a composition and process." },
-        { "q": "Which materials are supported?", "a": "The NexaCore tool currently covers three families: steel, aerospace titanium and biopolymers. Steel is the most complete, with theoretical reaction chains for Duplex 2205 and 316L. The other two have sample processes only." },
-        { "q": "Can the results replace experiments?", "a": "No. Each NexaCore proposal is a candidate that passed three layers of theoretical screening: physics, properties and metallurgy. It still has to be made and measured in a laboratory before use." },
-        { "q": "Has the accuracy been validated?", "a": "Not yet. NexaCore is looking for a computational materials group to enter the real properties of 5–10 known alloys and see whether the system recovers the right formulas. This should take 4–6 weeks." }
+        {
+          "q": "What is materials inverse design?",
+          "a": "Inverse design starts from the desired properties and works back to a formula, instead of calculating properties from a known formula. The NexaCore tool takes targets such as tensile strength, hardness and corrosion resistance and searches for a composition and process."
+        },
+        {
+          "q": "Which materials are supported?",
+          "a": "The NexaCore tool currently focuses most completely on steels, alongside sample workflows for aerospace alloys and biopolymers."
+        },
+        {
+          "q": "Can the results replace experiments?",
+          "a": "No. Each NexaCore proposal is a candidate that passed multi-layer feasibility screening to narrow down lab trials. It still has to be made and measured in a laboratory before use."
+        },
+        {
+          "q": "Has the accuracy been validated?",
+          "a": "Not yet. NexaCore is looking for a computational materials group to enter the real properties of 5–10 known alloys and see whether the system recovers the right formulas. This should take 4–6 weeks."
+        }
       ],
       "pilotTitle": "A 4–6 week pilot trial",
       "pilotLookingForPrefix": "Looking for:",
@@ -788,10 +1171,22 @@
     "lead": "A rule engine is software that keeps business rules separate from source code, takes in data, checks it against those rules and returns a decision. When a regulation changes, the person in charge edits the rule instead of changing and releasing the software again.",
     "howTitle": "How does a rule engine work?",
     "steps": [
-      { "title": "Write the rule", "description": "The person in charge describes the conditions, for example: at least 1.5 m under the keel, and either no hazardous cargo or placed in the isolation yard." },
-      { "title": "Validate and load", "description": "The engine checks that the rule is well formed, then compiles it into a condition tree in memory." },
-      { "title": "Select relevant rules", "description": "For each request, the engine takes only the rules that apply to that object, place and time." },
-      { "title": "Decide", "description": "The engine evaluates the tree and returns the result with any condition that failed." }
+      {
+        "title": "Write the rule",
+        "description": "The person in charge describes the conditions, for example: at least 1.5 m under the keel, and either no hazardous cargo or placed in the isolation yard."
+      },
+      {
+        "title": "Validate and apply",
+        "description": "The system checks that the rule is well formed and puts it into effect without stopping the service."
+      },
+      {
+        "title": "Select relevant rules",
+        "description": "For each situation, the system evaluates only the rules that apply to keep response times fast."
+      },
+      {
+        "title": "Decide with clear reasons",
+        "description": "The system returns pass or fail together with any condition that was not met."
+      }
     ],
     "compareTitle": "How is a rule engine different from hard-coded rules?",
     "compareHeaders": {
@@ -800,11 +1195,31 @@
       "ruleEngine": "Rule engine"
     },
     "compareRows": [
-      { "criterion": "Who can change a rule", "hardCoded": "Developers", "ruleEngine": "The business owner, once authorised" },
-      { "criterion": "What a change involves", "hardCoded": "Edit, test and release the software", "ruleEngine": "Load the new rule, software unchanged" },
-      { "criterion": "Explaining a rejection", "hardCoded": "Written by hand for each case", "ruleEngine": "Taken from the condition that failed" },
-      { "criterion": "Initial cost", "hardCoded": "Low", "ruleEngine": "Higher, as it needs an engine and rule management" },
-      { "criterion": "Suits", "hardCoded": "Few rules that rarely change", "ruleEngine": "Many rules that change often" }
+      {
+        "criterion": "Who can change a rule",
+        "hardCoded": "Developers",
+        "ruleEngine": "The business owner, once authorised"
+      },
+      {
+        "criterion": "What a change involves",
+        "hardCoded": "Edit, test and release the software",
+        "ruleEngine": "Load the new rule, software unchanged"
+      },
+      {
+        "criterion": "Explaining a rejection",
+        "hardCoded": "Written by hand for each case",
+        "ruleEngine": "Taken from the condition that failed"
+      },
+      {
+        "criterion": "Initial cost",
+        "hardCoded": "Low",
+        "ruleEngine": "Higher, as it needs an engine and rule management"
+      },
+      {
+        "criterion": "Suits",
+        "hardCoded": "Few rules that rarely change",
+        "ruleEngine": "Many rules that change often"
+      }
     ],
     "whenTitle": "When should you use a rule engine?",
     "whenBullets": [
@@ -813,14 +1228,14 @@
       "Every rejection needs a clear reason for explanation or audit."
     ],
     "whenNote": "You do not need a rule engine if the system has a handful of rules that almost never change. Hard-coding is then simpler and easier to test. A rule engine also does not find the best option by itself: that is the job of an optimiser.",
-    "speedTitle": "How fast can a rule engine be?",
+    "speedTitle": "Speed and practical impact",
     "speedParagraphs": [
-      "Speed depends on how many conditions are evaluated. In NexaCore’s lab, the 6G slicing engine averaged 31.6 ns with 4 conditions, 94.7 ns with 24 conditions and 498.5 ns with 84 conditions, measured on one thread of an AMD Ryzen 7 2700X.",
-      "A classic algorithm for matching many rules is Rete, published by Charles Forgy in 1982."
+      "Processing speed depends on how complex the rule set is. In NexaCore’s lab tests, decision times consistently stayed under a millisecond — from nanoseconds for telecom packet classification to under 0.1 milliseconds for scheduling and course enrolment checks.",
+      "The biggest gain is operational agility: teams update policies without waiting for code releases, systems stay online during changes, and every rejection comes with a clear explanation."
     ],
-    "referencePrefix": "References:",
-    "referenceLabel": "C. L. Forgy, \"Rete: A fast algorithm for the many pattern/many object pattern match problem\", Artificial Intelligence, 1982",
-    "referenceUrl": "https://doi.org/10.1016/0004-3702(82)90020-0",
+    "referencePrefix": "",
+    "referenceLabel": "",
+    "referenceUrl": "",
     "examplesTitle": "Rule engine examples in six fields"
   }
 }

@@ -89,17 +89,19 @@ export function RuleEngineGuideView() {
               {guide.speedParagraphs.map((paragraph) => (
                 <p key={paragraph}>{paragraph}</p>
               ))}
-              <p className="small">
-                {guide.referencePrefix}{' '}
-                <a
-                  href={guide.referenceUrl}
-                  rel="noopener noreferrer"
-                  target="_blank"
-                >
-                  {guide.referenceLabel}
-                </a>
-                .
-              </p>
+              {guide.referenceUrl ? (
+                <p className="small">
+                  {guide.referencePrefix}{' '}
+                  <a
+                    href={guide.referenceUrl}
+                    rel="noopener noreferrer"
+                    target="_blank"
+                  >
+                    {guide.referenceLabel}
+                  </a>
+                  .
+                </p>
+              ) : null}
             </div>
           </div>
         </section>
