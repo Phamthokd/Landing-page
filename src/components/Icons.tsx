@@ -1,17 +1,65 @@
+import { useId } from 'react';
 import type { IconKey } from '@/types/content';
 
 export function BrandLogo() {
+  const uid = useId().replace(/:/g, '');
+  const bgId = `nx-bg-${uid}`;
+  const goldId = `nx-gold-${uid}`;
+  const nodeId = `nx-node-${uid}`;
+
   return (
-    <svg viewBox="0 0 40 40" aria-hidden="true">
-      <rect width="40" height="40" rx="5" fill="#dfc492" />
-      <path
-        d="M10 30V10l20 20V10"
-        fill="none"
-        stroke="#111315"
-        strokeWidth="5"
-        strokeLinejoin="round"
-        strokeLinecap="round"
+    <svg viewBox="0 0 48 48" aria-hidden="true">
+      <defs>
+        <linearGradient id={bgId} x1="4" y1="4" x2="44" y2="44" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#0f4a37" />
+          <stop offset="100%" stopColor="#072219" />
+        </linearGradient>
+        <linearGradient id={goldId} x1="12" y1="12" x2="36" y2="36" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#f5e3be" />
+          <stop offset="55%" stopColor="#dfc492" />
+          <stop offset="100%" stopColor="#c39d5f" />
+        </linearGradient>
+        <linearGradient id={nodeId} x1="20" y1="20" x2="28" y2="28" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stopColor="#8ef0c4" />
+          <stop offset="100%" stopColor="#19b97e" />
+        </linearGradient>
+      </defs>
+
+      <rect
+        x="2"
+        y="2"
+        width="44"
+        height="44"
+        rx="12"
+        fill={`url(#${bgId})`}
+        stroke={`url(#${goldId})`}
+        strokeWidth="1.5"
+        strokeOpacity="0.8"
       />
+      <rect
+        x="5"
+        y="5"
+        width="38"
+        height="38"
+        rx="9.5"
+        fill="none"
+        stroke="#dfc492"
+        strokeWidth="0.75"
+        strokeOpacity="0.2"
+      />
+
+      <path
+        d="M13.5 34.5V15.2a1.7 1.7 0 0 1 1.7-1.7h2.6v21h-4.3ZM30.2 13.5h4.3v19.3a1.7 1.7 0 0 1-1.7 1.7h-2.6v-21Z"
+        fill={`url(#${goldId})`}
+      />
+      <path
+        d="M14.2 13.5h4.7l14.9 21h-4.7l-14.9-21Z"
+        fill={`url(#${goldId})`}
+      />
+
+      <circle cx="24" cy="24" r="5.6" fill="#08291f" />
+      <circle cx="24" cy="24" r="3.4" fill={`url(#${nodeId})`} />
+      <circle cx="32.35" cy="15.8" r="1.4" fill="#63dba6" />
     </svg>
   );
 }

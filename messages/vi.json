@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "homeTitle": "NexaCore VE247: engine kiểm tra luật thời gian thực",
-    "homeDescription": "NexaCore, thuộc Công ty TNHH VE247, xây engine kiểm tra luật cho viễn thông, API, đại học, cảng biển và nhà máy. Đổi luật không dừng hệ thống.",
-    "keywords": "NexaCore, VE247, rule engine, engine kiểm tra luật, cảng biển, đăng ký học phần, mạng 6G, API gateway, nhà máy hóa chất, thiết kế ngược vật liệu"
+    "homeTitle": "NexaCore: engine kiểm tra luật thời gian thực",
+    "homeDescription": "NexaCore xây engine kiểm tra luật cho viễn thông, API, đại học, cảng biển và nhà máy. Đổi luật không dừng hệ thống.",
+    "keywords": "NexaCore, rule engine, engine kiểm tra luật, cảng biển, đăng ký học phần, mạng 6G, API gateway, nhà máy hóa chất, thiết kế ngược vật liệu"
   },
   "common": {
     "skipToMain": "Đến nội dung chính",
     "brandName": "NexaCore",
-    "brandSub": "Công ty TNHH VE247",
-    "footerTagline": "Đơn vị công nghệ trực thuộc Công ty TNHH VE247.",
+    "brandSub": "",
+    "footerTagline": "Engine kiểm tra luật và ràng buộc thời gian thực.",
     "menuLabel": "Menu",
     "langGroupLabel": "Ngôn ngữ / Language",
     "themeLabel": "Giao diện sáng / tối",
@@ -21,9 +21,7 @@
     "ruleEngineLink": "Engine luật (rule engine) là gì?",
     "footerRuleEngine": "Engine luật là gì",
     "footerFaq": "Câu hỏi thường gặp",
-    "metaOwner": "Người phụ trách nội dung: Phạm Văn Anh, System Architect, NexaCore",
-    "metaDateDisplay": "",
-    "metaDateIso": "",
+    "metaCompany": "Công ty TNHH VE247 · MST: 0110759456",
     "metaNote": "Số liệu do NexaCore tự đo, chưa có bên thứ ba xác nhận."
   },
   "nav": {
@@ -35,7 +33,7 @@
   },
   "hero": {
     "title": "Đổi luật vận hành mà không phải dừng hệ thống",
-    "lead": "NexaCore, thuộc Công ty TNHH VE247, xây engine kiểm tra luật và ràng buộc cho viễn thông, hạ tầng API, trường học, cảng biển, sân bay và nhà máy. Luật nằm ngoài code, và mỗi lần từ chối đều kèm lý do.",
+    "lead": "NexaCore xây engine kiểm tra luật và ràng buộc cho viễn thông, hạ tầng API, trường học, cảng biển, sân bay và nhà máy. Luật nằm ngoài code, và mỗi lần từ chối đều kèm lý do.",
     "primaryCta": "Đề nghị chạy thử",
     "secondaryCta": "Xem 6 giải pháp",
     "flowLabel": "Yêu cầu mô phỏng, biến thiên quanh tình huống bạn đặt ở dưới",
@@ -513,11 +511,11 @@
     "items": [
       {
         "q": "NexaCore là gì?",
-        "a": "NexaCore là đơn vị công nghệ trực thuộc Công ty TNHH VE247, Việt Nam. NexaCore xây các engine kiểm tra luật và ràng buộc tốc độ cao cho sáu lĩnh vực: cảng biển và sân bay, đăng ký học phần, mạng 6G, API gateway, nhà máy hóa chất và vật liệu."
+        "a": "NexaCore phát triển các engine kiểm tra luật và ràng buộc tốc độ cao tại Việt Nam cho sáu lĩnh vực: cảng biển và sân bay, đăng ký học phần, mạng 6G, API gateway, nhà máy hóa chất và vật liệu."
       },
       {
-        "q": "NexaCore của VE247 có liên quan đến các công ty NexaCore khác không?",
-        "a": "Trang này chỉ nói về NexaCore thuộc Công ty TNHH VE247, Việt Nam. Một số doanh nghiệp ở nước khác cũng dùng tên NexaCore cho sản phẩm và dịch vụ riêng. Trang này không đại diện cho các doanh nghiệp đó."
+        "q": "NexaCore tại đây có liên quan đến các công ty NexaCore khác không?",
+        "a": "Trang này chỉ giới thiệu các giải pháp engine kiểm tra luật và ràng buộc của đội ngũ NexaCore tại Việt Nam. Một số doanh nghiệp ở nước khác cũng dùng tên NexaCore cho sản phẩm và dịch vụ riêng; trang này không đại diện cho các doanh nghiệp đó."
       },
       {
         "q": "Đổi luật mà không dừng hệ thống nghĩa là gì?",
@@ -532,10 +530,12 @@
   "contactSection": {
     "title": "Đề nghị chạy thử",
     "subtitle": "Cho biết bài toán và dữ liệu bạn đang có. Trang sẽ soạn sẵn nội dung để bạn sao chép và gửi cho NexaCore.",
-    "ownerLabel": "Người phụ trách",
-    "ownerValue": "Phạm Văn Anh, System Architect",
     "orgLabel": "Đơn vị",
-    "orgValue": "NexaCore, Công ty TNHH VE247",
+    "orgValue": "NexaCore",
+    "companyLabel": "Tên công ty",
+    "companyValue": "Công ty TNHH VE247",
+    "taxIdLabel": "MST",
+    "taxIdValue": "0110759456",
     "form": {
       "nameLabel": "Họ và tên",
       "orgLabel": "Đơn vị",
@@ -550,7 +550,7 @@
       "drafted": "Nội dung đã soạn xong, chưa được gửi đi. Hãy sao chép và gửi cho NexaCore.",
       "copied": "Đã sao chép nội dung.",
       "blocked": "Trình duyệt chặn sao chép. Nội dung đã được chọn, hãy nhấn Ctrl+C.",
-      "mailTemplate": "Kính gửi NexaCore, Công ty TNHH VE247,\n\nTôi là {name}, {org}. Chúng tôi muốn trao đổi về việc chạy thử giải pháp: {solution}.\n\n{msgBlock}Liên hệ lại: {contact}",
+      "mailTemplate": "Kính gửi NexaCore,\n\nTôi là {name}, {org}. Chúng tôi muốn trao đổi về việc chạy thử giải pháp: {solution}.\n\n{msgBlock}Liên hệ lại: {contact}",
       "msgPrefix": "Bài toán và dữ liệu hiện có: "
     }
   },

@@ -1,14 +1,14 @@
 {
   "metadata": {
-    "homeTitle": "NexaCore by VE247: real-time rule engines",
-    "homeDescription": "NexaCore, a unit of VE247 Co., Ltd., builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and industrial plants.",
-    "keywords": "NexaCore, VE247, rule engine, constraint engine, port scheduling, course enrolment, 6G network slicing, API gateway, chemical plant control, materials inverse design"
+    "homeTitle": "NexaCore: real-time rule engines",
+    "homeDescription": "NexaCore builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and industrial plants.",
+    "keywords": "NexaCore, rule engine, constraint engine, port scheduling, course enrolment, 6G network slicing, API gateway, chemical plant control, materials inverse design"
   },
   "common": {
     "skipToMain": "Skip to main content",
     "brandName": "NexaCore",
-    "brandSub": "VE247 Co., Ltd.",
-    "footerTagline": "A technology unit of VE247 Co., Ltd.",
+    "brandSub": "",
+    "footerTagline": "Real-time rule and constraint engines.",
     "menuLabel": "Menu",
     "langGroupLabel": "Ngôn ngữ / Language",
     "themeLabel": "Light / Dark theme",
@@ -21,9 +21,7 @@
     "ruleEngineLink": "What is a rule engine?",
     "footerRuleEngine": "What is a rule engine",
     "footerFaq": "Frequently asked questions",
-    "metaOwner": "Content owner: Phạm Văn Anh, System Architect, NexaCore",
-    "metaDateDisplay": "",
-    "metaDateIso": "",
+    "metaCompany": "VE247 Co., Ltd. · Tax ID: 0110759456",
     "metaNote": "Figures measured by NexaCore and not yet confirmed by a third party."
   },
   "nav": {
@@ -35,7 +33,7 @@
   },
   "hero": {
     "title": "Change the rules without stopping the system",
-    "lead": "NexaCore, a unit of VE247 Co., Ltd., builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and industrial plants. Rules live outside the code, and every rejection comes with a reason.",
+    "lead": "NexaCore builds rule and constraint engines for telecoms, API infrastructure, universities, seaports, airports and industrial plants. Rules live outside the code, and every rejection comes with a reason.",
     "primaryCta": "Request a trial",
     "secondaryCta": "See 6 solutions",
     "flowLabel": "Simulated requests, varied around the situation you set below",
@@ -513,11 +511,11 @@
     "items": [
       {
         "q": "What is NexaCore?",
-        "a": "NexaCore is a technology unit of VE247 Co., Ltd. in Vietnam. It builds high-speed rule and constraint engines for six fields: ports and airports, course enrolment, 6G networks, API gateways, chemical plants and materials."
+        "a": "NexaCore develops high-speed rule and constraint engines in Vietnam for six fields: ports and airports, course enrolment, 6G networks, API gateways, chemical plants and materials."
       },
       {
-        "q": "Is NexaCore by VE247 related to other companies called NexaCore?",
-        "a": "This site is only about NexaCore, a unit of VE247 Co., Ltd. in Vietnam. Several businesses in other countries also use the NexaCore name for their own products and services. This site does not represent them."
+        "q": "Is this NexaCore related to other companies called NexaCore?",
+        "a": "This site is only about the NexaCore rule and constraint engine team in Vietnam. Several businesses in other countries also use the NexaCore name for their own products and services; this site does not represent them."
       },
       {
         "q": "What does changing rules without stopping the system mean?",
@@ -532,10 +530,12 @@
   "contactSection": {
     "title": "Request a pilot trial",
     "subtitle": "Tell us about your problem and the data you have. This page drafts the message for you to copy and send to NexaCore.",
-    "ownerLabel": "Contact person",
-    "ownerValue": "Phạm Văn Anh, System Architect",
     "orgLabel": "Organisation",
-    "orgValue": "NexaCore, VE247 Co., Ltd.",
+    "orgValue": "NexaCore",
+    "companyLabel": "Company",
+    "companyValue": "VE247 Co., Ltd.",
+    "taxIdLabel": "Tax ID",
+    "taxIdValue": "0110759456",
     "form": {
       "nameLabel": "Full name",
       "orgLabel": "Organisation",
@@ -550,7 +550,7 @@
       "drafted": "Your request is drafted but has not been sent. Copy it and send it to NexaCore.",
       "copied": "Text copied.",
       "blocked": "The browser blocked copying. The text is selected, so press Ctrl+C.",
-      "mailTemplate": "Dear NexaCore, VE247 Co., Ltd.,\n\nMy name is {name}, from {org}. We would like to discuss a pilot trial of: {solution}.\n\n{msgBlock}Contact: {contact}",
+      "mailTemplate": "Dear NexaCore,\n\nMy name is {name}, from {org}. We would like to discuss a pilot trial of: {solution}.\n\n{msgBlock}Contact: {contact}",
       "msgPrefix": "Our problem and available data: "
     }
   },

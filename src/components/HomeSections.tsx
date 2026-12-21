@@ -162,12 +162,16 @@ export function HomeSections() {
             <p>{contactT('subtitle')}</p>
             <dl>
               <div>
-                <dt>{contactT('ownerLabel')}</dt>
-                <dd>{contactT('ownerValue')}</dd>
-              </div>
-              <div>
                 <dt>{contactT('orgLabel')}</dt>
                 <dd>{contactT('orgValue')}</dd>
+              </div>
+              <div>
+                <dt>{contactT('companyLabel')}</dt>
+                <dd>{contactT('companyValue')}</dd>
+              </div>
+              <div>
+                <dt>{contactT('taxIdLabel')}</dt>
+                <dd>{contactT('taxIdValue')}</dd>
               </div>
             </dl>
           </div>

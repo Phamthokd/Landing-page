@@ -36,7 +36,7 @@ export function Header() {
             <BrandLogo />
             <span>
               <b translate="no">{common('brandName')}</b>
-              <small>{common('brandSub')}</small>
+              {common('brandSub') ? <small>{common('brandSub')}</small> : null}
             </span>
           </Link>
 

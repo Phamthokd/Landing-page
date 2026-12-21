@@ -1,6 +1,7 @@
 import { useMessages, useTranslations } from 'next-intl';
 import { getSolutionRoute } from '@/config/site';
 import { Link } from '@/i18n/navigation';
+import { BrandLogo } from './Icons';
 
 export function Footer() {
   const common = useTranslations('common');
@@ -12,6 +13,7 @@ export function Footer() {
       <div className="w">
         <div>
           <Link className="brand" href="/">
+            <BrandLogo />
             <span>
               <b translate="no">{common('brandName')}</b>
             </span>
