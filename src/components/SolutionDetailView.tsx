@@ -139,17 +139,6 @@ export function SolutionDetailView({
       </section>
 
       <section className="sec tight">
-        <div className="w two">
-          <h2>{content.limitsTitle}</h2>
-          <ul className="lim body">
-            {content.limits.map((limit) => (
-              <li key={limit}>{limit}</li>
-            ))}
-          </ul>
-        </div>
-      </section>
-
-      <section className="sec tight wash">
         <div className="w">
           <div className="intro">
             <h2>{content.faqTitle}</h2>

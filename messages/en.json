@@ -21,8 +21,7 @@
     "ruleEngineLink": "What is a rule engine?",
     "footerRuleEngine": "What is a rule engine",
     "footerFaq": "Frequently asked questions",
-    "metaCompany": "VE247 Co., Ltd. · Tax ID: 0110759456",
-    "metaNote": "Figures measured by NexaCore and not yet confirmed by a third party."
+    "metaCompany": "VE247 Co., Ltd. · Tax ID: 0110759456"
   },
   "nav": {
     "solutions": "Solutions",
@@ -523,7 +522,7 @@
       },
       {
         "q": "Are NexaCore solutions ready for production?",
-        "a": "Not yet. They have run on simulated data or in the lab. NexaCore is looking for organisations to run pilot trials for 2–8 weeks, mostly alongside existing systems. Each solution page states its current limits."
+        "a": "Not yet. They have run on simulated data or in the lab. NexaCore is looking for organisations to run pilot trials for 2–8 weeks, mostly alongside existing systems."
       }
     ]
   },
@@ -619,12 +618,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Current limits",
-      "limits": [
-        "The engine checks whether a schedule is valid. It does not yet search for the best one.",
-        "Tested on simulated data only, with no real vessel or flight schedules.",
-        "The chip fab part is a framework that needs input from semiconductor process experts."
-      ],
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -720,12 +713,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Current limits",
-      "limits": [
-        "Test data is 100,000 generated rules, with no real student records.",
-        "The configuration interface is at demo stage.",
-        "Not yet pre-integrated with a specific student information system; currently connects via API."
-      ],
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -821,13 +808,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Current limits",
-      "limits": [
-        "Validated in the lab, not yet run on live base station hardware.",
-        "Measured on general-purpose hardware, not yet on dedicated telecoms equipment.",
-        "At 84 conditions, average latency sits right at the 500 ns budget.",
-        "Current rule sets are samples and need tuning to each operator’s real traffic."
-      ],
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -923,12 +903,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Current limits",
-      "limits": [
-        "No built-in HTTPS termination yet; it currently sits behind an existing TLS layer.",
-        "The admin interface is in beta.",
-        "No separate namespaces for multiple customers yet."
-      ],
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -1024,12 +998,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Current limits",
-      "limits": [
-        "Current models are built for evaluating control behaviour and need calibration with real plant data before deployment.",
-        "Runs entirely in simulation, with no live plant sensors or industrial controllers connected yet.",
-        "No full industrial operator console interface yet."
-      ],
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -1125,12 +1093,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Current limits",
-      "limits": [
-        "Proposed candidates come from computational screening and do not replace laboratory testing.",
-        "Current data focuses primarily on steel; other material families are still being expanded.",
-        "The user interface is still in development."
-      ],
       "faqTitle": "Frequently asked questions",
       "faq": [
         {
@@ -1237,5 +1199,49 @@
     "referenceLabel": "",
     "referenceUrl": "",
     "examplesTitle": "Rule engine examples in six fields"
+  },
+  "chat": {
+    "fabLabel": "AI Advisor",
+    "openBtn": "Open NexaCore AI Advisor",
+    "closeBtn": "Close chat window",
+    "dialogAria": "NexaCore AI Advisor",
+    "title": "NexaCore AI Advisor",
+    "subtitle": "Quick answers & pilot trial intake",
+    "welcome": "Hello! I can help you explore NexaCore’s solutions, explain how they work and the results they deliver, or forward your pilot trial inquiry straight to our team.",
+    "suggestionsAria": "Suggested questions",
+    "quickPrompts": [
+      "Which solutions does NexaCore offer?",
+      "How does a 2–8 week pilot trial work?",
+      "How does changing rules without downtime work?"
+    ],
+    "inputPlaceholder": "Ask a question or describe your use case...",
+    "inputAria": "Chat message input",
+    "sendBtn": "Send message",
+    "thinking": "Thinking...",
+    "resetBtn": "Start new conversation",
+    "leaveContactBtn": "Leave contact",
+    "disclaimer": "AI assistant · Grounded in NexaCore docs",
+    "leadSentBadge": "Forwarded to the NexaCore team",
+    "leadTitle": "Leave your contact details",
+    "leadSubtitle": "The NexaCore team will be notified right away and get back to you promptly.",
+    "leadNameLabel": "Full name *",
+    "leadNamePlaceholder": "Jane Doe",
+    "leadOrgLabel": "Organisation / Company",
+    "leadOrgPlaceholder": "Your company or institution",
+    "leadContactLabel": "Email or phone / Zalo *",
+    "leadContactPlaceholder": "name@company.com or +84...",
+    "leadSolutionLabel": "Solution of interest",
+    "leadSolutionDefault": "Select a solution (optional)",
+    "leadNoteLabel": "Use case / Inquiry",
+    "leadNotePlaceholder": "Briefly describe your problem or available data",
+    "leadSubmitBtn": "Send inquiry now",
+    "leadSending": "Sending...",
+    "leadCancelBtn": "Back to chat",
+    "leadMissingFields": "Please enter your name and email or phone number.",
+    "leadError": "Could not send right now. Please try again or use the Pilot Trial section at the bottom of the page.",
+    "leadSuccessReply": "Thank you, {name}! Your inquiry has been forwarded to the NexaCore team. We will get back to you shortly.",
+    "errorRateLimited": "You are sending messages a bit fast. Please wait a moment and try again.",
+    "errorNotConfigured": "The AI advisor is being configured. You can still leave your contact details below to reach our team directly.",
+    "errorGeneric": "Unable to reach the AI advisor right now. Please try again or click Leave contact to message our team directly."
   }
 }

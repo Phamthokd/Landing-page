@@ -21,8 +21,7 @@
     "ruleEngineLink": "Engine luật (rule engine) là gì?",
     "footerRuleEngine": "Engine luật là gì",
     "footerFaq": "Câu hỏi thường gặp",
-    "metaCompany": "Công ty TNHH VE247 · MST: 0110759456",
-    "metaNote": "Số liệu do NexaCore tự đo, chưa có bên thứ ba xác nhận."
+    "metaCompany": "Công ty TNHH VE247 · MST: 0110759456"
   },
   "nav": {
     "solutions": "Giải pháp",
@@ -523,7 +522,7 @@
       },
       {
         "q": "Các giải pháp của NexaCore đã sẵn sàng vận hành chính thức chưa?",
-        "a": "Chưa. Các giải pháp mới chạy trên dữ liệu mô phỏng hoặc trong phòng thử nghiệm. NexaCore đang tìm đơn vị chạy thử trong 2–8 tuần, đa phần song song với hệ thống hiện có. Mỗi trang giải pháp ghi rõ giới hạn hiện tại."
+        "a": "Chưa. Các giải pháp mới chạy trên dữ liệu mô phỏng hoặc trong phòng thử nghiệm. NexaCore đang tìm đơn vị chạy thử trong 2–8 tuần, đa phần song song với hệ thống hiện có."
       }
     ]
   },
@@ -619,12 +618,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Giới hạn hiện tại",
-      "limits": [
-        "Engine kiểm tra một lịch có hợp lệ không. Nó chưa tự tìm lịch tốt nhất.",
-        "Mới thử trên dữ liệu giả lập, chưa có lịch tàu hay lịch bay thật.",
-        "Phần nhà máy chip mới có khung, cần chuyên gia quy trình bán dẫn bổ sung."
-      ],
       "faqTitle": "Câu hỏi thường gặp",
       "faq": [
         {
@@ -720,12 +713,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Giới hạn hiện tại",
-      "limits": [
-        "Dữ liệu thử là 100.000 luật sinh tự động, chưa có hồ sơ sinh viên thật.",
-        "Giao diện cấu hình đang ở mức demo.",
-        "Chưa nối sẵn với hệ thống quản lý đào tạo cụ thể nào; hiện tích hợp linh hoạt qua API."
-      ],
       "faqTitle": "Câu hỏi thường gặp",
       "faq": [
         {
@@ -821,13 +808,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Giới hạn hiện tại",
-      "limits": [
-        "Đã kiểm chứng trong phòng thử nghiệm, chưa chạy trên thiết bị trạm phát thật.",
-        "Số liệu đo trên phần cứng phổ thông, chưa đo trên thiết bị viễn thông chuyên dụng.",
-        "Với bộ luật 84 điều kiện, độ trễ trung bình đã sát ngưỡng 500 ns.",
-        "Bộ luật hiện tại là mẫu minh họa, cần hiệu chỉnh theo lưu lượng thật của từng nhà mạng."
-      ],
       "faqTitle": "Câu hỏi thường gặp",
       "faq": [
         {
@@ -923,12 +903,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Giới hạn hiện tại",
-      "limits": [
-        "Chưa xử lý HTTPS trực tiếp, hiện cần đặt sau một lớp xử lý TLS sẵn có.",
-        "Giao diện quản trị đang ở bản beta.",
-        "Chưa tách không gian riêng cho nhiều khách hàng."
-      ],
       "faqTitle": "Câu hỏi thường gặp",
       "faq": [
         {
@@ -1024,12 +998,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Giới hạn hiện tại",
-      "limits": [
-        "Mô hình hiện tại phục vụ đánh giá và so sánh hiệu quả điều khiển, cần hiệu chỉnh theo dữ liệu vận hành thật trước khi áp dụng.",
-        "Chạy hoàn toàn trên môi trường mô phỏng, chưa kết nối cảm biến hay bộ điều khiển thật tại nhà máy.",
-        "Chưa có giao diện màn hình vận hành chuẩn công nghiệp."
-      ],
       "faqTitle": "Câu hỏi thường gặp",
       "faq": [
         {
@@ -1125,12 +1093,6 @@
       "referencePrefix": "",
       "referenceLabel": "",
       "referenceUrl": "",
-      "limitsTitle": "Giới hạn hiện tại",
-      "limits": [
-        "Ứng viên đề xuất là kết quả sàng lọc ban đầu trên máy tính, không thay thế bước kiểm chứng trong phòng thí nghiệm.",
-        "Dữ liệu hiện tập trung chủ yếu vào nhóm thép, các họ vật liệu khác đang tiếp tục bổ sung.",
-        "Giao diện người dùng đang trong quá trình hoàn thiện."
-      ],
       "faqTitle": "Câu hỏi thường gặp",
       "faq": [
         {
@@ -1237,5 +1199,49 @@
     "referenceLabel": "",
     "referenceUrl": "",
     "examplesTitle": "Ví dụ engine luật trong sáu lĩnh vực"
+  },
+  "chat": {
+    "fabLabel": "Tư vấn AI",
+    "openBtn": "Mở trợ lý tư vấn AI NexaCore",
+    "closeBtn": "Đóng khung tư vấn",
+    "dialogAria": "Trợ lý tư vấn AI NexaCore",
+    "title": "Trợ lý tư vấn NexaCore",
+    "subtitle": "Giải đáp nhanh & kết nối chạy thử",
+    "welcome": "Xin chào! Tôi có thể giúp bạn tìm giải pháp NexaCore phù hợp, giải thích cách hoạt động, hiệu quả mang lại hoặc ghi nhận yêu cầu chạy thử gửi trực tiếp tới đội ngũ.",
+    "suggestionsAria": "Câu hỏi gợi ý",
+    "quickPrompts": [
+      "NexaCore có những giải pháp nào?",
+      "Chạy thử trong 2–8 tuần diễn ra thế nào?",
+      "Đổi luật mà không dừng hệ thống hoạt động ra sao?"
+    ],
+    "inputPlaceholder": "Nhập câu hỏi hoặc bài toán của bạn...",
+    "inputAria": "Nội dung câu hỏi tư vấn",
+    "sendBtn": "Gửi câu hỏi",
+    "thinking": "Đang trả lời...",
+    "resetBtn": "Tạo cuộc trò chuyện mới",
+    "leaveContactBtn": "Để lại liên hệ",
+    "disclaimer": "Trợ lý AI · Phản hồi dựa trên tài liệu NexaCore",
+    "leadSentBadge": "Đã gửi thông báo tới đội ngũ NexaCore",
+    "leadTitle": "Để lại thông tin tư vấn",
+    "leadSubtitle": "Đội ngũ NexaCore sẽ nhận thông báo ngay và phản hồi sớm nhất.",
+    "leadNameLabel": "Họ và tên *",
+    "leadNamePlaceholder": "Nguyễn Văn A",
+    "leadOrgLabel": "Đơn vị / Công ty",
+    "leadOrgPlaceholder": "Tên doanh nghiệp hoặc tổ chức",
+    "leadContactLabel": "Email hoặc SĐT / Zalo *",
+    "leadContactPlaceholder": "email@congty.vn hoặc 09xx...",
+    "leadSolutionLabel": "Giải pháp quan tâm",
+    "leadSolutionDefault": "Chọn giải pháp (không bắt buộc)",
+    "leadNoteLabel": "Bài toán / Nhu cầu",
+    "leadNotePlaceholder": "Mô tả ngắn bài toán hoặc dữ liệu hiện có",
+    "leadSubmitBtn": "Gửi thông tin ngay",
+    "leadSending": "Đang gửi...",
+    "leadCancelBtn": "Quay lại chat",
+    "leadMissingFields": "Vui lòng nhập họ tên và email hoặc số điện thoại.",
+    "leadError": "Chưa gửi được thông báo lúc này. Bạn vui lòng thử lại hoặc dùng mục Đề nghị chạy thử ở cuối trang.",
+    "leadSuccessReply": "Cảm ơn {name}! Thông tin của bạn đã được gửi tới đội ngũ NexaCore. Chúng tôi sẽ liên hệ lại sớm nhất.",
+    "errorRateLimited": "Bạn gửi hơi nhanh. Vui lòng đợi một lát rồi thử lại.",
+    "errorNotConfigured": "Trợ lý AI đang được cấu hình. Bạn có thể để lại thông tin liên hệ trực tiếp bên dưới để đội ngũ hỗ trợ ngay.",
+    "errorGeneric": "Hiện không kết nối được với trợ lý AI. Bạn có thể thử lại hoặc bấm Để lại liên hệ để gửi trực tiếp tới đội ngũ."
   }
 }

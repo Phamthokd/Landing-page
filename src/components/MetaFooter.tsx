@@ -7,7 +7,6 @@ export function MetaFooter() {
     <section>
       <div className="w meta">
         <p>{common('metaCompany')}</p>
-        <p>{common('metaNote')}</p>
       </div>
     </section>
   );

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import Script from 'next/script';
 import { hasLocale, NextIntlClientProvider } from 'next-intl';
 import { getTranslations, setRequestLocale } from 'next-intl/server';
+import { ChatWidget } from '@/components/ChatWidget';
 import { routing } from '@/i18n/routing';
 import '../globals.css';
 
@@ -97,7 +98,10 @@ export default async function LocaleLayout({
         <Script id="nexacore-theme-init" strategy="beforeInteractive">
           {THEME_INIT_SCRIPT}
         </Script>
-        <NextIntlClientProvider>{children}</NextIntlClientProvider>
+        <NextIntlClientProvider>
+          {children}
+          <ChatWidget />
+        </NextIntlClientProvider>
       </body>
     </html>
   );

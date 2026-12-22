@@ -120,8 +120,6 @@ export interface SolutionDetailContent {
   referencePrefix?: string;
   referenceLabel?: string;
   referenceUrl?: string;
-  limitsTitle: string;
-  limits: string[];
   faqTitle: string;
   faq: QaItem[];
   pilotTitle: string;
