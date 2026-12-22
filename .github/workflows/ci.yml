@@ -90,13 +90,18 @@ jobs:
         uses: appleboy/ssh-action@v1
         env:
           VPS_APP_DIR: ${{ secrets.VPS_APP_DIR }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || secrets.GEMINI_MODEL || 'gemini-3.5-flash-lite' }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_THREAD_ID: ${{ secrets.TELEGRAM_THREAD_ID }}
         with:
           host: ${{ secrets.VPS_HOST }}
           username: ${{ secrets.VPS_USER }}
           key: ${{ secrets.VPS_SSH_KEY }}
           port: ${{ secrets.VPS_PORT || 22 }}
           command_timeout: 10m
-          envs: VPS_APP_DIR
+          envs: VPS_APP_DIR,GEMINI_API_KEY,GEMINI_MODEL,TELEGRAM_BOT_TOKEN,TELEGRAM_CHAT_ID,TELEGRAM_THREAD_ID
           script: |
             set -e
             if [ ! -d "$VPS_APP_DIR/.git" ]; then
@@ -117,11 +122,31 @@ jobs:
 
             docker build -t landing-page-app .
             docker rm -f landing-page-web || true
-            docker run -d \
+
+            set -- \
               --name landing-page-web \
               --restart unless-stopped \
-              -p 3000:3000 \
-              landing-page-app
+              -p 3000:3000
+            if [ -f "$VPS_APP_DIR/.env.local" ]; then
+              set -- "$@" --env-file "$VPS_APP_DIR/.env.local"
+            fi
+            if [ -n "${GEMINI_API_KEY:-}" ]; then
+              set -- "$@" -e GEMINI_API_KEY
+            fi
+            if [ -n "${GEMINI_MODEL:-}" ]; then
+              set -- "$@" -e GEMINI_MODEL
+            fi
+            if [ -n "${TELEGRAM_BOT_TOKEN:-}" ]; then
+              set -- "$@" -e TELEGRAM_BOT_TOKEN
+            fi
+            if [ -n "${TELEGRAM_CHAT_ID:-}" ]; then
+              set -- "$@" -e TELEGRAM_CHAT_ID
+            fi
+            if [ -n "${TELEGRAM_THREAD_ID:-}" ]; then
+              set -- "$@" -e TELEGRAM_THREAD_ID
+            fi
+
+            docker run -d "$@" landing-page-app
 
             ok=0
             for i in 1 2 3 4 5 6; do
